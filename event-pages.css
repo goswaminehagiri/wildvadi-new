@@ -1,6 +1,6 @@
 .event-proof-section {
   padding: 24px 0;
-  background: #fff;
+  background: #ffffff;
 }
 
 .event-proof-grid {
@@ -13,20 +13,20 @@
   display: grid;
   gap: 4px;
   padding: 20px;
-  border: 1px solid rgba(24, 74, 39, 0.14);
+  border: 1px solid rgba(11, 29, 81, 0.14);
   border-radius: 18px;
-  background: #fbf7ec;
+  background: #ffffff;
   text-align: center;
 }
 
 .event-proof-card strong {
-  color: #184a27;
+  color: #0b1d51;
   font-size: clamp(1.35rem, 2.4vw, 1.8rem);
   line-height: 1.15;
 }
 
 .event-proof-card span {
-  color: #526459;
+  color: #111111;
   font-size: 0.95rem;
   font-weight: 700;
 }
@@ -37,7 +37,7 @@
 
 .event-service-wrap h3 {
   margin: 0 0 14px;
-  color: #184a27;
+  color: #0b1d51;
   font-size: 1.2rem;
 }
 
@@ -54,17 +54,17 @@
   display: grid;
   gap: 5px;
   padding: 14px 16px;
-  border: 1px solid rgba(24, 74, 39, 0.14);
+  border: 1px solid rgba(11, 29, 81, 0.14);
   border-radius: 14px;
-  background: #fff;
+  background: #ffffff;
 }
 
 .event-service-times strong {
-  color: #184a27;
+  color: #0b1d51;
 }
 
 .event-service-times span {
-  color: #526459;
+  color: #111111;
   font-size: 0.93rem;
 }
 

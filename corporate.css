@@ -4,14 +4,14 @@
 
 /* Keep the corporate header integrated with the hero image. */
 body.corporate-page .site-header {
-  background: linear-gradient(180deg, rgba(10, 22, 14, 0.48), rgba(10, 22, 14, 0));
+  background: linear-gradient(180deg, rgba(9, 21, 64, 0.48), rgba(9, 21, 64, 0));
   box-shadow: none;
   backdrop-filter: none;
 }
 
 body.corporate-page .site-header.is-scrolled {
-  background: rgba(17, 54, 28, 0.94);
-  box-shadow: 0 8px 28px rgba(11, 36, 18, 0.22);
+  background: rgba(11, 29, 81, 0.94);
+  box-shadow: 0 8px 28px rgba(9, 21, 64, 0.22);
   backdrop-filter: blur(14px);
 }
 
@@ -76,8 +76,8 @@ body.corporate-page .btn-book-nav {
 .corp-group-showcase {
   padding: 78px 0 62px;
   background:
-    radial-gradient(circle at 12% 18%, rgba(255, 209, 92, 0.13), transparent 30%),
-    #fbf7ec;
+    radial-gradient(circle at 12% 18%, rgba(250, 204, 21, 0.13), transparent 30%),
+    #ffffff;
 }
 
 .corp-group-heading {
@@ -95,7 +95,7 @@ body.corporate-page .btn-book-nav {
 }
 
 .corp-group-heading h2 em {
-  color: #367a27;
+  color: #db2777;
   font-family: 'Kaushan Script', 'Caveat', cursive;
   font-style: normal;
 }
@@ -121,7 +121,7 @@ body.corporate-page .btn-book-nav {
   overflow: hidden;
   border-radius: 24px;
   background: var(--wv-forest);
-  box-shadow: 0 18px 38px rgba(24, 74, 39, 0.16);
+  box-shadow: 0 18px 38px rgba(11, 29, 81, 0.16);
 }
 
 .corp-group-card-main {
@@ -148,8 +148,8 @@ body.corporate-page .btn-book-nav {
   flex-direction: column;
   justify-content: flex-end;
   padding: 22px;
-  background: linear-gradient(180deg, transparent 0%, rgba(9, 38, 18, 0.92) 100%);
-  color: #fff;
+  background: linear-gradient(180deg, transparent 0%, rgba(9, 21, 64, 0.92) 100%);
+  color: #ffffff;
 }
 
 .corp-group-overlay span {
@@ -157,7 +157,7 @@ body.corporate-page .btn-book-nav {
   margin-bottom: 7px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: #ffd15c;
+  background: #facc15;
   color: var(--wv-forest-deep);
   font-size: 0.72rem;
   font-weight: 800;
@@ -167,7 +167,7 @@ body.corporate-page .btn-book-nav {
 
 .corp-group-overlay h3 {
   margin: 0;
-  color: #fff;
+  color: #ffffff;
   font-family: 'Baloo 2', cursive;
   font-size: clamp(1.15rem, 2vw, 1.55rem);
   line-height: 1.12;
@@ -227,10 +227,10 @@ body.corporate-page .btn-book-nav {
     align-items: stretch;
     gap: 4px;
     padding: 14px;
-    border: 1px solid rgba(24, 74, 39, 0.12);
+    border: 1px solid rgba(11, 29, 81, 0.12);
     border-radius: 20px;
-    background: rgba(251, 247, 236, 0.98);
-    box-shadow: 0 18px 40px rgba(24, 74, 39, 0.16);
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 18px 40px rgba(11, 29, 81, 0.16);
   }
 
   body.corporate-page .nav-links.open {
@@ -271,7 +271,7 @@ body.corporate-page .btn-book-nav {
     padding: 9px 11px;
     font-size: 0.78rem;
   }
-  border-bottom: 1px solid rgba(24, 74, 39, 0.1);
+  border-bottom: 1px solid rgba(11, 29, 81, 0.1);
 }
 
 /* ================= CREATIVE CORPORATE HERO ================= */
@@ -284,8 +284,8 @@ body.corporate-page .btn-book-nav {
   overflow: hidden;
   padding-top: 90px;
   background:
-    radial-gradient(circle at 7% 18%, rgba(255, 209, 92, 0.13), transparent 25%),
-    linear-gradient(135deg, #0d321a, #184a27 62%, #245a32);
+    radial-gradient(circle at 7% 18%, rgba(250, 204, 21, 0.13), transparent 25%),
+    linear-gradient(135deg, #091540, #0b1d51 62%, #db2777);
 }
 
 .corp-hero::before {
@@ -296,9 +296,9 @@ body.corporate-page .btn-book-nav {
   left: -245px;
   width: 590px;
   height: 590px;
-  border: 1px solid rgba(255, 209, 92, 0.18);
+  border: 1px solid rgba(250, 204, 21, 0.18);
   border-radius: 50%;
-  box-shadow: 0 0 0 34px rgba(255, 209, 92, 0.035), 0 0 0 72px rgba(255, 209, 92, 0.025);
+  box-shadow: 0 0 0 34px rgba(250, 204, 21, 0.035), 0 0 0 72px rgba(250, 204, 21, 0.025);
   pointer-events: none;
 }
 
@@ -323,9 +323,9 @@ body.corporate-page .btn-book-nav {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 76% 38%, rgba(255, 209, 92, 0.12), transparent 48%),
-    linear-gradient(100deg, rgba(11, 36, 18, 0.08) 36%, rgba(11, 36, 18, 0.28) 100%),
-    linear-gradient(180deg, rgba(16, 48, 24, 0.04) 0%, rgba(11, 36, 18, 0.24) 100%);
+    radial-gradient(circle at 76% 38%, rgba(250, 204, 21, 0.12), transparent 48%),
+    linear-gradient(100deg, rgba(9, 21, 64, 0.08) 36%, rgba(9, 21, 64, 0.28) 100%),
+    linear-gradient(180deg, rgba(9, 21, 64, 0.04) 0%, rgba(9, 21, 64, 0.24) 100%);
   clip-path: polygon(48% 0, 100% 0, 100% 100%, 38% 100%);
 }
 
@@ -351,8 +351,8 @@ body.corporate-page .btn-book-nav {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 209, 92, 0.45);
-  color: #ffd15c;
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #facc15;
   font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.09em;
@@ -383,7 +383,7 @@ body.corporate-page .btn-book-nav {
   display: block;
   font-family: 'Kaushan Script', 'Caveat', cursive;
   font-size: clamp(3.3rem, 6.2vw, 5.2rem);
-  color: #ffd15c;
+  color: #facc15;
   margin-top: 2px;
   text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
   opacity: 0;
@@ -400,7 +400,7 @@ body.corporate-page .btn-book-nav {
   margin: 16px 0 26px;
   font-size: clamp(1.02rem, 1.5vw, 1.18rem);
   line-height: 1.55;
-  color: rgba(251, 247, 236, 0.92);
+  color: rgba(255, 255, 255, 0.92);
   font-weight: 600;
   max-width: 540px;
   opacity: 0;
@@ -432,7 +432,7 @@ body.corporate-page .btn-book-nav {
   display: block;
   font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
   font-size: 1.05rem;
-  color: #ffd15c;
+  color: #facc15;
   line-height: 1.15;
 }
 
@@ -441,7 +441,7 @@ body.corporate-page .btn-book-nav {
   margin-top: 2px;
   font-size: 0.74rem;
   font-weight: 700;
-  color: rgba(251, 247, 236, 0.84);
+  color: rgba(255, 255, 255, 0.84);
 }
 
 .corp-float-card {
@@ -450,10 +450,10 @@ body.corporate-page .btn-book-nav {
   width: 336px;
   padding: 22px;
   border-radius: 26px 26px 26px 10px;
-  background: rgba(251, 247, 236, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.82);
-  border-left: 6px solid #ffd15c;
+  border-left: 6px solid #facc15;
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.38), 0 0 0 8px rgba(255, 255, 255, 0.08);
   color: var(--wv-forest-deep);
   animation: floatSlow 5s ease-in-out infinite;
@@ -469,8 +469,8 @@ body.corporate-page .btn-book-nav {
 .corp-rating-pill {
   padding: 4px 10px;
   border-radius: 999px;
-  background: #184a27;
-  color: #ffd15c;
+  background: #0b1d51;
+  color: #facc15;
   font-size: 0.72rem;
   font-weight: 800;
 }
@@ -496,7 +496,7 @@ body.corporate-page .btn-book-nav {
   border-radius: 12px;
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  box-shadow: 0 6px 14px rgba(24, 74, 39, 0.16);
+  box-shadow: 0 6px 14px rgba(11, 29, 81, 0.16);
 }
 
 .corp-mini-shot img {
@@ -510,8 +510,8 @@ body.corporate-page .btn-book-nav {
   position: absolute;
   inset: auto 0 0 0;
   padding: 4px 6px;
-  background: linear-gradient(180deg, transparent, rgba(14, 38, 20, 0.86));
-  color: #fff;
+  background: linear-gradient(180deg, transparent, rgba(9, 21, 64, 0.86));
+  color: #ffffff;
   font-size: 0.68rem;
   font-weight: 800;
   text-align: center;
@@ -533,8 +533,8 @@ body.corporate-page .btn-book-nav {
   text-align: center;
   padding: 10px 14px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #184a27, #246838);
-  color: #ffd15c;
+  background: linear-gradient(135deg, #0b1d51, #db2777);
+  color: #facc15;
   font-family: 'Fredoka', sans-serif;
   font-size: 0.88rem;
   font-weight: 600;
@@ -544,20 +544,20 @@ body.corporate-page .btn-book-nav {
 
 .corp-card-cta:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(24, 74, 39, 0.28);
+  box-shadow: 0 8px 20px rgba(11, 29, 81, 0.28);
 }
 
 .corp-whatsapp-cta {
-  background: #168c4a;
-  border-color: #168c4a;
-  color: #fff;
-  box-shadow: 0 8px 22px rgba(10, 52, 28, 0.22);
+  background: #db2777;
+  border-color: #db2777;
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(9, 21, 64, 0.22);
 }
 
 .corp-whatsapp-cta:hover {
-  background: #11783e;
-  border-color: #11783e;
-  color: #fff;
+  background: #db2777;
+  border-color: #db2777;
+  color: #ffffff;
 }
 
 /* ================= WHY WILDVADI SECTION ================= */
@@ -575,22 +575,22 @@ body.corporate-page .btn-book-nav {
   padding: 26px 22px;
   border-radius: 22px;
   background: #ffffff;
-  border: 1.5px solid rgba(24, 74, 39, 0.09);
-  box-shadow: 0 12px 30px rgba(24, 74, 39, 0.08);
+  border: 1.5px solid rgba(11, 29, 81, 0.09);
+  box-shadow: 0 12px 30px rgba(11, 29, 81, 0.08);
   transition: transform 0.35s var(--wv-spring), box-shadow 0.35s ease, border-color 0.3s ease;
 }
 
 .why-card:hover {
   transform: translateY(-8px);
-  border-color: #f5ab1d;
-  box-shadow: 0 22px 42px rgba(24, 74, 39, 0.16);
+  border-color: #eab308;
+  box-shadow: 0 22px 42px rgba(11, 29, 81, 0.16);
 }
 
 .why-icon {
   width: 50px;
   height: 50px;
   border-radius: 16px;
-  background: #e9f5e1;
+  background: #dbeafe;
   display: grid;
   place-items: center;
   font-size: 1.45rem;
@@ -607,7 +607,7 @@ body.corporate-page .btn-book-nav {
   font-family: 'Baloo 2', cursive;
   font-size: 1.55rem;
   font-weight: 800;
-  color: #d98200;
+  color: #eab308;
   line-height: 1.1;
 }
 
@@ -668,9 +668,9 @@ body.corporate-page .btn-book-nav {
   display: inline-block;
   padding: 4px 13px;
   border-radius: 999px;
-  background: rgba(255, 209, 92, 0.2);
-  border: 1px solid rgba(255, 209, 92, 0.48);
-  color: #ffd15c;
+  background: rgba(250, 204, 21, 0.2);
+  border: 1px solid rgba(250, 204, 21, 0.48);
+  color: #facc15;
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -687,7 +687,7 @@ body.corporate-page .btn-book-nav {
 
 .corp-sec-header.light p {
   margin: 0 0 22px;
-  color: rgba(251, 247, 236, 0.86);
+  color: rgba(255, 255, 255, 0.86);
   font-size: 1.02rem;
   font-weight: 600;
 }
@@ -718,9 +718,9 @@ body.corporate-page .btn-book-nav {
 }
 
 .act-tab.is-active {
-  background: #ffd15c;
+  background: #facc15;
   color: var(--wv-forest-deep);
-  border-color: #ffd15c;
+  border-color: #facc15;
 }
 
 .corp-act-grid {
@@ -745,7 +745,7 @@ body.corporate-page .btn-book-nav {
 
 .corp-act-card:hover {
   transform: translateY(-8px);
-  border-color: #ffd15c;
+  border-color: #facc15;
 }
 
 .corp-act-card img {
@@ -763,7 +763,7 @@ body.corporate-page .btn-book-nav {
 .corp-act-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(12, 38, 19, 0.08) 32%, rgba(12, 38, 19, 0.92) 100%);
+  background: linear-gradient(180deg, rgba(9, 21, 64, 0.08) 32%, rgba(9, 21, 64, 0.92) 100%);
 }
 
 .corp-act-tag {
@@ -772,7 +772,7 @@ body.corporate-page .btn-book-nav {
   left: 14px;
   padding: 4px 11px;
   border-radius: 999px;
-  background: rgba(255, 209, 92, 0.94);
+  background: rgba(250, 204, 21, 0.94);
   color: var(--wv-forest-deep);
   font-size: 0.68rem;
   font-weight: 800;
@@ -800,7 +800,7 @@ body.corporate-page .btn-book-nav {
   margin: 0;
   font-size: 0.86rem;
   line-height: 1.45;
-  color: rgba(251, 247, 236, 0.88);
+  color: rgba(255, 255, 255, 0.88);
   font-weight: 600;
 }
 
@@ -827,7 +827,7 @@ body.corporate-page .btn-book-nav {
 .corp-food-heading-only h2 em {
   font-style: normal;
   font-family: 'Kaushan Script', 'Caveat', cursive;
-  color: #367a27;
+  color: #db2777;
 }
 
 .corp-food-marquee-wrap {
@@ -861,7 +861,7 @@ body.corporate-page .btn-book-nav {
 
 .corp-food-slide:hover {
   transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 26px 52px rgba(24, 74, 39, 0.24);
+  box-shadow: 0 26px 52px rgba(11, 29, 81, 0.24);
 }
 
 .corp-food-slide img {
@@ -897,13 +897,13 @@ body.corporate-page .btn-book-nav {
   border-radius: 30px;
   overflow: hidden;
   background: #ffffff;
-  border: 2px solid rgba(24, 74, 39, 0.1);
-  box-shadow: 0 24px 54px rgba(24, 74, 39, 0.14);
+  border: 2px solid rgba(11, 29, 81, 0.1);
+  box-shadow: 0 24px 54px rgba(11, 29, 81, 0.14);
 }
 
 .enquiry-info-panel {
   padding: 42px 36px;
-  background: linear-gradient(155deg, #184a27 0%, #10351b 100%);
+  background: linear-gradient(155deg, #0b1d51 0%, #0b1d51 100%);
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -923,14 +923,14 @@ body.corporate-page .btn-book-nav {
 .enquiry-info-panel h2 em {
   font-style: normal;
   font-family: 'Kaushan Script', 'Caveat', cursive;
-  color: #ffd15c;
+  color: #facc15;
 }
 
 .enquiry-info-panel p {
   margin: 0;
   font-size: 0.96rem;
   line-height: 1.55;
-  color: rgba(251, 247, 236, 0.88);
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .enquiry-perks {
@@ -941,7 +941,7 @@ body.corporate-page .btn-book-nav {
   gap: 10px;
   font-size: 0.92rem;
   font-weight: 700;
-  color: #ffd15c;
+  color: #facc15;
 }
 
 .enquiry-direct-links {
@@ -959,7 +959,7 @@ body.corporate-page .btn-book-nav {
 }
 
 .enquiry-direct-links a:hover {
-  color: #ffd15c;
+  color: #facc15;
 }
 
 .enquiry-form-panel {
@@ -1000,8 +1000,8 @@ body.corporate-page .btn-book-nav {
   width: 100%;
   padding: 11px 14px;
   border-radius: 12px;
-  border: 1.5px solid rgba(24, 74, 39, 0.18);
-  background: #fcfaf4;
+  border: 1.5px solid rgba(11, 29, 81, 0.18);
+  background: #ffffff;
   font-family: inherit;
   font-size: 0.92rem;
   font-weight: 600;
@@ -1015,7 +1015,7 @@ body.corporate-page .btn-book-nav {
   outline: none;
   background: #ffffff;
   border-color: var(--wv-leaf);
-  box-shadow: 0 0 0 4px rgba(76, 163, 43, 0.14);
+  box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.14);
 }
 
 .form-submit-btn {
@@ -1033,15 +1033,15 @@ body.corporate-page .btn-book-nav {
 }
 
 .form-status-msg.is-success {
-  background: #e6f5df;
-  color: #184a27;
-  border: 1px solid #82c862;
+  background: #dbeafe;
+  color: #0b1d51;
+  border: 1px solid #ec4899;
 }
 
 .form-status-msg.is-error {
-  background: #fde8e8;
-  color: #9b1c1c;
-  border: 1px solid #f5a3a3;
+  background: #ffffff;
+  color: #db2777;
+  border: 1px solid #ec4899;
 }
 
 /* ================= RESPONSIVE ================= */
@@ -1058,8 +1058,8 @@ body.corporate-page .btn-book-nav {
 
   .corp-hero-scrim {
     background:
-      linear-gradient(100deg, rgba(11, 36, 18, 0.84), rgba(11, 36, 18, 0.66)),
-      linear-gradient(180deg, rgba(16, 48, 24, 0.08), rgba(11, 36, 18, 0.38));
+      linear-gradient(100deg, rgba(9, 21, 64, 0.84), rgba(9, 21, 64, 0.66)),
+      linear-gradient(180deg, rgba(9, 21, 64, 0.08), rgba(9, 21, 64, 0.38));
   }
 
   .corp-hero-inner {
@@ -1138,8 +1138,8 @@ body.corporate-page .btn-book-nav {
   padding: 128px 0 92px;
   align-items: stretch;
   background:
-    radial-gradient(circle at 8% 12%, rgba(255, 209, 92, 0.16), transparent 25%),
-    linear-gradient(135deg, #102f1a 0%, #184a27 58%, #226238 100%);
+    radial-gradient(circle at 8% 12%, rgba(250, 204, 21, 0.16), transparent 25%),
+    linear-gradient(135deg, #091540 0%, #0b1d51 58%, #db2777 100%);
 }
 
 .corp-hero-inner {
@@ -1167,7 +1167,7 @@ body.corporate-page .btn-book-nav {
   position: absolute;
   inset: 30px 22px 48px 38px;
   z-index: 0;
-  border: 2px solid rgba(255, 209, 92, 0.72);
+  border: 2px solid rgba(250, 204, 21, 0.72);
   border-radius: 34px 150px 34px 34px;
   transform: rotate(4deg);
 }
@@ -1180,7 +1180,7 @@ body.corporate-page .btn-book-nav {
   overflow: hidden;
   border: 8px solid rgba(255, 255, 255, 0.94);
   border-radius: 30px 150px 30px 30px;
-  background: #d7e8d5;
+  background: #dbeafe;
   box-shadow: 0 28px 68px rgba(0, 0, 0, 0.3);
 }
 
@@ -1204,12 +1204,12 @@ body.corporate-page .btn-book-nav {
   display: grid;
   gap: 5px;
   padding: 58px 25px 22px;
-  background: linear-gradient(180deg, transparent, rgba(10, 34, 18, 0.82));
-  color: #fff;
+  background: linear-gradient(180deg, transparent, rgba(9, 21, 64, 0.82));
+  color: #ffffff;
 }
 
 .corp-photo-caption span {
-  color: #ffd15c;
+  color: #facc15;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.13em;
@@ -1231,10 +1231,10 @@ body.corporate-page .btn-book-nav {
   height: 122px;
   align-content: center;
   justify-items: center;
-  border: 5px solid #fff;
+  border: 5px solid #ffffff;
   border-radius: 50%;
-  background: #ffd15c;
-  color: #163c22;
+  background: #facc15;
+  color: #0b1d51;
   text-align: center;
   box-shadow: 0 14px 28px rgba(0, 0, 0, 0.2);
   transform: rotate(8deg);
@@ -1325,14 +1325,14 @@ body.corporate-page .btn-book-nav {
 }
 
 body.corporate-page main {
-  background: #fbf7ec;
+  background: #ffffff;
 }
 
 .corp-group-showcase {
   padding: 88px 0 78px;
   background:
-    radial-gradient(circle at 88% 18%, rgba(255, 209, 92, 0.18), transparent 25%),
-    #fbf7ec;
+    radial-gradient(circle at 88% 18%, rgba(250, 204, 21, 0.18), transparent 25%),
+    #ffffff;
 }
 
 .corp-group-grid {
@@ -1343,7 +1343,7 @@ body.corporate-page main {
 .corp-group-card {
   border: 4px solid rgba(255, 255, 255, 0.9);
   border-radius: 30px;
-  box-shadow: 0 22px 48px rgba(24, 74, 39, 0.17);
+  box-shadow: 0 22px 48px rgba(11, 29, 81, 0.17);
 }
 
 .corp-group-overlay {
@@ -1353,7 +1353,7 @@ body.corporate-page main {
 
 .section-why-corp {
   padding: 74px 0 88px;
-  background: linear-gradient(180deg, #fff 0%, #f6f1e4 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
 }
 
 .why-corp-grid {
@@ -1365,23 +1365,23 @@ body.corporate-page main {
   min-height: 272px;
   overflow: hidden;
   padding: 28px 24px;
-  border: 1px solid rgba(24, 74, 39, 0.1);
-  border-top: 5px solid #ffd15c;
+  border: 1px solid rgba(11, 29, 81, 0.1);
+  border-top: 5px solid #facc15;
   border-radius: 26px;
-  background: linear-gradient(145deg, #fff 0%, #fffdf7 100%);
-  box-shadow: 0 16px 34px rgba(24, 74, 39, 0.09);
+  background: linear-gradient(145deg, #ffffff 0%, #ffffff 100%);
+  box-shadow: 0 16px 34px rgba(11, 29, 81, 0.09);
 }
 
 .why-card:nth-child(2) {
-  border-top-color: #78b94b;
+  border-top-color: #ec4899;
 }
 
 .why-card:nth-child(3) {
-  border-top-color: #f7b731;
+  border-top-color: #facc15;
 }
 
 .why-card:nth-child(4) {
-  border-top-color: #367a27;
+  border-top-color: #db2777;
 }
 
 .why-card::after {
@@ -1392,13 +1392,13 @@ body.corporate-page main {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  background: rgba(255, 209, 92, 0.09);
+  background: rgba(250, 204, 21, 0.09);
   pointer-events: none;
 }
 
 .why-icon {
-  border: 1px solid rgba(24, 74, 39, 0.08);
-  box-shadow: 0 8px 18px rgba(24, 74, 39, 0.08);
+  border: 1px solid rgba(11, 29, 81, 0.08);
+  box-shadow: 0 8px 18px rgba(11, 29, 81, 0.08);
 }
 
 .why-stat {
@@ -1409,9 +1409,9 @@ body.corporate-page main {
 .section-corp-activities {
   padding: 82px 0 96px;
   background:
-    radial-gradient(circle at 8% 18%, rgba(255, 209, 92, 0.12), transparent 22%),
-    radial-gradient(circle at 92% 78%, rgba(103, 194, 58, 0.12), transparent 24%),
-    linear-gradient(135deg, #10351b 0%, #184a27 60%, #205a31 100%);
+    radial-gradient(circle at 8% 18%, rgba(250, 204, 21, 0.12), transparent 22%),
+    radial-gradient(circle at 92% 78%, rgba(236, 72, 153, 0.12), transparent 24%),
+    linear-gradient(135deg, #0b1d51 0%, #0b1d51 60%, #db2777 100%);
 }
 
 .corp-act-card {
@@ -1427,7 +1427,7 @@ body.corporate-page main {
 
 .section-corp-food {
   padding: 70px 0 58px;
-  background: linear-gradient(180deg, #fff 0%, #fbf7ec 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
 }
 
 .corp-food-heading-only {
@@ -1441,10 +1441,10 @@ body.corporate-page main {
   align-items: center;
   margin-bottom: 12px;
   padding: 7px 13px;
-  border: 1px solid rgba(24, 74, 39, 0.12);
+  border: 1px solid rgba(11, 29, 81, 0.12);
   border-radius: 999px;
-  background: #fff4d2;
-  color: #63863d;
+  background: #ffffff;
+  color: #ec4899;
   font-size: 0.7rem;
   font-weight: 900;
   letter-spacing: 0.13em;
@@ -1457,7 +1457,7 @@ body.corporate-page main {
 .corp-food-heading-only p {
   max-width: 660px;
   margin: 12px auto 19px;
-  color: #5d6e5f;
+  color: #111111;
   font-size: clamp(0.94rem, 1.4vw, 1.08rem);
   line-height: 1.6;
 }
@@ -1474,17 +1474,17 @@ body.corporate-page main {
   align-items: baseline;
   gap: 6px;
   padding: 8px 14px;
-  border: 1px solid rgba(24, 74, 39, 0.1);
+  border: 1px solid rgba(11, 29, 81, 0.1);
   border-radius: 999px;
-  background: #fff;
-  color: #526459;
+  background: #ffffff;
+  color: #111111;
   font-size: 0.8rem;
   font-weight: 700;
-  box-shadow: 0 6px 16px rgba(24, 74, 39, 0.06);
+  box-shadow: 0 6px 16px rgba(11, 29, 81, 0.06);
 }
 
 .corp-food-highlights strong {
-  color: #184a27;
+  color: #0b1d51;
   font-size: 1rem;
 }
 
@@ -1493,9 +1493,9 @@ body.corporate-page main {
 }
 
 .corp-food-slide {
-  border: 4px solid #fff;
+  border: 4px solid #ffffff;
   border-radius: 26px;
-  box-shadow: 0 16px 36px rgba(24, 74, 39, 0.14);
+  box-shadow: 0 16px 36px rgba(11, 29, 81, 0.14);
   transition: transform 0.3s var(--wv-spring), box-shadow 0.3s ease;
 }
 
@@ -1511,10 +1511,10 @@ body.corporate-page .event-service-wrap {
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 30px;
   background:
-    radial-gradient(circle at 8% 12%, rgba(255, 209, 92, 0.2), transparent 30%),
-    radial-gradient(circle at 96% 90%, rgba(121, 185, 75, 0.18), transparent 26%),
-    linear-gradient(125deg, #10351b 0%, #184a27 62%, #246238 100%);
-  box-shadow: 0 24px 48px rgba(16, 53, 27, 0.22);
+    radial-gradient(circle at 8% 12%, rgba(250, 204, 21, 0.2), transparent 30%),
+    radial-gradient(circle at 96% 90%, rgba(236, 72, 153, 0.18), transparent 26%),
+    linear-gradient(125deg, #0b1d51 0%, #0b1d51 62%, #db2777 100%);
+  box-shadow: 0 24px 48px rgba(11, 29, 81, 0.22);
 }
 
 .event-service-heading {
@@ -1530,7 +1530,7 @@ body.corporate-page .event-service-wrap {
   display: inline-block;
   grid-column: 1 / -1;
   margin-bottom: 5px;
-  color: #ffd15c;
+  color: #facc15;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -1539,7 +1539,7 @@ body.corporate-page .event-service-wrap {
 
 body.corporate-page .event-service-wrap h3 {
   margin: 0;
-  color: #fff;
+  color: #ffffff;
   font-family: 'Baloo 2', cursive;
   font-size: clamp(1.9rem, 3vw, 2.6rem);
   line-height: 1.05;
@@ -1570,10 +1570,10 @@ body.corporate-page .event-service-times li {
   min-height: 208px;
   padding: 17px 17px 19px 21px;
   overflow: hidden;
-  border: 1px solid rgba(24, 74, 39, 0.1);
+  border: 1px solid rgba(11, 29, 81, 0.1);
   border-radius: 20px;
-  background: linear-gradient(155deg, #fffdf7 0%, #f5f7ed 100%);
-  box-shadow: 0 10px 22px rgba(8, 34, 16, 0.14);
+  background: linear-gradient(155deg, #ffffff 0%, #ffffff 100%);
+  box-shadow: 0 10px 22px rgba(9, 21, 64, 0.14);
   transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
 
@@ -1584,25 +1584,25 @@ body.corporate-page .event-service-times li::before {
   left: 0;
   width: 5px;
   border-radius: 0 5px 5px 0;
-  background: #ffd15c;
+  background: #facc15;
   content: '';
 }
 
 body.corporate-page .event-service-times li:nth-child(2)::before {
-  background: #79b94b;
+  background: #ec4899;
 }
 
 body.corporate-page .event-service-times li:nth-child(3)::before {
-  background: #f7b731;
+  background: #facc15;
 }
 
 body.corporate-page .event-service-times li:nth-child(4)::before {
-  background: #367a27;
+  background: #db2777;
 }
 
 body.corporate-page .event-service-times li:hover {
   transform: translateY(-3px);
-  box-shadow: 0 13px 24px rgba(8, 34, 16, 0.18);
+  box-shadow: 0 13px 24px rgba(9, 21, 64, 0.18);
 }
 
 body.corporate-page .event-service-card-top {
@@ -1618,13 +1618,13 @@ body.corporate-page .event-service-icon {
   height: 42px;
   place-items: center;
   border-radius: 14px;
-  background: #fff0c2;
-  color: #184a27;
+  background: #ffffff;
+  color: #0b1d51;
   font-size: 1.25rem;
 }
 
 body.corporate-page .event-service-step {
-  color: rgba(24, 74, 39, 0.2);
+  color: rgba(11, 29, 81, 0.2);
   font-family: 'Baloo 2', cursive;
   font-size: 1.75rem;
   font-weight: 800;
@@ -1632,7 +1632,7 @@ body.corporate-page .event-service-step {
 }
 
 body.corporate-page .event-service-times strong {
-  color: #184a27;
+  color: #0b1d51;
   font-size: 0.75rem;
   font-weight: 900;
   letter-spacing: 0.08em;
@@ -1640,7 +1640,7 @@ body.corporate-page .event-service-times strong {
 }
 
 body.corporate-page .event-service-times .event-service-summary {
-  color: #65745c;
+  color: #111111;
   font-size: 0.79rem;
   font-weight: 600;
   line-height: 1.4;
@@ -1656,7 +1656,7 @@ body.corporate-page .event-service-times .event-service-time {
 }
 
 body.corporate-page .event-service-times .event-service-time time {
-  color: #184a27;
+  color: #0b1d51;
   font-size: clamp(0.98rem, 1.3vw, 1.2rem);
   font-weight: 900;
   line-height: 1.2;
@@ -1664,13 +1664,13 @@ body.corporate-page .event-service-times .event-service-time time {
 }
 
 body.corporate-page .event-service-times .event-service-time small {
-  color: #708067;
+  color: #111111;
   font-size: 0.62rem;
   font-weight: 900;
 }
 
 body.corporate-page .event-service-times .event-service-separator {
-  color: #98a58f;
+  color: #ec4899;
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -1678,20 +1678,20 @@ body.corporate-page .event-service-times .event-service-separator {
 .section-corp-enquiry {
   padding: 70px 0 96px;
   background:
-    radial-gradient(circle at 12% 18%, rgba(255, 209, 92, 0.13), transparent 24%),
-    #fbf7ec;
+    radial-gradient(circle at 12% 18%, rgba(250, 204, 21, 0.13), transparent 24%),
+    #ffffff;
 }
 
 .enquiry-shell {
-  border: 1px solid rgba(24, 74, 39, 0.12);
+  border: 1px solid rgba(11, 29, 81, 0.12);
   border-radius: 34px;
-  box-shadow: 0 28px 64px rgba(24, 74, 39, 0.16);
+  box-shadow: 0 28px 64px rgba(11, 29, 81, 0.16);
 }
 
 .enquiry-info-panel {
   background:
-    radial-gradient(circle at 8% 10%, rgba(255, 209, 92, 0.15), transparent 32%),
-    linear-gradient(155deg, #1d5a30 0%, #10351b 100%);
+    radial-gradient(circle at 8% 10%, rgba(250, 204, 21, 0.15), transparent 32%),
+    linear-gradient(155deg, #db2777 0%, #0b1d51 100%);
 }
 
 .enquiry-form-panel {
@@ -1708,7 +1708,7 @@ body.corporate-page .event-service-times .event-service-separator {
 .hero-cta-row a:focus-visible,
 .corp-card-cta:focus-visible,
 .act-tab:focus-visible {
-  outline: 3px solid #ffd15c;
+  outline: 3px solid #facc15;
   outline-offset: 3px;
 }
 
@@ -1809,9 +1809,9 @@ body.corporate-page .event-service-times .event-service-separator {
   overflow: hidden;
   padding: 78px 0 84px;
   background:
-    radial-gradient(circle at 8% 8%, rgba(255, 209, 92, 0.12), transparent 25%),
-    radial-gradient(circle at 92% 88%, rgba(121, 185, 75, 0.12), transparent 28%),
-    linear-gradient(135deg, #10351b 0%, #184a27 62%, #246238 100%);
+    radial-gradient(circle at 8% 8%, rgba(250, 204, 21, 0.12), transparent 25%),
+    radial-gradient(circle at 92% 88%, rgba(236, 72, 153, 0.12), transparent 28%),
+    linear-gradient(135deg, #0b1d51 0%, #0b1d51 62%, #db2777 100%);
 }
 
 .corp-partners-heading {
@@ -1821,7 +1821,7 @@ body.corporate-page .event-service-times .event-service-separator {
 }
 
 .corp-partners-heading > span {
-  color: #ffd15c;
+  color: #facc15;
   font-size: 0.7rem;
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -1829,7 +1829,7 @@ body.corporate-page .event-service-times .event-service-separator {
 
 .corp-partners-heading h2 {
   margin: 8px 0 9px;
-  color: #fff;
+  color: #ffffff;
   font-family: 'Baloo 2', cursive;
   font-size: clamp(1.9rem, 3.5vw, 2.7rem);
   line-height: 1.1;
@@ -1864,7 +1864,7 @@ body.corporate-page .event-service-times .event-service-separator {
 
 .corp-partners-grid li:hover {
   transform: translateY(-4px);
-  border-color: rgba(255, 209, 92, 0.45);
+  border-color: rgba(250, 204, 21, 0.45);
   background: rgba(255, 255, 255, 0.1);
 }
 
@@ -1879,16 +1879,16 @@ body.corporate-page .event-service-times .event-service-separator {
   grid-column: 1 / -1;
   margin-top: 26px;
   padding: clamp(22px, 3vw, 34px);
-  border: 1px solid rgba(24, 74, 39, 0.12);
-  border-left: 6px solid #ffd15c;
+  border: 1px solid rgba(11, 29, 81, 0.12);
+  border-left: 6px solid #facc15;
   border-radius: 22px;
-  background: #fffdf7;
-  box-shadow: 0 14px 34px rgba(24, 74, 39, 0.1);
+  background: #ffffff;
+  box-shadow: 0 14px 34px rgba(11, 29, 81, 0.1);
 }
 
 .corp-menu-heading > span,
 .corp-menu-label {
-  color: #63863d;
+  color: #ec4899;
   font-size: 0.7rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -1897,7 +1897,7 @@ body.corporate-page .event-service-times .event-service-separator {
 .corp-menu-heading h3,
 body.corporate-page .corp-menu-heading h3 {
   margin: 6px 0 5px;
-  color: #184a27;
+  color: #0b1d51;
   font-family: 'Baloo 2', cursive;
   font-size: clamp(1.45rem, 2.4vw, 2rem);
 }
@@ -1905,7 +1905,7 @@ body.corporate-page .corp-menu-heading h3 {
 .corp-menu-heading p,
 .corp-menu-grid p {
   margin: 0;
-  color: #5d6e5f;
+  color: #111111;
   line-height: 1.55;
 }
 
@@ -1918,15 +1918,15 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-menu-grid article {
   padding: 17px;
-  border: 1px solid rgba(24, 74, 39, 0.1);
+  border: 1px solid rgba(11, 29, 81, 0.1);
   border-radius: 15px;
-  background: #fff;
+  background: #ffffff;
 }
 
 .corp-menu-grid strong {
   display: block;
   margin-bottom: 6px;
-  color: #184a27;
+  color: #0b1d51;
   font-size: 0.95rem;
 }
 
@@ -1936,13 +1936,13 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-menu-note {
   margin: 17px 0 8px;
-  color: #7a5411;
+  color: #eab308;
   font-size: 0.88rem;
   font-weight: 700;
 }
 
 .corp-menu-panel > a {
-  color: #184a27;
+  color: #0b1d51;
   font-size: 0.88rem;
   font-weight: 900;
   text-decoration-thickness: 2px;
@@ -1952,19 +1952,19 @@ body.corporate-page .corp-menu-heading h3 {
 .corp-inclusion-group h3,
 .corp-optionals-group h3 {
   margin: 0 0 8px;
-  color: #fff;
+  color: #ffffff;
   font-family: 'Baloo 2', cursive;
   font-size: 1.1rem;
 }
 
 .enquiry-perks li::before {
   content: '✓ ';
-  color: #ffd15c;
+  color: #facc15;
 }
 
 .corp-optionals-group {
   padding: 14px 16px;
-  border: 1px solid rgba(255, 209, 92, 0.24);
+  border: 1px solid rgba(250, 204, 21, 0.24);
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.07);
 }
@@ -2018,8 +2018,8 @@ body.corporate-page .corp-menu-heading h3 {
 .corp-outing-options {
   padding: clamp(64px, 8vw, 94px) 0;
   background:
-    radial-gradient(circle at 8% 12%, rgba(255, 209, 92, 0.12), transparent 25%),
-    #fffdf7;
+    radial-gradient(circle at 8% 12%, rgba(250, 204, 21, 0.12), transparent 25%),
+    #ffffff;
 }
 
 .corp-outing-heading {
@@ -2029,7 +2029,7 @@ body.corporate-page .corp-menu-heading h3 {
 }
 
 .corp-outing-heading > span {
-  color: #63863d;
+  color: #ec4899;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -2037,7 +2037,7 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-outing-heading h2 {
   margin: 7px 0;
-  color: #184a27;
+  color: #0b1d51;
   font-family: 'Baloo 2', cursive;
   font-size: clamp(2rem, 4vw, 3rem);
   line-height: 1.05;
@@ -2045,7 +2045,7 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-outing-heading p {
   margin: 0;
-  color: #5d6e5f;
+  color: #111111;
   line-height: 1.6;
 }
 
@@ -2057,10 +2057,10 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-outing-card {
   overflow: hidden;
-  border: 1px solid rgba(24, 74, 39, 0.1);
+  border: 1px solid rgba(11, 29, 81, 0.1);
   border-radius: 24px;
-  background: #fff;
-  box-shadow: 0 16px 38px rgba(24, 74, 39, 0.1);
+  background: #ffffff;
+  box-shadow: 0 16px 38px rgba(11, 29, 81, 0.1);
 }
 
 .corp-outing-card > img {
@@ -2075,7 +2075,7 @@ body.corporate-page .corp-menu-heading h3 {
 }
 
 .corp-outing-copy > span {
-  color: #63863d;
+  color: #ec4899;
   font-size: 0.7rem;
   font-weight: 900;
   letter-spacing: 0.1em;
@@ -2083,7 +2083,7 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-outing-copy h3 {
   margin: 7px 0 9px;
-  color: #184a27;
+  color: #0b1d51;
   font-family: 'Baloo 2', cursive;
   font-size: clamp(1.45rem, 2.4vw, 1.9rem);
   line-height: 1.08;
@@ -2091,7 +2091,7 @@ body.corporate-page .corp-menu-heading h3 {
 
 .corp-outing-copy p {
   margin: 0 0 18px;
-  color: #5d6e5f;
+  color: #111111;
   font-size: 0.91rem;
   line-height: 1.65;
 }
@@ -2100,7 +2100,7 @@ body.corporate-page .corp-menu-heading h3 {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #184a27;
+  color: #0b1d51;
   font-size: 0.9rem;
   font-weight: 900;
   text-decoration: underline;
@@ -2138,8 +2138,8 @@ body.corporate-page .corp-menu-heading h3 {
 body.corporate-page .section-big-gallery-v2 {
   padding: 76px 0 82px;
   background:
-    radial-gradient(circle at 8% 18%, rgba(255, 209, 92, 0.2), transparent 25%),
-    linear-gradient(180deg, #f8f1dc 0%, #fff9e9 100%);
+    radial-gradient(circle at 8% 18%, rgba(250, 204, 21, 0.2), transparent 25%),
+    linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
 }
 
 body.corporate-page .big-gal-header {
@@ -2147,18 +2147,18 @@ body.corporate-page .big-gal-header {
 }
 
 body.corporate-page .big-gal-kicker {
-  border: 1px solid #d5a82f;
-  background: #287a2f;
-  color: #fff0a6;
+  border: 1px solid #eab308;
+  background: #db2777;
+  color: #ffffff;
 }
 
 body.corporate-page .big-gal-header h2 {
-  color: #174a27;
+  color: #0b1d51;
 }
 
 body.corporate-page .big-gal-header p {
   margin-bottom: 0;
-  color: #72502b;
+  color: #db2777;
 }
 
 .corp-gallery-carousel {
@@ -2193,10 +2193,10 @@ body.corporate-page #corpGalGrid .bento-item {
   aspect-ratio: 1.5 / 1;
   padding: 0;
   overflow: hidden;
-  border: 4px solid #f7e8b9;
+  border: 4px solid #ffffff;
   border-radius: 23px;
-  background: #704a28;
-  box-shadow: 0 12px 28px rgba(91, 56, 23, 0.22);
+  background: #db2777;
+  box-shadow: 0 12px 28px rgba(11, 29, 81, 0.22);
   opacity: 0;
   filter: blur(4px);
   transform: scale(0.92);
@@ -2215,9 +2215,9 @@ body.corporate-page #corpGalGrid .bento-item.is-shown {
 body.corporate-page #corpGalGrid .bento-item.is-featured,
 body.corporate-page #corpGalGrid .bento-item.is-shown.is-featured {
   z-index: 2;
-  border-color: #f5c737;
+  border-color: #facc15;
   transform: translateY(-8px) scale(1.05);
-  box-shadow: 0 18px 34px rgba(91, 56, 23, 0.28);
+  box-shadow: 0 18px 34px rgba(11, 29, 81, 0.28);
 }
 
 body.corporate-page #corpGalGrid .bento-item img {
@@ -2229,7 +2229,7 @@ body.corporate-page #corpGalGrid .bento-item img {
 
 body.corporate-page #corpGalGrid .bento-item:hover {
   z-index: 3;
-  box-shadow: 0 20px 38px rgba(91, 56, 23, 0.3);
+  box-shadow: 0 20px 38px rgba(11, 29, 81, 0.3);
 }
 
 body.corporate-page #corpGalGrid .bento-item:hover img {
@@ -2239,7 +2239,7 @@ body.corporate-page #corpGalGrid .bento-item:hover img {
 body.corporate-page #corpGalGrid .bento-item:focus-visible,
 body.corporate-page #corpGalGrid:focus-visible,
 .corp-gallery-arrow:focus-visible {
-  outline: 3px solid #8a5425;
+  outline: 3px solid #db2777;
   outline-offset: 3px;
 }
 
@@ -2248,11 +2248,11 @@ body.corporate-page #corpGalGrid:focus-visible,
   width: 48px;
   height: 48px;
   place-items: center;
-  border: 1px solid #d5a82f;
+  border: 1px solid #eab308;
   border-radius: 50%;
-  background: #70421f;
-  color: #ffe16b;
-  box-shadow: 0 8px 20px rgba(91, 56, 23, 0.2);
+  background: #db2777;
+  color: #facc15;
+  box-shadow: 0 8px 20px rgba(11, 29, 81, 0.2);
   font: inherit;
   font-size: 2rem;
   font-weight: 700;
@@ -2263,8 +2263,8 @@ body.corporate-page #corpGalGrid:focus-visible,
 
 .corp-gallery-arrow:hover:not(:disabled) {
   transform: scale(1.08);
-  background: #287a2f;
-  color: #fff0a6;
+  background: #db2777;
+  color: #ffffff;
 }
 
 .corp-gallery-arrow:disabled {
