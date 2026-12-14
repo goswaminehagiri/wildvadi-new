@@ -9403,304 +9403,467 @@ body.page-walkin .walkin-hero {
   position: relative;
   isolation: isolate;
   display: grid;
-  width: min(1440px, 100%);
+  width: 100%;
   min-height: 760px;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
   align-items: center;
-  gap: clamp(42px, 6vw, 88px);
+  gap: clamp(40px, 5vw, 76px);
   margin: 0 auto;
-  padding: 142px clamp(24px, 5vw, 72px) 88px;
+  padding: 138px max(clamp(24px, 5vw, 72px), calc(50% - 648px)) 96px;
   overflow: hidden;
   background:
-    radial-gradient(circle at 8% 18%, rgba(234, 181, 27, 0.18), transparent 25%),
-    radial-gradient(circle at 81% 10%, rgba(99, 134, 61, 0.2), transparent 29%),
-    linear-gradient(135deg, #102f24 0%, #164931 58%, #103728 100%);
+    radial-gradient(circle at 10% 18%, rgba(255, 209, 92, 0.16), transparent 28%),
+    radial-gradient(circle at 78% 42%, rgba(255, 209, 92, 0.14), transparent 36%),
+    radial-gradient(circle at 86% 10%, rgba(120, 184, 51, 0.22), transparent 32%),
+    linear-gradient(135deg, #0b261c 0%, #14442d 55%, #0d3022 100%);
 }
 
 body.page-walkin .walkin-hero::before {
   position: absolute;
   z-index: -1;
-  top: -320px;
-  left: 44%;
-  width: 580px;
-  height: 580px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  top: -280px;
+  left: 42%;
+  width: 620px;
+  height: 620px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 50%;
   content: "";
-  box-shadow: 0 0 0 34px rgba(255, 255, 255, 0.035), 0 0 0 70px rgba(255, 255, 255, 0.025);
+  box-shadow:
+    0 0 0 38px rgba(255, 255, 255, 0.03),
+    0 0 0 78px rgba(255, 255, 255, 0.02);
+  pointer-events: none;
+}
+
+body.page-walkin .walkin-hero::after {
+  position: absolute;
+  z-index: -1;
+  bottom: -180px;
+  left: -120px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 209, 92, 0.12), transparent 70%);
+  content: "";
   pointer-events: none;
 }
 
 body.page-walkin .walkin-hero-copy,
-body.page-walkin .walkin-hero-gallery {
+body.page-walkin .walkin-hero-stage {
   position: relative;
   z-index: 1;
 }
 
 body.page-walkin .walkin-hero-copy {
-  max-width: 600px;
+  max-width: 580px;
 }
 
 body.page-walkin .walkin-hero .walkin-eyebrow {
   display: inline-flex;
   width: fit-content;
   align-items: center;
+  gap: 9px;
   margin-bottom: 20px;
-  padding: 7px 13px;
-  border: 1px solid rgba(255, 209, 92, 0.32);
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 209, 92, 0.34);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
   color: #ffda70;
   font-size: 0.72rem;
   letter-spacing: 0.12em;
 }
 
+body.page-walkin .walkin-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffd15c;
+  box-shadow: 0 0 0 4px rgba(255, 209, 92, 0.22);
+}
+
 body.page-walkin .walkin-hero h1 {
   max-width: 680px;
   color: #fff;
-  font-size: clamp(4rem, 6.5vw, 6.8rem);
-  letter-spacing: -0.065em;
+  font-size: clamp(3.9rem, 6.4vw, 6.4rem);
+  letter-spacing: -0.055em;
   line-height: 0.9;
 }
 
 body.page-walkin .walkin-hero h1 em {
-  margin: 4px 0 0;
+  position: relative;
+  display: inline-block;
+  margin: 6px 0 0;
   color: #ffd15c;
-  font-size: 1.02em;
-  letter-spacing: -0.035em;
+  font-size: 1.06em;
+  letter-spacing: -0.03em;
+}
+
+body.page-walkin .walkin-hero h1 em::after {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  left: 2px;
+  height: 5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffd15c 0%, rgba(255, 209, 92, 0.15) 100%);
+  content: "";
 }
 
 body.page-walkin .walkin-hero-lede {
   max-width: 500px;
-  margin-top: 25px;
-  color: rgba(255, 255, 255, 0.82);
-  font-size: clamp(1.02rem, 1.4vw, 1.14rem);
-  line-height: 1.75;
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: clamp(1.02rem, 1.35vw, 1.14rem);
+  line-height: 1.72;
+}
+
+body.page-walkin .walkin-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+body.page-walkin .walkin-hero-pills span {
+  padding: 6px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fffdf7;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 body.page-walkin .walkin-hero-actions {
-  gap: 22px;
-  margin-top: 30px;
+  gap: 16px;
+  margin-top: 28px;
 }
 
-body.page-walkin .walkin-hero .walkin-text-link {
+body.page-walkin .walkin-hero .walkin-text-link--pill {
+  min-height: 48px;
+  padding: 12px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
   color: #fff;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
-body.page-walkin .walkin-hero .walkin-text-link:hover {
+body.page-walkin .walkin-hero .walkin-text-link--pill:hover {
+  border-color: rgba(255, 209, 92, 0.65);
+  background: rgba(255, 209, 92, 0.14);
   color: #ffd15c;
+  transform: translateY(-2px);
 }
 
 body.page-walkin .walkin-hero-list {
-  margin-top: 27px;
-  color: rgba(255, 255, 255, 0.68);
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.7);
   font-size: 0.83rem;
   letter-spacing: 0.02em;
 }
 
 body.page-walkin .walkin-hero-list span {
-  margin: 0 5px;
+  margin: 0 6px;
   color: #ffd15c;
 }
 
-body.page-walkin .walkin-hero-gallery {
+body.page-walkin .walkin-hero-stage {
+  position: relative;
   display: grid;
-  min-height: 510px;
-  grid-template-columns: minmax(0, 1.12fr) minmax(170px, 0.88fr);
-  grid-template-rows: minmax(250px, 1.08fr) minmax(190px, 0.92fr);
-  gap: 17px;
+  place-items: center;
+  min-height: 540px;
+  padding: 18px 20px;
 }
 
-body.page-walkin .walkin-hero-photo {
-  display: flex;
-  min-width: 0;
-  min-height: 0;
-  flex-direction: column;
-  height: auto;
-  overflow: hidden;
+body.page-walkin .walkin-hero-glow {
+  position: absolute;
+  z-index: 0;
+  width: min(440px, 88%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 209, 92, 0.28) 0%, rgba(120, 184, 51, 0.14) 45%, transparent 72%);
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+body.page-walkin .walkin-stage-poster {
+  position: relative;
+  z-index: 2;
+  width: min(355px, 68%);
   margin: 0;
-  border: 0;
-  border-radius: 26px;
+  overflow: hidden;
+  border: 6px solid #fffdf7;
+  border-radius: 28px;
   background: #fffdf7;
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.22);
+  box-shadow:
+    0 28px 60px rgba(0, 0, 0, 0.34),
+    0 0 0 1px rgba(255, 255, 255, 0.14);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-body.page-walkin .walkin-hero-photo--main {
-  grid-row: 1 / span 2;
-  border-radius: 48% 48% 24px 24px;
+body.page-walkin .walkin-stage-poster:hover {
+  transform: translateY(-4px) scale(1.015);
 }
 
-body.page-walkin .walkin-hero-photo img {
+body.page-walkin .walkin-stage-poster img {
   display: block;
   width: 100%;
-  height: auto;
-  min-height: 0;
-  flex: 1;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
+  object-position: center;
 }
 
-body.page-walkin .walkin-hero-photo--main img {
-  object-position: center 54%;
-}
-
-body.page-walkin .walkin-hero-photo--poster img {
-  background: var(--wv-sky-mint);
-  object-fit: contain;
-}
-
-body.page-walkin .walkin-hero-photo figcaption {
+body.page-walkin .walkin-stage-poster figcaption {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 13px 16px 15px;
-  color: #183f2b;
+  gap: 2px;
+  padding: 12px 16px 14px;
+  background: #fffdf7;
+  color: #163d2a;
 }
 
-body.page-walkin .walkin-hero-photo figcaption span {
-  color: #718268;
-  font-size: 0.63rem;
+body.page-walkin .walkin-stage-poster figcaption span {
+  color: #6b8061;
+  font-size: 0.62rem;
   font-weight: 900;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.14em;
 }
 
-body.page-walkin .walkin-hero-photo figcaption strong {
+body.page-walkin .walkin-stage-poster figcaption strong {
   font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
-  font-size: clamp(0.86rem, 1.15vw, 1.04rem);
+  font-size: 0.98rem;
   font-weight: 800;
   line-height: 1.2;
 }
 
-body.page-walkin .walkin-hero-note {
-  position: relative;
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  justify-content: center;
-  overflow: hidden;
-  padding: 20px;
-  border-radius: 24px;
-  background: #ffd15c;
-  color: #163d2a;
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.16);
-}
-
-body.page-walkin .walkin-hero-note::after {
+body.page-walkin .walkin-stage-polaroid {
   position: absolute;
-  right: -44px;
-  bottom: -72px;
-  width: 160px;
-  height: 160px;
-  border: 1px solid rgba(22, 61, 42, 0.2);
-  border-radius: 50%;
-  content: "";
-  box-shadow: 0 0 0 18px rgba(22, 61, 42, 0.06), 0 0 0 38px rgba(22, 61, 42, 0.045);
-  pointer-events: none;
-}
-
-body.page-walkin .walkin-hero-note-mark {
-  margin-bottom: 8px;
-  color: #9c6f00;
-  font-size: 1.15rem;
-}
-
-body.page-walkin .walkin-hero-note p {
+  z-index: 3;
   margin: 0;
+  padding: 8px 8px 12px;
+  border-radius: 18px;
+  background: #fffdf7;
+  color: #163d2a;
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.32);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+body.page-walkin .walkin-stage-polaroid img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+body.page-walkin .walkin-stage-polaroid figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-family: 'Caveat', cursive;
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #184a27;
+}
+
+body.page-walkin .walkin-stage-polaroid--top {
+  top: 28px;
+  left: 0;
+  width: clamp(165px, 16vw, 208px);
+  transform: rotate(-6deg);
+}
+
+body.page-walkin .walkin-stage-polaroid--top img {
+  aspect-ratio: 4 / 3;
+}
+
+body.page-walkin .walkin-stage-polaroid--bottom {
+  right: 2px;
+  bottom: 24px;
+  width: clamp(150px, 15vw, 192px);
+  transform: rotate(5deg);
+}
+
+body.page-walkin .walkin-stage-polaroid--bottom img {
+  aspect-ratio: 4 / 4.2;
+  object-position: center 54%;
+}
+
+body.page-walkin .walkin-stage-polaroid:hover {
+  z-index: 5;
+  transform: rotate(0deg) translateY(-6px) scale(1.04);
+  box-shadow: 0 28px 52px rgba(0, 0, 0, 0.38);
+}
+
+body.page-walkin .walkin-stage-stamp {
+  position: absolute;
+  top: 26px;
+  right: 8px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 14px 18px;
+  border: 2px dashed rgba(22, 61, 42, 0.28);
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffe07d 0%, #f5ab1d 100%);
+  color: #133822;
+  text-align: center;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+  transform: rotate(5deg);
+  animation: walkinStampFloat 5.5s ease-in-out infinite;
+}
+
+body.page-walkin .walkin-stage-stamp-kicker {
+  font-size: 0.6rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  opacity: 0.8;
+}
+
+body.page-walkin .walkin-stage-stamp strong {
   font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
-  line-height: 1.18;
+  font-size: 1.32rem;
+  font-weight: 800;
+  line-height: 1.05;
 }
 
-body.page-walkin .walkin-hero-note p strong {
-  font-size: 1.18em;
+body.page-walkin .walkin-stage-stamp span:last-child {
+  font-size: 0.76rem;
   font-weight: 800;
 }
 
-body.page-walkin .walkin-hero-note-meta {
-  margin-top: 13px;
-  color: rgba(22, 61, 42, 0.72);
-  font-size: 0.73rem;
-  font-weight: 800;
+@keyframes walkinStampFloat {
+  0%, 100% {
+    transform: rotate(5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(3deg) translateY(-7px);
+  }
 }
 
 @media (max-width: 960px) {
   body.page-walkin .walkin-hero {
     min-height: 0;
     grid-template-columns: 1fr;
-    gap: 38px;
-    padding: 140px 6vw 84px;
+    gap: 42px;
+    padding: 136px 6vw 84px;
   }
 
   body.page-walkin .walkin-hero-copy {
-    max-width: 700px;
+    max-width: 680px;
   }
 
-  body.page-walkin .walkin-hero-gallery {
-    width: min(760px, 100%);
-    min-height: 520px;
+  body.page-walkin .walkin-hero-stage {
+    width: min(620px, 100%);
+    min-height: 500px;
     justify-self: center;
   }
 }
 
 @media (max-width: 560px) {
   body.page-walkin .walkin-hero {
-    gap: 30px;
-    padding: 116px 18px 72px;
+    gap: 34px;
+    padding: 114px 18px 72px;
   }
 
   body.page-walkin .walkin-hero h1 {
-    font-size: clamp(3.35rem, 14vw, 4.8rem);
+    font-size: clamp(3.2rem, 13.5vw, 4.6rem);
   }
 
   body.page-walkin .walkin-hero-lede {
-    margin-top: 19px;
-    font-size: 1rem;
+    margin-top: 18px;
+    font-size: 0.98rem;
+  }
+
+  body.page-walkin .walkin-hero-pills {
+    gap: 6px;
+    margin-top: 18px;
+  }
+
+  body.page-walkin .walkin-hero-pills span {
+    padding: 5px 11px;
+    font-size: 0.72rem;
   }
 
   body.page-walkin .walkin-hero-actions {
-    gap: 15px;
-    margin-top: 23px;
-  }
-
-  body.page-walkin .walkin-hero-gallery {
-    min-height: 0;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-rows: 340px 224px;
     gap: 12px;
+    margin-top: 22px;
   }
 
-  body.page-walkin .walkin-hero-photo--main {
-    grid-row: auto;
-    grid-column: 1 / -1;
-    border-radius: 44% 44% 20px 20px;
+  body.page-walkin .walkin-hero-stage {
+    min-height: 390px;
+    padding: 10px 6px 16px;
   }
 
-  body.page-walkin .walkin-hero-photo--side,
-  body.page-walkin .walkin-hero-note {
-    border-radius: 18px;
+  body.page-walkin .walkin-stage-poster {
+    width: min(245px, 68%);
+    border-width: 4px;
+    border-radius: 22px;
   }
 
-  body.page-walkin .walkin-hero-photo figcaption {
-    padding: 10px 11px 12px;
+  body.page-walkin .walkin-stage-poster figcaption {
+    padding: 10px 12px 11px;
   }
 
-  body.page-walkin .walkin-hero-photo figcaption span {
-    font-size: 0.56rem;
+  body.page-walkin .walkin-stage-poster figcaption strong {
+    font-size: 0.85rem;
   }
 
-  body.page-walkin .walkin-hero-photo figcaption strong {
-    font-size: 0.82rem;
+  body.page-walkin .walkin-stage-polaroid {
+    padding: 5px 5px 8px;
+    border-radius: 13px;
   }
 
-  body.page-walkin .walkin-hero-note {
-    padding: 15px;
+  body.page-walkin .walkin-stage-polaroid--top {
+    top: 18px;
+    left: 0;
+    width: 126px;
   }
 
-  body.page-walkin .walkin-hero-note p {
-    font-size: 1rem;
+  body.page-walkin .walkin-stage-polaroid--bottom {
+    right: 0;
+    bottom: 14px;
+    width: 118px;
   }
 
-  body.page-walkin .walkin-hero-note-meta {
-    font-size: 0.67rem;
+  body.page-walkin .walkin-stage-polaroid figcaption {
+    margin-top: 5px;
+    font-size: 0.95rem;
+  }
+
+  body.page-walkin .walkin-stage-stamp {
+    top: 10px;
+    right: 0;
+    padding: 9px 12px;
+    border-radius: 14px;
+  }
+
+  body.page-walkin .walkin-stage-stamp strong {
+    font-size: 1.02rem;
+  }
+
+  body.page-walkin .walkin-stage-stamp-kicker {
+    font-size: 0.52rem;
+  }
+
+  body.page-walkin .walkin-stage-stamp span:last-child {
+    font-size: 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.page-walkin .walkin-stage-stamp {
+    animation: none;
+  }
+
+  body.page-walkin .walkin-stage-poster,
+  body.page-walkin .walkin-stage-polaroid,
+  body.page-walkin .walkin-hero .walkin-text-link--pill {
+    transition: none;
   }
 }
 
@@ -9837,6 +10000,1211 @@ body.page-walkin .walkin-hero-note-meta {
   .page-walkin .visitor-paintball-photo img {
     height: 245px;
     border-radius: 19px;
+  }
+}
+
+/* Walk-in page: unique & creative section designs (banner untouched) */
+
+/* 1. Perforated Day-Pass Ticket Stub Highlights Bar */
+body.page-walkin .walkin-highlights {
+  position: relative;
+  margin: -36px auto 0;
+  padding: 22px 34px;
+  border: 2px dashed rgba(24, 74, 39, 0.22);
+  border-top: 5px solid #f5ab1d;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #ffffff 0%, #fff9ea 100%);
+  box-shadow: 0 24px 52px rgba(11, 38, 28, 0.16);
+}
+
+body.page-walkin .walkin-highlights::before,
+body.page-walkin .walkin-highlights::after {
+  position: absolute;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  border: 2px dashed rgba(24, 74, 39, 0.2);
+  border-radius: 50%;
+  background: #fbf7ec;
+  content: "";
+  transform: translateY(-50%);
+}
+
+body.page-walkin .walkin-highlights::before {
+  left: -13px;
+}
+
+body.page-walkin .walkin-highlights::after {
+  right: -13px;
+}
+
+body.page-walkin .walkin-highlight {
+  border-radius: 16px;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+body.page-walkin .walkin-highlight + .walkin-highlight {
+  border-left: 1px dashed rgba(24, 74, 39, 0.24);
+}
+
+body.page-walkin .walkin-highlight:hover {
+  background: rgba(255, 209, 92, 0.2);
+  transform: translateY(-3px);
+}
+
+body.page-walkin .walkin-highlight > strong {
+  color: #133d27;
+  font-size: clamp(1.9rem, 2.6vw, 2.35rem);
+}
+
+/* 2. Staggered Organic Adventure Deck */
+@media (min-width: 961px) {
+  body.page-walkin .walkin-attractions-intro {
+    position: sticky;
+    top: 108px;
+    align-self: start;
+  }
+
+  body.page-walkin .walkin-attraction-grid {
+    padding-bottom: 24px;
+  }
+
+  body.page-walkin .walkin-attraction-card:nth-child(3n + 2) {
+    transform: translateY(22px);
+  }
+
+  body.page-walkin .walkin-attraction-card:nth-child(3n + 2):hover {
+    transform: translateY(15px);
+  }
+}
+
+body.page-walkin .walkin-attractions-intro .walkin-text-link {
+  padding: 11px 20px;
+  border: 1px solid rgba(24, 74, 39, 0.18);
+  border-radius: 999px;
+  background: #fff4cc;
+  transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+body.page-walkin .walkin-attractions-intro .walkin-text-link:hover {
+  border-color: #f5ab1d;
+  background: #ffd15c;
+  color: #133822;
+  transform: translateY(-2px);
+}
+
+body.page-walkin .walkin-attraction-card {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: 28px;
+  background: #fffdf7;
+  box-shadow: 0 16px 34px rgba(17, 54, 28, 0.1);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+body.page-walkin .walkin-attraction-card:nth-child(3n + 1) {
+  border-radius: 72px 24px 28px 24px;
+}
+
+body.page-walkin .walkin-attraction-card:nth-child(3n + 2) {
+  border-radius: 24px 24px 72px 24px;
+}
+
+body.page-walkin .walkin-attraction-card:nth-child(3n) {
+  border-radius: 28px 72px 24px 28px;
+}
+
+body.page-walkin .walkin-attraction-card::after {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff1bf;
+  color: #163d2a;
+  font-size: 0.92rem;
+  font-weight: 900;
+  content: "→";
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+body.page-walkin .walkin-attraction-card:hover {
+  border-color: #ffd15c;
+  box-shadow: 0 24px 48px rgba(17, 54, 28, 0.18);
+  transform: translateY(-7px);
+}
+
+body.page-walkin .walkin-attraction-card:hover::after {
+  background: #f5ab1d;
+  transform: translateX(3px);
+}
+
+body.page-walkin .walkin-attraction-card img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.page-walkin .walkin-attraction-card:hover img {
+  transform: scale(1.07);
+}
+
+body.page-walkin .walkin-attraction-card > span {
+  display: inline-flex;
+  width: fit-content;
+  margin: 14px 16px 0;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #e9f4df;
+  color: #4b7028;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+body.page-walkin .walkin-attraction-card > strong {
+  min-height: 54px;
+  padding: 8px 54px 18px 16px;
+}
+
+/* 3. Connected Stepping-Stone Journey (WildVadi Difference) */
+body.page-walkin .walkin-benefits {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(34px, 5vw, 64px);
+  border: 1px solid rgba(255, 209, 92, 0.44);
+  border-radius: 40px;
+  background:
+    radial-gradient(circle at 92% 14%, rgba(255, 209, 92, 0.18), transparent 34%),
+    radial-gradient(circle at 8% 88%, rgba(120, 184, 51, 0.2), transparent 36%),
+    linear-gradient(135deg, #0b261c 0%, #15452e 60%, #0f3323 100%);
+  box-shadow: 0 28px 60px rgba(11, 38, 28, 0.22);
+}
+
+body.page-walkin .walkin-benefits-grid {
+  position: relative;
+  gap: 18px;
+}
+
+@media (min-width: 961px) {
+  body.page-walkin .walkin-benefits-grid::before {
+    position: absolute;
+    top: 44px;
+    right: 8%;
+    left: 8%;
+    z-index: 0;
+    border-top: 2px dashed rgba(255, 209, 92, 0.35);
+    content: "";
+    pointer-events: none;
+  }
+
+  body.page-walkin .walkin-benefit:nth-child(even) {
+    transform: translateY(18px);
+  }
+
+  body.page-walkin .walkin-benefit:nth-child(even):hover {
+    transform: translateY(12px);
+  }
+}
+
+body.page-walkin .walkin-benefit {
+  position: relative;
+  z-index: 1;
+  padding: 24px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 26px;
+  background: rgba(13, 45, 31, 0.78);
+  backdrop-filter: blur(10px);
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+body.page-walkin .walkin-benefit + .walkin-benefit {
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+body.page-walkin .walkin-benefit:hover {
+  border-color: rgba(255, 209, 92, 0.65);
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+}
+
+body.page-walkin .walkin-benefit > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffe07d 0%, #f5ab1d 100%);
+  color: #133822;
+  font-size: 1rem;
+  font-weight: 900;
+  box-shadow: 0 0 0 6px rgba(255, 209, 92, 0.16);
+}
+
+/* 4. Polaroid Pinboard Wall (Real Park Moments) */
+body.page-walkin .visitor-moments-section {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(120, 184, 51, 0.1), transparent 28%),
+    radial-gradient(circle at 90% 10%, rgba(255, 209, 92, 0.18), transparent 28%),
+    #fbf7ec;
+}
+
+body.page-walkin .visitor-moment-card {
+  position: relative;
+  overflow: visible;
+  padding: 10px 10px 14px;
+  border: 1px solid rgba(24, 74, 39, 0.08);
+  border-radius: 20px;
+  background: #fffdf7;
+  box-shadow: 0 18px 36px rgba(17, 54, 28, 0.13);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+body.page-walkin .visitor-moment-card::before {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  z-index: 3;
+  width: 58px;
+  height: 18px;
+  border-radius: 4px;
+  background: rgba(255, 209, 92, 0.78);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  content: "";
+  transform: translateX(-50%) rotate(-2deg);
+}
+
+body.page-walkin .visitor-moment-card:nth-child(odd) {
+  transform: rotate(-1.8deg);
+}
+
+body.page-walkin .visitor-moment-card:nth-child(even) {
+  transform: rotate(1.6deg);
+}
+
+body.page-walkin .visitor-moment-card:hover {
+  z-index: 4;
+  box-shadow: 0 28px 54px rgba(17, 54, 28, 0.22);
+  transform: rotate(0deg) translateY(-6px) scale(1.02);
+}
+
+body.page-walkin .visitor-moment-card img {
+  border-radius: 14px;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.page-walkin .visitor-moment-card:hover img {
+  transform: scale(1.03);
+}
+
+body.page-walkin .visitor-moment-card figcaption {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 6px 2px;
+  background: transparent;
+}
+
+body.page-walkin .visitor-moment-card figcaption span {
+  color: #63863d;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+body.page-walkin .visitor-moment-card figcaption strong {
+  color: #163d2a;
+  font-family: 'Caveat', cursive;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+/* 5. Diagonal Spotlight Arena (Do or Dye Paintball) */
+body.page-walkin .visitor-paintball-section {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 209, 92, 0.44);
+  border-radius: 38px;
+  background:
+    radial-gradient(circle at 82% 24%, rgba(255, 209, 92, 0.2), transparent 38%),
+    linear-gradient(135deg, #0b261c 0%, #164931 60%, #103728 100%);
+  box-shadow: 0 28px 58px rgba(11, 38, 28, 0.22);
+}
+
+body.page-walkin .visitor-paintball-photo {
+  position: relative;
+}
+
+body.page-walkin .visitor-paintball-photo img {
+  border: 6px solid #fffdf7;
+  border-radius: 28px 72px 28px 28px;
+  box-shadow: 0 24px 46px rgba(0, 0, 0, 0.32);
+  transform: rotate(-2deg);
+  transition: transform 0.35s ease;
+}
+
+body.page-walkin .visitor-paintball-section:hover .visitor-paintball-photo img {
+  transform: rotate(0deg);
+}
+
+/* 6. Culinary Safari Menu Board */
+body.page-walkin .visitor-dining-panel {
+  border: 1px solid rgba(255, 209, 92, 0.42);
+  border-radius: 36px;
+  background:
+    radial-gradient(circle at 8% 14%, rgba(255, 209, 92, 0.2), transparent 32%),
+    radial-gradient(circle at 92% 86%, rgba(120, 184, 51, 0.18), transparent 34%),
+    linear-gradient(135deg, #0b261c 0%, #164931 60%, #103728 100%);
+}
+
+body.page-walkin .visitor-dining-photo {
+  overflow: hidden;
+  border: 6px solid #fffdf7;
+  border-radius: 140px 140px 26px 26px;
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.26);
+  transition: transform 0.35s ease;
+}
+
+body.page-walkin .visitor-dining-panel:hover .visitor-dining-photo {
+  transform: translateY(-4px);
+}
+
+body.page-walkin .visitor-dining-times li {
+  border: 1px solid rgba(255, 209, 92, 0.38);
+  border-left: 5px solid #f5ab1d;
+  border-radius: 16px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+body.page-walkin .visitor-dining-times li:hover {
+  box-shadow: 0 14px 26px rgba(8, 34, 16, 0.18);
+  transform: translateX(4px);
+}
+
+/* 7. Contrasting Route & Group Callouts + Archway Finale */
+body.page-walkin .visitor-zones-cta {
+  border: 2px dashed rgba(24, 74, 39, 0.2);
+  border-left: 6px solid #f5ab1d;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ffffff 0%, #fff7df 100%);
+}
+
+body.page-walkin .visitor-group-callout {
+  border: 1px solid rgba(255, 209, 92, 0.4);
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 90% 18%, rgba(255, 209, 92, 0.18), transparent 34%),
+    linear-gradient(135deg, #0b261c 0%, #15452e 100%);
+}
+
+body.page-walkin .walkin-visit-cta {
+  border-radius: 40px;
+  background:
+    radial-gradient(circle at 86% 20%, rgba(255, 209, 92, 0.22), transparent 36%),
+    linear-gradient(135deg, #0b261c 0%, #164931 60%, #103728 100%);
+}
+
+body.page-walkin .walkin-visit-cta > img {
+  border: 6px solid #fffdf7;
+  border-radius: 160px 160px 28px 28px;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 760px) {
+  body.page-walkin .walkin-highlights {
+    padding: 14px 16px;
+  }
+
+  body.page-walkin .walkin-highlights::before,
+  body.page-walkin .walkin-highlights::after {
+    display: none;
+  }
+
+  body.page-walkin .walkin-highlight + .walkin-highlight {
+    border-left: 0;
+  }
+
+  body.page-walkin .walkin-benefit + .walkin-benefit {
+    border-left: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  body.page-walkin .visitor-moment-card:nth-child(odd),
+  body.page-walkin .visitor-moment-card:nth-child(even),
+  body.page-walkin .visitor-paintball-photo img,
+  body.page-walkin .visitor-dining-photo {
+    transform: none;
+  }
+
+  body.page-walkin .visitor-dining-photo {
+    border-radius: 26px;
+  }
+
+  body.page-walkin .walkin-visit-cta > img {
+    border-radius: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.page-walkin .walkin-highlight,
+  body.page-walkin .walkin-attractions-intro .walkin-text-link,
+  body.page-walkin .walkin-attraction-card,
+  body.page-walkin .walkin-attraction-card::after,
+  body.page-walkin .walkin-attraction-card img,
+  body.page-walkin .walkin-benefit,
+  body.page-walkin .visitor-moment-card,
+  body.page-walkin .visitor-moment-card img,
+  body.page-walkin .visitor-paintball-photo img,
+  body.page-walkin .visitor-dining-photo,
+  body.page-walkin .visitor-dining-times li {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   PACKAGE PAGES SHARED REDESIGN SYSTEM (.pkg-*)
+   ========================================================= */
+.pkg-page {
+  background: #fbf7ec;
+}
+
+.pkg-page .site-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 60;
+  padding: 16px 0;
+  background: transparent;
+  transition: background 0.35s ease, padding 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
+}
+
+.pkg-page .site-header.is-scrolled {
+  padding: 10px 0;
+  background: rgba(251, 247, 236, 0.94);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(24, 74, 39, 0.1);
+}
+
+.pkg-page .brand-wordmark {
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.pkg-page .site-header.is-scrolled .brand-wordmark {
+  color: #184a27;
+  text-shadow: none;
+}
+
+.pkg-page .nav-links a,
+.pkg-page .nav-links .nav-dropdown-trigger {
+  color: #fff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.32);
+}
+
+.pkg-page .site-header.is-scrolled .nav-links a,
+.pkg-page .site-header.is-scrolled .nav-links .nav-dropdown-trigger {
+  color: #184a27;
+  text-shadow: none;
+}
+
+.pkg-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  width: 100%;
+  min-height: 700px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(36px, 5vw, 72px);
+  padding: 140px max(clamp(24px, 5vw, 72px), calc(50% - 620px)) 92px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 209, 92, 0.16), transparent 30%),
+    radial-gradient(circle at 82% 24%, rgba(120, 184, 51, 0.2), transparent 34%),
+    linear-gradient(135deg, #0b261c 0%, #15452e 58%, #0e3123 100%);
+}
+
+.pkg-hero::before {
+  position: absolute;
+  z-index: -1;
+  top: -240px;
+  right: -140px;
+  width: 560px;
+  height: 560px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 38px rgba(255, 255, 255, 0.03), 0 0 0 78px rgba(255, 255, 255, 0.02);
+  pointer-events: none;
+}
+
+.pkg-hero-copy {
+  max-width: 580px;
+}
+
+.pkg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 209, 92, 0.36);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffe07d;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pkg-eyebrow--dark {
+  border-color: rgba(24, 74, 39, 0.16);
+  background: #fff2c2;
+  color: #163d2a;
+}
+
+.pkg-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: clamp(3.3rem, 6vw, 5.6rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.94;
+}
+
+.pkg-hero h1 em {
+  display: inline-block;
+  color: #ffd15c;
+  font-family: 'Caveat', cursive;
+  font-size: 1.15em;
+  font-style: normal;
+  letter-spacing: -0.01em;
+}
+
+.pkg-hero-lede {
+  max-width: 500px;
+  margin: 20px 0 0;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: clamp(1rem, 1.35vw, 1.14rem);
+  line-height: 1.72;
+}
+
+.pkg-hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.pkg-hero-chips span {
+  padding: 6px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fffdf7;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.pkg-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.pkg-btn-gold {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe07d 0%, #f5ab1d 100%);
+  color: #133822;
+  font-size: 0.94rem;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 12px 26px rgba(245, 171, 29, 0.34);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pkg-btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(245, 171, 29, 0.45);
+}
+
+.pkg-btn-ghost {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.pkg-btn-ghost:hover {
+  border-color: #ffd15c;
+  background: rgba(255, 209, 92, 0.14);
+  color: #ffd15c;
+  transform: translateY(-2px);
+}
+
+.pkg-hero-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.pkg-hero-frame {
+  position: relative;
+  width: min(440px, 92%);
+  margin: 0;
+  overflow: hidden;
+  border: 6px solid #fffdf7;
+  border-radius: 160px 160px 32px 32px;
+  background: #fffdf7;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.34);
+}
+
+.pkg-hero-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  object-fit: cover;
+}
+
+.pkg-hero-frame figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 18px 15px;
+  color: #163d2a;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.pkg-hero-frame figcaption span {
+  color: #63863d;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pkg-hero-badge {
+  position: absolute;
+  right: 6px;
+  bottom: 24px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 18px;
+  border: 2px dashed rgba(22, 61, 42, 0.28);
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffe07d 0%, #f5ab1d 100%);
+  color: #133822;
+  text-align: center;
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.28);
+  transform: rotate(-4deg);
+}
+
+.pkg-hero-badge span {
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pkg-hero-badge strong {
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1.28rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* Perforated Ticket Stub Strip */
+.pkg-stub {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  width: min(1180px, 92%);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: -34px auto 0;
+  padding: 20px 28px;
+  border: 2px dashed rgba(24, 74, 39, 0.22);
+  border-top: 5px solid #f5ab1d;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #ffffff 0%, #fff9ea 100%);
+  box-shadow: 0 22px 48px rgba(11, 38, 28, 0.14);
+}
+
+.pkg-stub::before,
+.pkg-stub::after {
+  position: absolute;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  border: 2px dashed rgba(24, 74, 39, 0.2);
+  border-radius: 50%;
+  background: #fbf7ec;
+  content: "";
+  transform: translateY(-50%);
+}
+
+.pkg-stub::before {
+  left: -12px;
+}
+
+.pkg-stub::after {
+  right: -12px;
+}
+
+.pkg-stub-item {
+  padding: 6px 16px;
+  text-align: center;
+}
+
+.pkg-stub-item + .pkg-stub-item {
+  border-left: 1px dashed rgba(24, 74, 39, 0.22);
+}
+
+.pkg-stub-item span {
+  display: block;
+  color: #63863d;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pkg-stub-item strong {
+  display: block;
+  margin-top: 4px;
+  color: #163d2a;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 800;
+}
+
+/* Section Wrappers */
+.pkg-section {
+  width: min(1200px, 92%);
+  margin: clamp(60px, 7vw, 96px) auto;
+}
+
+.pkg-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 34px;
+}
+
+.pkg-section-head h2 {
+  margin: 0;
+  color: #163d2a;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+}
+
+.pkg-section-head p:last-child {
+  max-width: 440px;
+  margin: 0;
+  color: #465d4c;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+/* What's Included Sculpted Cards */
+.pkg-includes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.pkg-includes-grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.pkg-include-card {
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: 26px;
+  background: #fffdf7;
+  box-shadow: 0 16px 36px rgba(17, 54, 28, 0.1);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.pkg-include-card:nth-child(odd) {
+  border-radius: 56px 24px 26px 24px;
+}
+
+.pkg-include-card:nth-child(even) {
+  border-radius: 24px 24px 56px 24px;
+}
+
+.pkg-include-card:hover {
+  border-color: #ffd15c;
+  box-shadow: 0 24px 48px rgba(17, 54, 28, 0.16);
+  transform: translateY(-6px);
+}
+
+.pkg-include-card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.pkg-include-card:hover img {
+  transform: scale(1.05);
+}
+
+.pkg-include-body {
+  padding: 18px 20px 22px;
+}
+
+.pkg-include-tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #e9f4df;
+  color: #4b7028;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pkg-include-body h3 {
+  margin: 0 0 8px;
+  color: #163d2a;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1.22rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.pkg-include-body p {
+  margin: 0;
+  color: #465d4c;
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+/* Connected Day Journey Timeline */
+.pkg-journey {
+  position: relative;
+  padding: clamp(34px, 5vw, 60px);
+  border: 1px solid rgba(255, 209, 92, 0.42);
+  border-radius: 38px;
+  background:
+    radial-gradient(circle at 90% 14%, rgba(255, 209, 92, 0.18), transparent 34%),
+    radial-gradient(circle at 10% 86%, rgba(120, 184, 51, 0.18), transparent 36%),
+    linear-gradient(135deg, #0b261c 0%, #15452e 60%, #0f3323 100%);
+  color: #fff;
+  box-shadow: 0 28px 60px rgba(11, 38, 28, 0.22);
+}
+
+.pkg-journey .pkg-section-head h2 {
+  color: #fff;
+}
+
+.pkg-journey .pkg-section-head p:last-child {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.pkg-journey-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.pkg-journey-step {
+  position: relative;
+  z-index: 1;
+  padding: 22px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pkg-journey-step:hover {
+  border-color: rgba(255, 209, 92, 0.6);
+  transform: translateY(-4px);
+}
+
+.pkg-journey-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffe07d 0%, #f5ab1d 100%);
+  color: #133822;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.pkg-journey-step h3 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1.14rem;
+  font-weight: 800;
+}
+
+.pkg-journey-step p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.91rem;
+  line-height: 1.58;
+}
+
+/* Good to Know + Tips Split */
+.pkg-notes-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.pkg-note-card {
+  padding: 28px 30px;
+  border: 1px solid rgba(24, 74, 39, 0.1);
+  border-left: 5px solid #f5ab1d;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 16px 36px rgba(17, 54, 28, 0.08);
+}
+
+.pkg-note-card--green {
+  border-left: 1px solid rgba(255, 209, 92, 0.35);
+  border-color: rgba(255, 209, 92, 0.35);
+  background: linear-gradient(135deg, #0e3022 0%, #164931 100%);
+  color: #fff;
+}
+
+.pkg-note-card h3 {
+  margin: 0 0 14px;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.pkg-note-card ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pkg-note-card li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.pkg-note-card li::before {
+  position: absolute;
+  left: 0;
+  color: #f5ab1d;
+  font-weight: 900;
+  content: "✦";
+}
+
+/* Explore Other Packages Strip */
+.pkg-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pkg-compare-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid rgba(24, 74, 39, 0.12);
+  border-radius: 22px;
+  background: #fffdf7;
+  color: #163d2a;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(17, 54, 28, 0.07);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pkg-compare-card:hover {
+  border-color: #f5ab1d;
+  box-shadow: 0 16px 32px rgba(17, 54, 28, 0.14);
+  transform: translateY(-4px);
+}
+
+.pkg-compare-card span {
+  color: #63863d;
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pkg-compare-card strong {
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.pkg-compare-card em {
+  font-style: normal;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #163d2a;
+}
+
+/* Archway Finale CTA */
+.pkg-cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 56px);
+  padding: clamp(30px, 4.5vw, 54px);
+  border: 1px solid rgba(255, 209, 92, 0.44);
+  border-radius: 38px;
+  background:
+    radial-gradient(circle at 86% 22%, rgba(255, 209, 92, 0.22), transparent 38%),
+    linear-gradient(135deg, #0b261c 0%, #164931 60%, #103728 100%);
+  color: #fff;
+  box-shadow: 0 28px 60px rgba(11, 38, 28, 0.22);
+}
+
+.pkg-cta h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-family: 'Bricolage Grotesque', 'Baloo 2', sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+}
+
+.pkg-cta p:not(.pkg-eyebrow) {
+  max-width: 460px;
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.68;
+}
+
+.pkg-cta-photo {
+  margin: 0;
+}
+
+.pkg-cta-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 28vw, 340px);
+  border: 5px solid #fffdf7;
+  border-radius: 140px 140px 26px 26px;
+  object-fit: cover;
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 960px) {
+  .pkg-hero {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    padding: 132px 6vw 84px;
+  }
+
+  .pkg-stub {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .pkg-stub-item:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .pkg-includes-grid,
+  .pkg-includes-grid--four,
+  .pkg-journey-grid,
+  .pkg-compare-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pkg-notes-grid,
+  .pkg-cta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .pkg-hero {
+    padding: 114px 18px 72px;
+  }
+
+  .pkg-stub {
+    padding: 16px 14px;
+  }
+
+  .pkg-stub::before,
+  .pkg-stub::after {
+    display: none;
+  }
+
+  .pkg-includes-grid,
+  .pkg-includes-grid--four,
+  .pkg-journey-grid,
+  .pkg-compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pkg-cta-photo img {
+    border-radius: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pkg-btn-gold,
+  .pkg-btn-ghost,
+  .pkg-include-card,
+  .pkg-include-card img,
+  .pkg-journey-step,
+  .pkg-compare-card {
+    transition: none;
   }
 }
 
