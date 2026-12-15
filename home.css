@@ -3907,8 +3907,37 @@ body.home-page .site-footer {
    SECTION 3: EDITORIAL CELEBRATIONS BENTO (NON-TEMPLATE)
    ========================================================= */
 .section-celebrations-editorial {
-  padding: 56px 0 68px;
-  background: linear-gradient(180deg, #ffffff 0%, #ffffff 50%, #ffffff 100%);
+  position: relative;
+  isolation: isolate;
+  padding: 72px 0 84px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 15% 18%, rgba(250, 204, 21, 0.12), transparent 22rem),
+    radial-gradient(circle at 88% 80%, rgba(219, 39, 119, 0.12), transparent 24rem),
+    linear-gradient(180deg, #ffffff 0%, #ffffff 50%, #ffffff 100%);
+}
+
+.section-celebrations-editorial::before,
+.section-celebrations-editorial::after {
+  position: absolute;
+  z-index: -1;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(250, 204, 21, 0.22);
+  border-radius: 50%;
+  content: '';
+}
+
+.section-celebrations-editorial::before {
+  top: 48px;
+  right: -96px;
+  box-shadow: 0 0 0 32px rgba(250, 204, 21, 0.045), 0 0 0 64px rgba(250, 204, 21, 0.025);
+}
+
+.section-celebrations-editorial::after {
+  bottom: -130px;
+  left: -70px;
+  border-color: rgba(244, 114, 182, 0.18);
 }
 
 .cel-ed-header {
@@ -3916,56 +3945,76 @@ body.home-page .site-footer {
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 18px;
-  margin-bottom: 30px;
+  gap: 24px;
+  margin-bottom: 38px;
 }
 
 .cel-ed-kicker {
   display: inline-block;
-  padding: 5px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
-  background: rgba(11, 29, 81, 0.09);
+  background: rgba(250, 204, 21, 0.14);
+  border: 1px solid rgba(250, 204, 21, 0.35);
   color: var(--wv-forest);
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.12em;
-  margin-bottom: 8px;
+  margin-bottom: 12px;
 }
 
 .cel-ed-header h2 {
   margin: 0;
   font-family: 'Baloo 2', cursive;
-  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+  font-size: clamp(2.15rem, 4vw, 3.35rem);
   font-weight: 800;
   color: var(--wv-forest);
-  line-height: 1.08;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+}
+
+.cel-ed-header h2 span,
+.cel-ed-header h2 em {
+  display: block;
+}
+
+.cel-ed-header h2 em {
+  color: #facc15;
+  font-family: 'Caveat', cursive;
+  font-size: 1.12em;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.05;
+  transform: rotate(-1deg);
+  transform-origin: left center;
 }
 
 .cel-ed-sub {
   margin: 0;
-  max-width: 44ch;
-  font-size: 0.95rem;
+  max-width: 40ch;
+  padding-left: 18px;
+  border-left: 3px solid #facc15;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--wv-muted);
-  line-height: 1.45;
+  line-height: 1.55;
 }
 
 .cel-bento-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  gap: 20px;
 }
 
 .cel-bento-card {
   position: relative;
-  height: 310px;
-  border-radius: 24px;
+  height: 330px;
+  border-radius: 28px;
   overflow: hidden;
   text-decoration: none;
   color: #ffffff;
-  border: 2px solid rgba(255, 255, 255, 0.85);
-  box-shadow: 0 18px 36px rgba(11, 29, 81, 0.12);
-  transition: transform 0.42s var(--wv-spring), box-shadow 0.42s ease;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: 0 20px 44px rgba(5, 13, 40, 0.28);
+  transition: transform 0.42s var(--wv-spring), box-shadow 0.42s ease, border-color 0.42s ease;
 }
 
 .cel-bento-wide {
@@ -3973,8 +4022,14 @@ body.home-page .site-footer {
 }
 
 .cel-bento-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 26px 48px rgba(11, 29, 81, 0.22);
+  transform: translateY(-8px);
+  border-color: rgba(250, 204, 21, 0.78);
+  box-shadow: 0 30px 58px rgba(5, 13, 40, 0.42);
+}
+
+.cel-bento-card:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 5px;
 }
 
 .cel-bento-card img {
@@ -3986,28 +4041,48 @@ body.home-page .site-footer {
 }
 
 .cel-bento-card:hover img {
-  transform: scale(1.07);
+  transform: scale(1.09);
 }
 
 .cel-bento-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(9, 21, 64, 0.08) 25%, rgba(9, 21, 64, 0.88) 100%);
+  background:
+    linear-gradient(180deg, rgba(9, 21, 64, 0.12) 20%, rgba(9, 21, 64, 0.18) 42%, rgba(9, 21, 64, 0.94) 100%);
+  transition: background 0.42s ease;
+}
+
+.cel-bento-card:hover .cel-bento-scrim {
+  background:
+    linear-gradient(180deg, rgba(9, 21, 64, 0.04) 20%, rgba(9, 21, 64, 0.12) 42%, rgba(9, 21, 64, 0.9) 100%);
 }
 
 .cel-bento-tag {
   position: absolute;
-  top: 16px;
-  left: 16px;
+  top: 18px;
+  left: 18px;
   z-index: 2;
-  padding: 5px 12px;
+  padding: 7px 13px;
   border-radius: 999px;
-  background: rgba(11, 29, 81, 0.86);
-  backdrop-filter: blur(6px);
+  background: rgba(11, 29, 81, 0.82);
+  border: 1px solid rgba(250, 204, 21, 0.32);
+  backdrop-filter: blur(10px);
   color: #facc15;
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.09em;
+}
+
+.cel-bento-number {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.72);
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
 }
 
 .cel-bento-body {
@@ -4016,7 +4091,7 @@ body.home-page .site-footer {
   right: 0;
   bottom: 0;
   z-index: 2;
-  padding: 20px 22px;
+  padding: 24px;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
@@ -4024,9 +4099,9 @@ body.home-page .site-footer {
 }
 
 .cel-bento-body h3 {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-family: 'Baloo 2', cursive;
-  font-size: 1.38rem;
+  font-size: clamp(1.35rem, 2vw, 1.68rem);
   font-weight: 800;
   color: #ffffff;
   line-height: 1.15;
@@ -4034,15 +4109,16 @@ body.home-page .site-footer {
 
 .cel-bento-body p {
   margin: 0;
-  font-size: 0.86rem;
+  max-width: 52ch;
+  font-size: 0.88rem;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.88);
   line-height: 1.35;
 }
 
 .cel-bento-arrow {
-  width: 42px;
-  height: 42px;
+  width: 46px;
+  height: 46px;
   border-radius: 50%;
   background: #facc15;
   color: #0b1d51;
@@ -4249,6 +4325,18 @@ body.home-page .site-footer {
 }
 
 @media (max-width: 960px) {
+  .section-celebrations-editorial {
+    padding: 64px 0 72px;
+  }
+
+  .cel-ed-header {
+    align-items: flex-start;
+  }
+
+  .cel-ed-sub {
+    max-width: 52ch;
+  }
+
   .cel-bento-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -4263,8 +4351,26 @@ body.home-page .site-footer {
 }
 
 @media (max-width: 600px) {
+  .section-celebrations-editorial {
+    padding: 56px 0 64px;
+  }
+
+  .cel-ed-header {
+    margin-bottom: 28px;
+  }
+
+  .cel-ed-header h2 {
+    font-size: clamp(2rem, 10vw, 2.8rem);
+  }
+
+  .cel-ed-sub {
+    padding-left: 14px;
+    font-size: 0.92rem;
+  }
+
   .cel-bento-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .cel-bento-wide {
@@ -4272,7 +4378,22 @@ body.home-page .site-footer {
   }
 
   .cel-bento-card {
-    height: 260px;
+    height: 280px;
+  }
+
+  .cel-bento-tag {
+    top: 15px;
+    left: 15px;
+    max-width: calc(100% - 78px);
+  }
+
+  .cel-bento-number {
+    top: 18px;
+    right: 16px;
+  }
+
+  .cel-bento-body {
+    padding: 20px;
   }
 
   .faq-ed-answer {
@@ -4386,6 +4507,15 @@ body.home-page .site-footer {
 
 .day-chapter.is-lit .chapter-body h3 {
   color: #ffffff;
+}
+
+body.home-page .section-celebrations-editorial .cel-ed-kicker {
+  background: rgba(250, 204, 21, 0.12);
+  color: #facc15;
+}
+
+body.home-page .section-celebrations-editorial .cel-ed-sub {
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .chapter-body p {
@@ -5511,7 +5641,6 @@ body.home-page .site-footer {
   border-radius: 26px;
   overflow: hidden;
   cursor: pointer;
-  border: 2px solid rgba(255, 255, 255, 0.9);
   box-shadow: 0 18px 36px rgba(11, 29, 81, 0.14);
   background: #ffffff;
   color: #111111;
