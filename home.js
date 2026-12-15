@@ -772,97 +772,6 @@
     restartAdvTimer();
   }
 
-  // 10b. One-card celebration carousel
-  const celebrationSlider = document.getElementById('celebrationSlider');
-  const celebrationViewport = celebrationSlider?.querySelector('.cel-slider-viewport');
-  const celebrationTrack = celebrationSlider?.querySelector('.cel-slider-track');
-  const celebrationCards = Array.from(celebrationSlider?.querySelectorAll('.cel-bento-card') || []);
-  const celebrationDots = Array.from(celebrationSlider?.querySelectorAll('.cel-slider-dots button') || []);
-  const celebrationPrev = document.getElementById('celebrationPrev');
-  const celebrationNext = document.getElementById('celebrationNext');
-  const celebrationCounter = celebrationSlider?.querySelector('.cel-slider-counter');
-
-  if (celebrationSlider && celebrationTrack && celebrationCards.length > 0) {
-    let celebrationIdx = 0;
-    let celebrationTimer = null;
-    let touchStartX = 0;
-
-    const updateCelebrationSlider = (nextIdx) => {
-      celebrationIdx = (nextIdx + celebrationCards.length) % celebrationCards.length;
-      celebrationTrack.style.transform = `translateX(-${celebrationIdx * 100}%)`;
-
-      celebrationCards.forEach((card, index) => {
-        const isActive = index === celebrationIdx;
-        card.classList.toggle('is-active', isActive);
-        card.setAttribute('aria-hidden', String(!isActive));
-        card.tabIndex = isActive ? 0 : -1;
-      });
-
-      celebrationDots.forEach((dot, index) => {
-        const isActive = index === celebrationIdx;
-        dot.classList.toggle('is-active', isActive);
-        dot.setAttribute('aria-selected', String(isActive));
-      });
-
-      if (celebrationCounter) {
-        celebrationCounter.textContent = `${String(celebrationIdx + 1).padStart(2, '0')} / ${String(celebrationCards.length).padStart(2, '0')}`;
-      }
-    };
-
-    const restartCelebrationTimer = () => {
-      clearInterval(celebrationTimer);
-      if (!prefersReducedMotion) {
-        celebrationTimer = setInterval(() => updateCelebrationSlider(celebrationIdx + 1), 5000);
-      }
-    };
-
-    celebrationPrev?.addEventListener('click', () => {
-      updateCelebrationSlider(celebrationIdx - 1);
-      restartCelebrationTimer();
-    });
-    celebrationNext?.addEventListener('click', () => {
-      updateCelebrationSlider(celebrationIdx + 1);
-      restartCelebrationTimer();
-    });
-
-    celebrationDots.forEach((dot) => {
-      dot.addEventListener('click', () => {
-        updateCelebrationSlider(Number(dot.dataset.slide) || 0);
-        restartCelebrationTimer();
-      });
-    });
-
-    celebrationViewport?.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft') {
-        updateCelebrationSlider(celebrationIdx - 1);
-        restartCelebrationTimer();
-      }
-      if (event.key === 'ArrowRight') {
-        updateCelebrationSlider(celebrationIdx + 1);
-        restartCelebrationTimer();
-      }
-    });
-
-    celebrationViewport?.addEventListener('touchstart', (event) => {
-      touchStartX = event.changedTouches[0].clientX;
-    }, { passive: true });
-    celebrationViewport?.addEventListener('touchend', (event) => {
-      const delta = event.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(delta) > 45) {
-        updateCelebrationSlider(delta < 0 ? celebrationIdx + 1 : celebrationIdx - 1);
-        restartCelebrationTimer();
-      }
-    }, { passive: true });
-
-    celebrationSlider.addEventListener('mouseenter', () => clearInterval(celebrationTimer));
-    celebrationSlider.addEventListener('mouseleave', restartCelebrationTimer);
-    celebrationSlider.addEventListener('focusin', () => clearInterval(celebrationTimer));
-    celebrationSlider.addEventListener('focusout', restartCelebrationTimer);
-
-    updateCelebrationSlider(0);
-    restartCelebrationTimer();
-  }
-
   // 11. Culinary Safari Meal-Time Highlight & Menu Board Filter
   const mealTabs = document.querySelectorAll('.meal-tab[data-meal]');
   const foodCards = document.querySelectorAll('.food-card[data-meal]');
@@ -1007,3 +916,93 @@
   update(0);
   restart();
 })();
+  // 10b. Celebration slider
+  const celebrationSlider = document.getElementById('celebrationSlider');
+  const celebrationViewport = celebrationSlider?.querySelector('.cel-slider-viewport');
+  const celebrationTrack = celebrationSlider?.querySelector('.cel-slider-track');
+  const celebrationCards = Array.from(celebrationSlider?.querySelectorAll('.cel-bento-card') || []);
+  const celebrationDots = Array.from(celebrationSlider?.querySelectorAll('.cel-slider-dots button') || []);
+  const celebrationPrev = document.getElementById('celebrationPrev');
+  const celebrationNext = document.getElementById('celebrationNext');
+  const celebrationCounter = celebrationSlider?.querySelector('.cel-slider-counter');
+
+  if (celebrationSlider && celebrationTrack && celebrationCards.length > 0) {
+    let celebrationIdx = 0;
+    let celebrationTimer = null;
+    let touchStartX = 0;
+
+    const updateCelebrationSlider = (nextIdx) => {
+      celebrationIdx = (nextIdx + celebrationCards.length) % celebrationCards.length;
+      celebrationTrack.style.transform = `translateX(-${celebrationIdx * 100}%)`;
+
+      celebrationCards.forEach((card, index) => {
+        const isActive = index === celebrationIdx;
+        card.classList.toggle('is-active', isActive);
+        card.setAttribute('aria-hidden', String(!isActive));
+        card.tabIndex = isActive ? 0 : -1;
+      });
+
+      celebrationDots.forEach((dot, index) => {
+        const isActive = index === celebrationIdx;
+        dot.classList.toggle('is-active', isActive);
+        dot.setAttribute('aria-selected', String(isActive));
+      });
+
+      if (celebrationCounter) {
+        celebrationCounter.textContent = `${String(celebrationIdx + 1).padStart(2, '0')} / ${String(celebrationCards.length).padStart(2, '0')}`;
+      }
+    };
+
+    const restartCelebrationTimer = () => {
+      clearInterval(celebrationTimer);
+      if (!prefersReducedMotion) {
+        celebrationTimer = setInterval(() => updateCelebrationSlider(celebrationIdx + 1), 5000);
+      }
+    };
+
+    celebrationPrev?.addEventListener('click', () => {
+      updateCelebrationSlider(celebrationIdx - 1);
+      restartCelebrationTimer();
+    });
+    celebrationNext?.addEventListener('click', () => {
+      updateCelebrationSlider(celebrationIdx + 1);
+      restartCelebrationTimer();
+    });
+
+    celebrationDots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        updateCelebrationSlider(Number(dot.dataset.slide) || 0);
+        restartCelebrationTimer();
+      });
+    });
+
+    celebrationViewport?.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') {
+        updateCelebrationSlider(celebrationIdx - 1);
+        restartCelebrationTimer();
+      }
+      if (event.key === 'ArrowRight') {
+        updateCelebrationSlider(celebrationIdx + 1);
+        restartCelebrationTimer();
+      }
+    });
+
+    celebrationViewport?.addEventListener('touchstart', (event) => {
+      touchStartX = event.changedTouches[0].clientX;
+    }, { passive: true });
+    celebrationViewport?.addEventListener('touchend', (event) => {
+      const delta = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(delta) > 45) {
+        updateCelebrationSlider(delta < 0 ? celebrationIdx + 1 : celebrationIdx - 1);
+        restartCelebrationTimer();
+      }
+    }, { passive: true });
+
+    celebrationSlider.addEventListener('mouseenter', () => clearInterval(celebrationTimer));
+    celebrationSlider.addEventListener('mouseleave', restartCelebrationTimer);
+    celebrationSlider.addEventListener('focusin', () => clearInterval(celebrationTimer));
+    celebrationSlider.addEventListener('focusout', restartCelebrationTimer);
+
+    updateCelebrationSlider(0);
+    restartCelebrationTimer();
+  }

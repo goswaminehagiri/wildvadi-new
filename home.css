@@ -4006,7 +4006,7 @@ body.home-page .site-footer {
   overflow: hidden;
   border-radius: 32px;
   outline: none;
-  box-shadow: 0 28px 70px rgba(5, 13, 40, 0.34);
+  box-shadow: 0 22px 55px rgba(5, 13, 40, 0.18);
 }
 
 .cel-slider-viewport:focus-visible {
@@ -4061,13 +4061,13 @@ body.home-page .site-footer {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(9, 21, 64, 0.12) 20%, rgba(9, 21, 64, 0.18) 42%, rgba(9, 21, 64, 0.94) 100%);
+    linear-gradient(180deg, rgba(9, 21, 64, 0.08) 20%, rgba(9, 21, 64, 0.14) 42%, rgba(9, 21, 64, 0.94) 100%);
   transition: background 0.42s ease;
 }
 
 .cel-bento-card:hover .cel-bento-scrim {
   background:
-    linear-gradient(180deg, rgba(9, 21, 64, 0.04) 20%, rgba(9, 21, 64, 0.12) 42%, rgba(9, 21, 64, 0.9) 100%);
+    linear-gradient(180deg, rgba(9, 21, 64, 0.03) 20%, rgba(9, 21, 64, 0.1) 42%, rgba(9, 21, 64, 0.9) 100%);
 }
 
 .cel-bento-tag {
@@ -4169,7 +4169,7 @@ body.home-page .site-footer {
   padding: 0;
   border: 0;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.38);
+  background: rgba(11, 29, 81, 0.24);
   cursor: pointer;
   transition: width 0.3s var(--wv-spring), background 0.3s ease;
 }
@@ -4194,7 +4194,7 @@ body.home-page .site-footer {
 .cel-slider-counter {
   min-width: 58px;
   margin-right: 4px;
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--wv-muted);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -4203,13 +4203,14 @@ body.home-page .site-footer {
 .cel-slider-arrow {
   width: 48px;
   height: 48px;
-  border: 1px solid rgba(250, 204, 21, 0.42);
+  border: 1px solid rgba(11, 29, 81, 0.16);
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffffff;
+  background: #ffffff;
+  color: var(--wv-forest);
   font-size: 1.15rem;
   font-weight: 800;
   cursor: pointer;
+  box-shadow: 0 8px 22px rgba(11, 29, 81, 0.1);
   transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
 }
 
@@ -4420,6 +4421,14 @@ body.home-page .site-footer {
     max-width: 52ch;
   }
 
+  .cel-bento-card {
+    height: clamp(420px, 60vw, 520px);
+  }
+
+  .cel-bento-body h3 {
+    font-size: clamp(1.55rem, 4vw, 2.2rem);
+  }
+
   .faq-ed-layout {
     grid-template-columns: 1fr;
   }
@@ -4466,21 +4475,9 @@ body.home-page .site-footer {
     font-size: clamp(1.8rem, 9vw, 2.45rem);
   }
 
-  .cel-bento-body p {
-    font-size: 0.88rem;
-  }
-
   .cel-bento-arrow {
     width: 42px;
     height: 42px;
-  }
-
-  .cel-slider-footer {
-    align-items: flex-end;
-  }
-
-  .cel-slider-counter {
-    display: none;
   }
 
   .cel-bento-number {
@@ -4490,6 +4487,14 @@ body.home-page .site-footer {
 
   .cel-bento-body {
     padding: 20px;
+  }
+
+  .cel-slider-footer {
+    align-items: flex-end;
+  }
+
+  .cel-slider-counter {
+    display: none;
   }
 
   .faq-ed-answer {
@@ -4606,12 +4611,12 @@ body.home-page .site-footer {
 }
 
 body.home-page .section-celebrations-editorial .cel-ed-kicker {
-  background: rgba(250, 204, 21, 0.12);
-  color: #facc15;
+  background: rgba(250, 204, 21, 0.14);
+  color: var(--wv-forest);
 }
 
 body.home-page .section-celebrations-editorial .cel-ed-sub {
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--wv-muted);
 }
 
 .chapter-body p {
@@ -6880,13 +6885,16 @@ body.home-page .section-bottom-cta .eyebrow {
 body.home-page .section-celebrations-editorial,
 body.home-page .section-big-gallery-v2 {
   width: 100%;
-  background: linear-gradient(135deg, #091540 0%, #0b1d51 60%, #091540 100%);
-  color: #ffffff;
+  color: var(--wv-forest);
+}
+
+body.home-page .section-celebrations-editorial {
+  background: #ffffff;
 }
 
 body.home-page .section-celebrations-editorial h2,
 body.home-page .section-big-gallery-v2 h2 {
-  color: #ffffff;
+  color: var(--wv-forest);
 }
 
 body.home-page .section-celebrations-editorial h2 em,
@@ -6898,7 +6906,7 @@ body.home-page .section-big-gallery-v2 .eyebrow {
 
 body.home-page .section-celebrations-editorial>.container>p,
 body.home-page .section-big-gallery-v2>.container>p {
-  color: rgba(255, 255, 255, 0.88);
+  color: var(--wv-muted);
 }
 
 body.home-page .section-culinary,
