@@ -29,6 +29,30 @@
     });
   }
 
+  const corporateDropdown = document.querySelector('.nav-links .nav-dropdown');
+  const corporateDropdownTrigger = corporateDropdown?.querySelector('.nav-dropdown-trigger');
+  if (corporateDropdown && corporateDropdownTrigger) {
+    corporateDropdownTrigger.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const open = !corporateDropdown.classList.contains('is-open');
+      corporateDropdown.classList.toggle('is-open', open);
+      corporateDropdownTrigger.setAttribute('aria-expanded', String(open));
+    });
+
+    document.addEventListener('click', (event) => {
+      if (corporateDropdown.contains(event.target)) return;
+      corporateDropdown.classList.remove('is-open');
+      corporateDropdownTrigger.setAttribute('aria-expanded', 'false');
+    });
+
+    corporateDropdown.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      corporateDropdown.classList.remove('is-open');
+      corporateDropdownTrigger.setAttribute('aria-expanded', 'false');
+      corporateDropdownTrigger.focus();
+    });
+  }
+
   // 2. Hero Sun Motes & Subtle Parallax
   const particlesHost = document.getElementById('heroParticles');
   const corpImg = document.getElementById('corpParallaxImg');

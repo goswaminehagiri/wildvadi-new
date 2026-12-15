@@ -627,6 +627,71 @@ body.corporate-page .btn-book-nav {
   font-weight: 600;
 }
 
+/* ================= CORPORATE MEDICAL SUPPORT ================= */
+.corp-medical-section {
+  padding: 70px 0;
+  background: #0b1d51;
+  color: #ffffff;
+}
+
+.corp-medical-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.corp-medical-copy h2 {
+  margin: 14px 0 12px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: clamp(2rem, 3.7vw, 3.15rem);
+  line-height: 1.08;
+}
+
+.corp-medical-copy h2 em {
+  color: #facc15;
+  font-family: 'Kaushan Script', cursive;
+  font-style: normal;
+}
+
+.corp-medical-copy p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.65;
+}
+
+.corp-medical-list {
+  display: grid;
+  gap: 12px;
+}
+
+.corp-medical-list div {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.corp-medical-list span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #facc15;
+  font-size: 1.35rem;
+}
+
+.corp-medical-list strong {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1rem;
+}
+
 /* ================= CORPORATE ACTIVITIES SECTION ================= */
 .section-corp-activities {
   position: relative;
@@ -1801,6 +1866,13 @@ body.corporate-page .event-service-times .event-service-separator {
 
   .enquiry-form-panel {
     padding: 28px 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .corp-medical-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
 }
 

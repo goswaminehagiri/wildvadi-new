@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="home.css" />
   <link rel="stylesheet" href="school-college.css" />
   <link rel="stylesheet" href="event-pages.css" />
+  <link rel="stylesheet" href="group-gallery.css?v=3" />
 </head>
 <body class="home-page school-page">
   <!-- ================= FLOATING HEADER ================= -->
@@ -332,6 +333,19 @@
       </div>
     </section>
 
+    <!-- ================= CAMPUS MEDICAL SUPPORT ================= -->
+    <section class="sc-medical-section" aria-labelledby="sc-medical-title">
+      <div class="container sc-medical-grid">
+        <div class="sc-medical-icon" aria-hidden="true">+</div>
+        <div>
+          <span class="sc-kicker is-coral">MEDICAL CARE ON CAMPUS</span>
+          <h2 id="sc-medical-title">Prepared for <em>Every Student</em></h2>
+          <p>On-site nurse support, a first-aid room, chilled hydration points, and nearby-hospital coordination help staff respond quickly and confidently.</p>
+        </div>
+        <a href="tel:+919599595678" class="btn-sc-primary">Call the Park Help Desk</a>
+      </div>
+    </section>
+
     <!-- ================= 5. STUDENT-FRIENDLY MEAL TIERS ================= -->
     <section class="sc-food-section" id="student-dining">
       <div class="container">
@@ -388,6 +402,44 @@
 
         <div class="sc-diet-note">
           🥗 100% Pure-Veg Kitchen Available &bull; Jain / No-Onion-Garlic &amp; Allergy-Safe Trays Prepared on Prior Request
+        </div>
+      </div>
+    </section>
+
+    <section class="group-gallery-section group-gallery-section--preview group-gallery-section--campus" aria-label="School and college gallery">
+      <div class="container">
+        <div class="group-gallery-heading group-gallery-heading--campus">
+          <div>
+            <span class="group-gallery-kicker">Campus days in focus</span>
+            <h2><span>Big Adventures.</span> <em>Bright Memories.</em></h2>
+          </div>
+          <div class="group-gallery-heading-note">
+            <span aria-hidden="true">01—05</span>
+            <p>One campus story at a time—from first arrivals to the final rain-dance celebration.</p>
+          </div>
+        </div>
+        <div class="group-gallery-slider" data-group-gallery>
+          <div class="group-gallery-viewport" tabindex="0" role="region" aria-label="School and college photo carousel" data-group-gallery-viewport>
+            <div class="group-gallery-track" data-group-gallery-track>
+              <figure class="group-gallery-slide is-active" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0091.jpg" alt="Students arriving for a WildVadi campus outing" /><figcaption class="group-gallery-caption"><span>Campus arrival</span><strong>Start the day together, full of possibilities.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg" alt="Students taking on a high ropes challenge" /><figcaption class="group-gallery-caption"><span>Confidence in action</span><strong>Challenge every comfort zone.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg" alt="College students enjoying paintball" /><figcaption class="group-gallery-caption"><span>Team battles</span><strong>Plan, play and win together.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0025.jpg" alt="Young students enjoying creative outdoor play" /><figcaption class="group-gallery-caption"><span>Curious explorers</span><strong>Make learning feel like an adventure.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg" alt="Students enjoying a rain dance and Splash Zone" /><figcaption class="group-gallery-caption"><span>Grand finale</span><strong>End the trip with music, water and smiles.</strong></figcaption></figure>
+            </div>
+            <button type="button" class="group-gallery-arrow prev" data-group-gallery-prev aria-label="Previous campus photo">‹</button>
+            <button type="button" class="group-gallery-arrow next" data-group-gallery-next aria-label="Next campus photo">›</button>
+          </div>
+          <div class="group-gallery-footer">
+            <div class="group-gallery-dots" role="tablist" aria-label="Choose campus gallery slide">
+              <button type="button" class="group-gallery-dot is-active" data-group-gallery-dot="0" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="3" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="4" role="tab" aria-selected="false" aria-label="Slide 5"></button>
+            </div>
+            <span class="group-gallery-counter" data-group-gallery-counter aria-live="polite">01 / 05</span>
+          </div>
         </div>
       </div>
     </section>
@@ -685,5 +737,6 @@
     </a>
   </aside>
   <script src="school-college.js"></script>
+  <script src="group-gallery.js?v=3"></script>
 </body>
 </html>

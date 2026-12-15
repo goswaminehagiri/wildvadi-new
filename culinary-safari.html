@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore breakfast, lunch, whole-day dishes and rural kitchen favourites at WildVadi Culinary Safari in Gurugram." />
+  <title>Culinary Safari Menu | WildVadi Gurugram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bricolage+Grotesque:wght@600;700;800&family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inner-pages.css" />
+  <link rel="stylesheet" href="culinary-safari.css" />
+</head>
+<body class="inner-page page-culinary-safari">
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="offers.html">Offers &amp; Packages</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Corporate Booking <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="">Team building</a></li>
+            <li><a href="">Corporate Annual Day</a></li>
+            <li><a href="">Corporate Family Day</a></li>
+            <li><a href="">Dealers &amp; Distributors Meet</a></li>
+            <li><a href="">Product Launch &amp; Brand Activation</a></li>
+            <li><a href="">Rewards &amp; Recognition Events</a></li>
+            <li><a href="">Corporate Festival Celebrations</a></li>
+          </ul>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Group Booking <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="school-college-events.html">School &amp; College Outings</a></li>
+            <li><a href="walk-in-visitors.html">Walk-in Visitors &amp; Attractions</a></li>
+            <li><a href="family-events.html">Family Celebrations</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tickets.html" class="btn-book-nav">
+        <span>Book Tickets</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="culinary-hero" aria-labelledby="culinary-title">
+      <div class="culinary-hero-copy">
+        <span class="culinary-eyebrow">A FEAST OF FLAVOURS</span>
+        <h1 id="culinary-title">Taste the <em>Wild Side.</em></h1>
+        <p>From breakfast classics to live street chaat, a full-day feast and rustic village favourites—Culinary Safari keeps every adventure well fed.</p>
+        <div class="culinary-hero-actions">
+          <a href="#menu-guide" class="culinary-btn culinary-btn--yellow">Explore the menu <span aria-hidden="true">↓</span></a>
+          <a href="tickets.html" class="culinary-btn culinary-btn--white">Plan your visit <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <span class="culinary-hero-stamp"><strong>4</strong> menu journeys</span>
+      <span class="culinary-hero-caption">Freshly prepared · Every day</span>
+    </section>
+
+    <section class="culinary-ticker" aria-hidden="true">
+      <div>
+        <span>Breakfast favourites</span><b>✦</b>
+        <span>Royal lunch</span><b>✦</b>
+        <span>Live street chaat</span><b>✦</b>
+        <span>Rural kitchen</span><b>✦</b>
+        <span>Breakfast favourites</span><b>✦</b>
+        <span>Royal lunch</span><b>✦</b>
+        <span>Live street chaat</span><b>✦</b>
+        <span>Rural kitchen</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="culinary-intro" id="menu-guide" aria-labelledby="menu-guide-title">
+      <div class="culinary-intro-copy">
+        <span class="culinary-kicker">PICK YOUR FLAVOUR JOURNEY</span>
+        <h2 id="menu-guide-title">One park.<br /><em>Four delicious moods.</em></h2>
+        <p>Choose a menu below to explore the dishes, timings and atmosphere that fit your day.</p>
+      </div>
+      <div class="culinary-menu-tabs" role="tablist" aria-label="Choose a Culinary Safari menu">
+        <button type="button" class="is-active" data-menu-tab="breakfast" role="tab" aria-selected="true"><span>01</span><strong>Breakfast</strong><small>09:30–11:30</small></button>
+        <button type="button" data-menu-tab="lunch" role="tab" aria-selected="false"><span>02</span><strong>Lunch</strong><small>13:00–15:00</small></button>
+        <button type="button" data-menu-tab="whole-day" role="tab" aria-selected="false"><span>03</span><strong>Whole Day</strong><small>11:30–16:00</small></button>
+        <button type="button" data-menu-tab="rural" role="tab" aria-selected="false"><span>04</span><strong>Rural Kitchen</strong><small>Seasonal</small></button>
+      </div>
+    </section>
+
+    <section class="culinary-menu-showcase" aria-live="polite">
+      <article class="culinary-menu-panel is-active" data-menu-panel="breakfast">
+        <div class="culinary-menu-photo">
+          <img src="https://www.wildvadi.com/assets/images/food5.png" alt="Breakfast dishes at Culinary Safari" />
+          <span>Morning energy</span>
+        </div>
+        <div class="culinary-menu-copy">
+          <span class="culinary-kicker">09:30–11:30 HRS</span>
+          <h2>Breakfast <em>that starts the adventure.</em></h2>
+          <p>Comforting favourites, hot chutneys and a sweet finish to fuel your first park hours.</p>
+          <div class="culinary-dish-grid">
+            <ul>
+              <li>Banarasi Khasta Kachori</li>
+              <li>Aloo Sabzi</li>
+              <li>Chole Bhature</li>
+              <li>Bedmi Poori</li>
+              <li>Hing Aloo Bhaji</li>
+            </ul>
+            <ul>
+              <li>Rava Idli Sambar</li>
+              <li>Kanda Poha Masala</li>
+              <li>Sweet Lassi</li>
+              <li>Tea / Coffee</li>
+              <li>Malai Malpua</li>
+            </ul>
+          </div>
+          <div class="culinary-menu-note"><strong>Also available:</strong> pickle tray, mixed achar and green ambla coriander, lahsooni tikhi and other chutneys.</div>
+        </div>
+      </article>
+
+      <article class="culinary-menu-panel" data-menu-panel="lunch" hidden>
+        <div class="culinary-menu-photo">
+          <img src="https://www.wildvadi.com/assets/images/north-indian-org.jpg" alt="North Indian lunch spread at Culinary Safari" />
+          <span>Royal lunch</span>
+        </div>
+        <div class="culinary-menu-copy">
+          <span class="culinary-kicker">13:00–15:00 HRS</span>
+          <h2>A grand lunch <em>for every appetite.</em></h2>
+          <p>North Indian classics, Chinese favourites, pasta and fresh accompaniments in a generous all-day buffet.</p>
+          <div class="culinary-dish-grid">
+            <ul>
+              <li>Paneer Butter Masala</li>
+              <li>Dal Makhani</li>
+              <li>Veg Birbali</li>
+              <li>Jeera Pulao</li>
+              <li>Butter Naan &amp; Lachha Paratha</li>
+              <li>Chef Special Salad Bar</li>
+            </ul>
+            <ul>
+              <li>Chilli Garlic Noodles</li>
+              <li>Dry Manchurian</li>
+              <li>Veg Fried Rice</li>
+              <li>Penne Arrabbiata</li>
+              <li>Shahi Tukda</li>
+              <li>Moong Dal Halwa</li>
+            </ul>
+          </div>
+          <div class="culinary-menu-note"><strong>Fresh sides:</strong> kachumber, boondi raita, pickle tray, mint-coriander chutney and lahsooni tikhi chutney.</div>
+        </div>
+      </article>
+
+      <article class="culinary-menu-panel" data-menu-panel="whole-day" hidden>
+        <div class="culinary-menu-photo">
+          <img src="https://www.wildvadi.com/assets/images/food1.png" alt="Whole-day chaat and snack menu at Culinary Safari" />
+          <span>All-day favourites</span>
+        </div>
+        <div class="culinary-menu-copy">
+          <span class="culinary-kicker">11:30–16:00 HRS</span>
+          <h2>Snack, sip <em>and keep exploring.</em></h2>
+          <p>Perfect between adventures—crispy chaat, cooling drinks and nostalgic Indian street flavours.</p>
+          <div class="culinary-dish-grid">
+            <ul>
+              <li>Dahi Bhalla</li>
+              <li>Papri Chat</li>
+              <li>Golgappa with assorted pani</li>
+              <li>Chole Samosa Chat</li>
+            </ul>
+            <ul>
+              <li>Hot Jalebi</li>
+              <li>Tea / Coffee</li>
+              <li>Matthi / Namak Pare</li>
+              <li>Fresh refreshments</li>
+            </ul>
+          </div>
+          <div class="culinary-menu-note"><strong>Best for:</strong> quick breaks, family sharing and a mid-day flavour reset.</div>
+        </div>
+      </article>
+
+      <article class="culinary-menu-panel" data-menu-panel="rural" hidden>
+        <div class="culinary-menu-photo">
+          <img src="https://www.wildvadi.com/assets/images/food3.png" alt="Rural kitchen favourites at Culinary Safari" />
+          <span>Village flavours</span>
+        </div>
+        <div class="culinary-menu-copy">
+          <span class="culinary-kicker">SEASONAL SPECIAL</span>
+          <h2>Rustic food <em>with a warm heart.</em></h2>
+          <p>A comforting taste of the countryside, made for slow lunches and shared tables.</p>
+          <div class="culinary-dish-grid">
+            <ul>
+              <li>Sarson Ka Saag</li>
+              <li>Kadi Palak</li>
+              <li>Makke Ki Roti</li>
+            </ul>
+            <ul>
+              <li>Bajre Ki Roti</li>
+              <li>Gehun Ki Roti</li>
+              <li>Chaach &amp; Gud / Shakkar</li>
+            </ul>
+          </div>
+          <div class="culinary-menu-note"><strong>Seasonal note:</strong> rural kitchen favourites are available from October onwards.</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="culinary-gallery" aria-labelledby="culinary-gallery-title">
+      <div class="culinary-gallery-heading">
+        <div><span class="culinary-kicker">FROM THE KITCHEN</span><h2 id="culinary-gallery-title">A feast <em>made for photos.</em></h2></div>
+        <p>Colourful plates, fresh counters and a little something for every kind of foodie.</p>
+      </div>
+      <div class="culinary-gallery-grid">
+        <figure><img src="https://www.wildvadi.com/assets/images/food2.png" alt="Lunch buffet presentation" /><figcaption>Lunch buffet</figcaption></figure>
+        <figure><img src="https://www.wildvadi.com/assets/images/chinese.jpg" alt="Chinese dishes at Culinary Safari" /><figcaption>Chinese favourites</figcaption></figure>
+        <figure><img src="https://www.wildvadi.com/assets/images/pasta.jpg" alt="Italian pasta at Culinary Safari" /><figcaption>Italian pasta</figcaption></figure>
+        <figure><img src="https://www.wildvadi.com/assets/images/side-dishes-org.jpg" alt="Fresh side dishes and chutneys" /><figcaption>Fresh sides</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="culinary-cta" aria-label="Book a WildVadi visit">
+      <div>
+        <span>READY FOR YOUR NEXT BITE?</span>
+        <h2>Come hungry.<br /><em>Leave happy.</em></h2>
+      </div>
+      <a href="tickets.html">Book your WildVadi day <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html#top">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+          <li><a href="culinary-safari.html">Food Menu</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School Picnics</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">College Outings</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li>
+          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms and Conditions</a></li>
+          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety Policies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana - 122002.</p></div>
+  </footer>
+
+  <aside class="site-contact-dock" aria-label="Quick contact links">
+    <a class="site-contact-dock__link site-contact-dock__link--whatsapp" href="https://wa.me/919599595678?text=Hi%20WildVadi%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with WildVadi on WhatsApp">
+      <span class="site-contact-dock__label">WhatsApp</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" /><path d="M9 8.5c.3 2 2.2 3.9 4.2 4.2l1.2-1.1 2 1c-.2 1.4-1.2 2.3-2.7 2.2-3.5-.3-6.1-3-6.4-6.4-.1-1.5.8-2.5 2.2-2.7l1 2L9 8.5Z" /></svg></span>
+    </a>
+    <a class="site-contact-dock__link site-contact-dock__link--email" href="mailto:info@wildvadi.com?subject=WildVadi%20Enquiry" aria-label="Email WildVadi">
+      <span class="site-contact-dock__label">Email</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17z" /><path d="m4 7 8 6 8-6" /></svg></span>
+    </a>
+  </aside>
+
+  <script src="inner-pages.js"></script>
+  <script src="culinary-safari.js"></script>
+</body>
+</html>

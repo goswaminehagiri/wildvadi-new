@@ -772,6 +772,97 @@
     restartAdvTimer();
   }
 
+  // 10b. One-card celebration carousel
+  const celebrationSlider = document.getElementById('celebrationSlider');
+  const celebrationViewport = celebrationSlider?.querySelector('.cel-slider-viewport');
+  const celebrationTrack = celebrationSlider?.querySelector('.cel-slider-track');
+  const celebrationCards = Array.from(celebrationSlider?.querySelectorAll('.cel-bento-card') || []);
+  const celebrationDots = Array.from(celebrationSlider?.querySelectorAll('.cel-slider-dots button') || []);
+  const celebrationPrev = document.getElementById('celebrationPrev');
+  const celebrationNext = document.getElementById('celebrationNext');
+  const celebrationCounter = celebrationSlider?.querySelector('.cel-slider-counter');
+
+  if (celebrationSlider && celebrationTrack && celebrationCards.length > 0) {
+    let celebrationIdx = 0;
+    let celebrationTimer = null;
+    let touchStartX = 0;
+
+    const updateCelebrationSlider = (nextIdx) => {
+      celebrationIdx = (nextIdx + celebrationCards.length) % celebrationCards.length;
+      celebrationTrack.style.transform = `translateX(-${celebrationIdx * 100}%)`;
+
+      celebrationCards.forEach((card, index) => {
+        const isActive = index === celebrationIdx;
+        card.classList.toggle('is-active', isActive);
+        card.setAttribute('aria-hidden', String(!isActive));
+        card.tabIndex = isActive ? 0 : -1;
+      });
+
+      celebrationDots.forEach((dot, index) => {
+        const isActive = index === celebrationIdx;
+        dot.classList.toggle('is-active', isActive);
+        dot.setAttribute('aria-selected', String(isActive));
+      });
+
+      if (celebrationCounter) {
+        celebrationCounter.textContent = `${String(celebrationIdx + 1).padStart(2, '0')} / ${String(celebrationCards.length).padStart(2, '0')}`;
+      }
+    };
+
+    const restartCelebrationTimer = () => {
+      clearInterval(celebrationTimer);
+      if (!prefersReducedMotion) {
+        celebrationTimer = setInterval(() => updateCelebrationSlider(celebrationIdx + 1), 5000);
+      }
+    };
+
+    celebrationPrev?.addEventListener('click', () => {
+      updateCelebrationSlider(celebrationIdx - 1);
+      restartCelebrationTimer();
+    });
+    celebrationNext?.addEventListener('click', () => {
+      updateCelebrationSlider(celebrationIdx + 1);
+      restartCelebrationTimer();
+    });
+
+    celebrationDots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        updateCelebrationSlider(Number(dot.dataset.slide) || 0);
+        restartCelebrationTimer();
+      });
+    });
+
+    celebrationViewport?.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') {
+        updateCelebrationSlider(celebrationIdx - 1);
+        restartCelebrationTimer();
+      }
+      if (event.key === 'ArrowRight') {
+        updateCelebrationSlider(celebrationIdx + 1);
+        restartCelebrationTimer();
+      }
+    });
+
+    celebrationViewport?.addEventListener('touchstart', (event) => {
+      touchStartX = event.changedTouches[0].clientX;
+    }, { passive: true });
+    celebrationViewport?.addEventListener('touchend', (event) => {
+      const delta = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(delta) > 45) {
+        updateCelebrationSlider(delta < 0 ? celebrationIdx + 1 : celebrationIdx - 1);
+        restartCelebrationTimer();
+      }
+    }, { passive: true });
+
+    celebrationSlider.addEventListener('mouseenter', () => clearInterval(celebrationTimer));
+    celebrationSlider.addEventListener('mouseleave', restartCelebrationTimer);
+    celebrationSlider.addEventListener('focusin', () => clearInterval(celebrationTimer));
+    celebrationSlider.addEventListener('focusout', restartCelebrationTimer);
+
+    updateCelebrationSlider(0);
+    restartCelebrationTimer();
+  }
+
   // 11. Culinary Safari Meal-Time Highlight & Menu Board Filter
   const mealTabs = document.querySelectorAll('.meal-tab[data-meal]');
   const foodCards = document.querySelectorAll('.food-card[data-meal]');
@@ -840,17 +931,79 @@
 })();
 
 
-/* ================= EXPANDING ADVENTURE ZONE BLADES ================= */
+/* ================= ADVENTURE ZONE SLIDER ================= */
 (() => {
-  const blades = Array.from(document.querySelectorAll('#advBladesStage .adv-blade'));
-  if (!blades.length) return;
+  const slider = document.getElementById('advSlider');
+  if (!slider) return;
 
-  const activateBlade = (target) => {
-    blades.forEach((b) => b.classList.toggle('is-active', b === target));
+  const viewport = slider.querySelector('[data-adv-viewport]');
+  const track = slider.querySelector('[data-adv-track]');
+  const slides = Array.from(slider.querySelectorAll('[data-adv-slide]'));
+  const dots = Array.from(slider.querySelectorAll('[data-adv-dot]'));
+  const previous = slider.querySelector('[data-adv-prev]');
+  const next = slider.querySelector('[data-adv-next]');
+  const counter = slider.querySelector('[data-adv-counter]');
+  if (!viewport || !track || slides.length === 0) return;
+
+  let activeIndex = 0;
+  let touchStartX = 0;
+  let timer = null;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const visibleCount = () => window.innerWidth <= 760 ? 1 : 3;
+  const maxIndex = () => Math.max(0, slides.length - visibleCount());
+
+  const update = (index) => {
+    activeIndex = Math.min(Math.max(index, 0), maxIndex());
+    const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+    const step = slides[0].getBoundingClientRect().width + gap;
+    track.style.transform = `translate3d(-${activeIndex * step}px, 0, 0)`;
+    slides.forEach((slide, slideIndex) => {
+      const isActive = slideIndex >= activeIndex && slideIndex < activeIndex + visibleCount();
+      slide.classList.toggle('is-active', isActive);
+      slide.setAttribute('aria-hidden', String(!isActive));
+    });
+    dots.forEach((dot, dotIndex) => {
+      const isActive = dotIndex === activeIndex;
+      dot.classList.toggle('is-active', isActive);
+      dot.setAttribute('aria-selected', String(isActive));
+    });
+    if (counter) counter.textContent = `${String(activeIndex + 1).padStart(2, '0')} / ${String(maxIndex() + 1).padStart(2, '0')}`;
   };
 
-  blades.forEach((blade) => {
-    blade.addEventListener('mouseenter', () => activateBlade(blade));
-    blade.addEventListener('click', () => activateBlade(blade));
+  const restart = () => {
+    clearInterval(timer);
+    if (!reduceMotion) timer = setInterval(() => update(activeIndex >= maxIndex() ? 0 : activeIndex + 1), 6000);
+  };
+
+  previous?.addEventListener('click', () => { update(activeIndex <= 0 ? maxIndex() : activeIndex - 1); restart(); });
+  next?.addEventListener('click', () => { update(activeIndex >= maxIndex() ? 0 : activeIndex + 1); restart(); });
+  dots.forEach((dot) => dot.addEventListener('click', () => {
+    update(Number(dot.dataset.advDot) || 0);
+    restart();
+  }));
+
+  viewport.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); update(activeIndex <= 0 ? maxIndex() : activeIndex - 1); restart(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); update(activeIndex >= maxIndex() ? 0 : activeIndex + 1); restart(); }
   });
+  viewport.addEventListener('touchstart', (event) => {
+    touchStartX = event.changedTouches[0].clientX;
+  }, { passive: true });
+  viewport.addEventListener('touchend', (event) => {
+    const distance = event.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(distance) > 45) {
+      const nextIndex = distance < 0 ? (activeIndex >= maxIndex() ? 0 : activeIndex + 1) : (activeIndex <= 0 ? maxIndex() : activeIndex - 1);
+      update(nextIndex);
+      restart();
+    }
+  }, { passive: true });
+  slider.addEventListener('mouseenter', () => clearInterval(timer));
+  slider.addEventListener('mouseleave', restart);
+  slider.addEventListener('focusin', () => clearInterval(timer));
+  slider.addEventListener('focusout', restart);
+  window.addEventListener('resize', () => update(activeIndex));
+
+  update(0);
+  restart();
 })();

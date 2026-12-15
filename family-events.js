@@ -101,77 +101,7 @@
   });
   syncBlueprint();
 
-  // 5. Big Family Photos Slider
-  const sliderShell = document.getElementById('famPhotoSlider');
-  const sliderTrack = document.getElementById('famSliderTrack');
-  const prevBtn = document.getElementById('famSlidePrev');
-  const nextBtn = document.getElementById('famSlideNext');
-  const counterEl = document.getElementById('famSlideCounter');
-  const thumbBtns = Array.from(document.querySelectorAll('#famSliderThumbs .fam-thumb'));
-  const totalSlides = thumbBtns.length;
-
-  if (sliderTrack && totalSlides > 0) {
-    let activeIdx = 0;
-    let autoTimer = null;
-
-    const goToSlide = (idx) => {
-      activeIdx = (idx + totalSlides) % totalSlides;
-      sliderTrack.style.transform = `translateX(-${activeIdx * 100}%)`;
-      if (counterEl) counterEl.textContent = `${activeIdx + 1} / ${totalSlides}`;
-      thumbBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === activeIdx));
-    };
-
-    const startAuto = () => {
-      if (prefersReducedMotion) return;
-      clearInterval(autoTimer);
-      autoTimer = setInterval(() => goToSlide(activeIdx + 1), 4500);
-    };
-
-    const stopAuto = () => clearInterval(autoTimer);
-
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        goToSlide(activeIdx - 1);
-        startAuto();
-      });
-    }
-
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        goToSlide(activeIdx + 1);
-        startAuto();
-      });
-    }
-
-    thumbBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        goToSlide(Number(btn.dataset.slideIdx) || 0);
-        startAuto();
-      });
-    });
-
-    if (sliderShell) {
-      sliderShell.addEventListener('mouseenter', stopAuto);
-      sliderShell.addEventListener('mouseleave', startAuto);
-
-      let touchStartX = 0;
-      sliderShell.addEventListener('touchstart', (e) => {
-        touchStartX = e.changedTouches[0].clientX;
-      }, { passive: true });
-      sliderShell.addEventListener('touchend', (e) => {
-        const diff = e.changedTouches[0].clientX - touchStartX;
-        if (Math.abs(diff) > 40) {
-          goToSlide(diff < 0 ? activeIdx + 1 : activeIdx - 1);
-          startAuto();
-        }
-      }, { passive: true });
-    }
-
-    goToSlide(0);
-    startAuto();
-  }
-
-  // 6. Family Enquiry Form Validation
+  // 5. Family Enquiry Form Validation
   const form = document.getElementById('famEnquiryForm');
   const statusEl = document.getElementById('famFormStatus');
 

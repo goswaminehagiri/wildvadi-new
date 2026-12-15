@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore an adventure zone at WildVadi Adventure Park in Gurugram." />
+  <title>Adventure Zone | WildVadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bricolage+Grotesque:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inner-pages.css" />
+</head>
+<body class="inner-page page-zone-detail">
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="offers.html">Offers &amp; Packages</a></li>
+        <li><a href="zones.html" aria-current="page">Zones</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="tickets.html" class="btn-book-nav"><span>Book Tickets</span><span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="zone-detail-hero">
+      <img id="zoneDetailImage" src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg" alt="" />
+      <div class="zone-detail-overlay" aria-hidden="true"></div>
+      <div class="zone-detail-hero-copy">
+        <a class="zone-detail-back" href="zones.html">← All zones</a>
+        <p class="inner-eyebrow" id="zoneDetailCategory">Adventure zone</p>
+        <h1 id="zoneDetailTitle">Explore WildVadi</h1>
+        <p id="zoneDetailIntro">Discover one of WildVadi's unforgettable park experiences.</p>
+        <div class="inner-actions">
+          <a class="inner-button inner-button--lime" href="tickets.html">Book your visit <span aria-hidden="true">→</span></a>
+          <a class="inner-button" href="zones.html">View all zones <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section zone-detail-content">
+      <div class="inner-content">
+        <div class="zone-detail-layout">
+          <div>
+            <p class="inner-eyebrow">Your experience</p>
+            <h2 id="zoneDetailHeading">A day made for adventure.</h2>
+            <p id="zoneDetailDescription"></p>
+          </div>
+          <div class="zone-detail-facts">
+            <div><span>Experience</span><strong id="zoneDetailExperience"></strong></div>
+            <div><span>Best for</span><strong id="zoneDetailAudience"></strong></div>
+            <div><span>Zone</span><strong id="zoneDetailNumber"></strong></div>
+          </div>
+        </div>
+        <div class="zone-detail-highlights" id="zoneDetailHighlights"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="zones.html">Zones</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="tickets.html">Tickets</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Plan Your Visit</h4>
+        <ul><li><a href="family-events.html">Family Events</a></li><li><a href="school-college-events.html">School Outings</a></li><li><a href="corporate-events.html">Corporate Events</a></li><li><a href="contact.html">Contact Us</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© Wildvadi. All Rights Reserved.</p></div>
+  </footer>
+  <script src="inner-pages.js"></script>
+  <script src="zone-detail.js"></script>
+</body>
+</html>

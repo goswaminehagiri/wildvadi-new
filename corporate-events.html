@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="home.css" />
   <link rel="stylesheet" href="corporate.css" />
   <link rel="stylesheet" href="event-pages.css" />
+  <link rel="stylesheet" href="group-gallery.css" />
+  <link rel="stylesheet" href="corporate-premium.css" />
 </head>
 <body class="home-page corporate-page">
   <!-- ================= FLOATING HEADER ================= -->
@@ -27,16 +29,28 @@
       </button>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="#why-wildvadi">Why WildVadi</a></li>
-        <li><a href="#team-activities">Activities</a></li>
-        <li><a href="#corporate-food">Food &amp; Dining</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="offers.html">Offers &amp; Packages</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Corporate Booking <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="">Team building</a></li>
+            <li><a href="">Corporate Annual Day</a></li>
+            <li><a href="">Corporate Family Day</a></li>
+            <li><a href="">Dealers &amp; Distributors Meet</a></li>
+            <li><a href="">Product Launch &amp; Brand Activation</a></li>
+            <li><a href="">Rewards &amp; Recognition Events</a></li>
+            <li><a href="">Corporate Festival Celebrations</a></li>
+          </ul>
+        </li>
         <li><a href="#corporate-gallery">Gallery</a></li>
-        <li><a href="#corporate-enquiry">Enquire</a></li>
+        <li><a href="#corporate-enquiry">Contact</a></li>
       </ul>
 
       <a href="https://wa.me/919599595678?text=Hi%20WildVadi%2C%20I%27d%20like%20a%20corporate%20or%20group%20quote." class="btn-book-nav" target="_blank" rel="noopener noreferrer">
-        <span>Get Group Quote</span>
+        <span>Book Tickets</span>
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M5 12h14M13 5l7 7-7 7" />
         </svg>
@@ -55,6 +69,8 @@
             <span class="hero-badge-dot" aria-hidden="true"></span>
             <span>CORPORATE OFFSITES &bull; TEAM BUILDING &bull; GURUGRAM</span>
           </div>
+
+          <span class="corp-hero-editorial-note">Built for teams that want<br /><em>more than a day out.</em></span>
 
           <h1 class="corp-hero-title">
             <span class="corp-title-top">Out of Office,</span>
@@ -114,6 +130,25 @@
         <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
           <path d="M0,45 C280,105 560,10 920,58 C1170,92 1330,45 1440,24 L1440,110 L0,110 Z" fill="#ffffff" />
         </svg>
+      </div>
+    </section>
+
+    <!-- ================= CORPORATE TEAM JOURNEY ================= -->
+    <section class="corp-team-journey" aria-labelledby="corp-team-journey-title">
+      <div class="container">
+        <div class="corp-team-journey-heading">
+          <div>
+            <span>YOUR TEAM DAY, BEAUTIFULLY PLANNED</span>
+            <h2 id="corp-team-journey-title">From arrival to <em>high-five.</em></h2>
+          </div>
+          <p>A simple, well-paced plan keeps everyone engaged—from the first welcome to the final team celebration.</p>
+        </div>
+        <div class="corp-team-journey-grid">
+          <article><span>01</span><strong>Arrive Together</strong><p>Warm welcome, group check-in and a clear plan for the day.</p></article>
+          <article><span>02</span><strong>Choose Your Challenge</strong><p>Mix high-adrenaline activities with squad strategy games.</p></article>
+          <article><span>03</span><strong>Refuel &amp; Connect</strong><p>Share fresh breakfast, lunch and live-counter favourites.</p></article>
+          <article><span>04</span><strong>Celebrate the Win</strong><p>Close with recognition, music, photos and shared memories.</p></article>
+        </div>
       </div>
     </section>
 
@@ -198,6 +233,22 @@
             <h3>More Than a Banquet</h3>
             <p>Bring together indoor event space, open-air adventures and customised team experiences in one destination.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CORPORATE MEDICAL SUPPORT ================= -->
+    <section class="corp-medical-section" aria-labelledby="corp-medical-title">
+      <div class="container corp-medical-grid">
+        <div class="corp-medical-copy">
+          <span class="corp-kicker-gold">TEAM CARE &amp; RESPONSE</span>
+          <h2 id="corp-medical-title">Medical support for <em>every team day.</em></h2>
+          <p>Keep your group focused on the experience with on-site first aid, trained medical assistance, and quick hospital coordination if needed.</p>
+        </div>
+        <div class="corp-medical-list">
+          <div><span aria-hidden="true">🩺</span><strong>On-Site First-Aid Room</strong></div>
+          <div><span aria-hidden="true">👩‍⚕️</span><strong>Trained Medical Assistance</strong></div>
+          <div><span aria-hidden="true">🏥</span><strong>Nearby Hospital Coordination</strong></div>
         </div>
       </div>
     </section>
@@ -341,16 +392,16 @@
       <div class="corp-food-marquee-wrap" data-reveal="up">
         <div class="corp-food-track">
           <div class="corp-food-group">
-            <div class="corp-food-slide"><img src="assets/food-paneer.jpg" alt="Paneer curry from the WildVadi menu" loading="lazy" /></div>
-            <div class="corp-food-slide"><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0077.jpg" alt="Food served for guests at WildVadi" loading="lazy" /></div>
-            <div class="corp-food-slide"><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0079.jpg" alt="Guests dining in an indoor event hall" loading="lazy" /></div>
-            <div class="corp-food-slide"><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0074.jpg" alt="Indoor dining space for a group event" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/food5.png" alt="WildVadi breakfast menu" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/north-indian-org.jpg" alt="WildVadi North Indian lunch menu" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/food1.png" alt="WildVadi whole-day menu" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/food3.png" alt="WildVadi rural kitchen menu" loading="lazy" /></div>
           </div>
           <div class="corp-food-group" aria-hidden="true">
-            <div class="corp-food-slide"><img src="assets/food-paneer.jpg" alt="" loading="lazy" /></div>
-            <div class="corp-food-slide"><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0077.jpg" alt="" loading="lazy" /></div>
-            <div class="corp-food-slide"><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0079.jpg" alt="" loading="lazy" /></div>
-            <div class="corp-food-slide"><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0074.jpg" alt="" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/food5.png" alt="" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/north-indian-org.jpg" alt="" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/food1.png" alt="" loading="lazy" /></div>
+            <div class="corp-food-slide"><img src="https://www.wildvadi.com/assets/images/food3.png" alt="" loading="lazy" /></div>
           </div>
         </div>
       </div>
@@ -399,76 +450,45 @@
             <article><strong>Live snacks</strong><p>Golgappa, aloo tikki, jalebi, fries and refreshing drinks.</p></article>
           </div>
           <p class="corp-menu-note">Optional non-vegetarian menu arrangements can be discussed while planning your event.</p>
-          <a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Explore the Culinary Safari menu <span aria-hidden="true">↗</span></a>
+          <a href="culinary-safari.html">Explore the Culinary Safari menu <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <!-- ================= BIG CORPORATE & PARK GALLERY ================= -->
-    <section class="section-cream section-big-gallery-v2" id="corporate-gallery" aria-label="Corporate Outing Gallery">
+    <section class="group-gallery-section group-gallery-section--preview group-gallery-section--corporate" id="corporate-gallery" aria-label="Corporate adventure gallery">
       <div class="container">
-        <div class="big-gal-header" data-reveal="up">
-          <span class="big-gal-kicker">TEAMS IN ACTION</span>
-          <h2>Corporate Moments &amp; Park Vibes</h2>
-          <p>Use the arrows or swipe on touch to explore. Select a photo to view it full screen.</p>
-        </div>
-
-        <div class="corp-gallery-carousel" role="region" aria-label="Corporate and park photo carousel">
-          <button type="button" class="corp-gallery-arrow" id="corpGalPrev" aria-label="Previous park photos" aria-controls="corpGalGrid" disabled>
-            <span aria-hidden="true">‹</span>
-          </button>
-          <div class="big-gal-bento" id="corpGalGrid" role="group" aria-label="WildVadi corporate outing photos" tabindex="0">
-          <button type="button" class="bento-item" data-gal-idx="0" aria-label="View corporate offsite crew photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0031.jpg" alt="Guests gathered for an evening event at WildVadi" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="1" aria-label="View elevated ropes activity photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg" alt="Guests navigating an elevated ropes activity" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="2" aria-label="View paintball arena photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg" alt="Paintball squad match" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="3" aria-label="View outdoor group challenge photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261027-WA0049.jpg" alt="Guests playing volleyball together outdoors" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="4" aria-label="View park seating and relaxation area photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261121-WA0028.jpg" alt="A guest relaxing at a decorated seating area" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="5" aria-label="View mini safari ride photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0056.jpg" alt="Guests riding a colourful mini safari vehicle" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="6" aria-label="View Splash Zone pool photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg" alt="Guests enjoying the Splash Zone pool" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="7" aria-label="View indoor activity area photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0025.jpg" alt="Visitors enjoying an indoor activity area" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="8" aria-label="View WildVadi entrance photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260423-WA0088.jpg" alt="WildVadi park entrance and welcome area" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="9" aria-label="View park exploration photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0014.jpg" alt="Guests exploring activities together" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="10" aria-label="View corporate team activity photo">
-            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0027.jpg" alt="Corporate team enjoying a group activity" loading="lazy" />
-          </button>
-
-          <button type="button" class="bento-item" data-gal-idx="11" aria-label="View WildVadi park photo">
-            <img src="assets/banner.jfif" alt="Families enjoying outdoor adventures at WildVadi" loading="lazy" />
-          </button>
+        <div class="group-gallery-heading group-gallery-heading--corporate">
+          <div>
+            <span class="group-gallery-kicker">WildVadi in action</span>
+            <h2><span>Adventure</span> <em>Gallery.</em></h2>
           </div>
-          <button type="button" class="corp-gallery-arrow" id="corpGalNext" aria-label="Next park photos" aria-controls="corpGalGrid">
-            <span aria-hidden="true">›</span>
-          </button>
+          <div class="group-gallery-heading-note">
+            <span aria-hidden="true">01—05</span>
+            <p>Explore the challenges, celebrations and shared moments that make a corporate day at WildVadi memorable.</p>
+          </div>
+        </div>
+        <div class="group-gallery-slider" data-group-gallery>
+          <div class="group-gallery-viewport" tabindex="0" role="region" aria-label="Corporate photo carousel" data-group-gallery-viewport>
+            <div class="group-gallery-track" data-group-gallery-track>
+              <figure class="group-gallery-slide is-active" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0031.jpg" alt="Corporate team gathered at WildVadi" /><figcaption class="group-gallery-caption"><span>Team energy</span><strong>Come together for a day worth remembering.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg" alt="Colleagues taking on an elevated ropes activity" loading="lazy" /><figcaption class="group-gallery-caption"><span>Shared challenges</span><strong>Build confidence, one adventure at a time.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg" alt="Corporate paintball team challenge" loading="lazy" /><figcaption class="group-gallery-caption"><span>Play together</span><strong>Turn teammates into a winning squad.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261027-WA0049.jpg" alt="Colleagues enjoying an outdoor team game" loading="lazy" /><figcaption class="group-gallery-caption"><span>Group spirit</span><strong>Make room for friendly competition.</strong></figcaption></figure>
+              <figure class="group-gallery-slide" data-group-gallery-slide><img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg" alt="Teams relaxing and enjoying Splash Zone" loading="lazy" /><figcaption class="group-gallery-caption"><span>Unwind together</span><strong>Cool down and celebrate the day.</strong></figcaption></figure>
+            </div>
+            <button type="button" class="group-gallery-arrow prev" data-group-gallery-prev aria-label="Previous corporate photo">‹</button>
+            <button type="button" class="group-gallery-arrow next" data-group-gallery-next aria-label="Next corporate photo">›</button>
+          </div>
+          <div class="group-gallery-footer">
+            <div class="group-gallery-dots" role="tablist" aria-label="Choose corporate gallery slide">
+              <button type="button" class="group-gallery-dot is-active" data-group-gallery-dot="0" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="3" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+              <button type="button" class="group-gallery-dot" data-group-gallery-dot="4" role="tab" aria-selected="false" aria-label="Slide 5"></button>
+            </div>
+            <span class="group-gallery-counter" data-group-gallery-counter aria-live="polite">01 / 05</span>
+          </div>
         </div>
       </div>
     </section>
@@ -676,5 +696,6 @@
     </a>
   </aside>
   <script src="corporate.js"></script>
+  <script src="group-gallery.js"></script>
 </body>
 </html>
