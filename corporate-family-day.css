@@ -1,0 +1,518 @@
+/* =========================================================
+   WILDVADI CORPORATE FAMILY DAY - FESTIVE CARNIVAL EDITION
+   ========================================================= */
+
+.family-day-page {
+  --fd-navy: #0b1d51;
+  --fd-pink: #db2777;
+  --fd-gold: #facc15;
+  --fd-sky: #0284c7;
+  --fd-cream: #fffdf7;
+  --fd-soft-sky: #eff6ff;
+  --fd-muted: #475569;
+  background: #ffffff;
+  color: var(--fd-navy);
+}
+
+.family-day-page .site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  padding: 10px clamp(14px, 3vw, 42px);
+}
+
+.family-day-page .nav-container {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 7px 18px;
+  border: 1px solid rgba(11, 29, 81, 0.12);
+  box-shadow: 0 10px 28px rgba(11, 29, 81, 0.16);
+}
+
+.family-day-page .nav-links a,
+.family-day-page .nav-links .nav-dropdown-trigger {
+  color: #0b1d51;
+  font-weight: 700;
+}
+
+/* ---------------- 1. CORPORATE FAMILY DAY ART BANNER ---------------- */
+.fd-art-banner {
+  padding-top: 0;
+  background: #ffffff;
+}
+
+.fd-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.fd-art-banner__image {
+  position: relative;
+  line-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.fd-art-banner__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fd-banner-strip {
+  background: var(--fd-navy);
+  color: #ffffff;
+  padding: 16px 0;
+  border-bottom: 3px solid var(--fd-gold);
+}
+
+.fd-banner-strip__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.fd-banner-strip__inner p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.fd-banner-strip__inner strong {
+  color: var(--fd-gold);
+}
+
+.fd-banner-strip__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fd-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  background: var(--fd-pink);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.93rem;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(219, 39, 119, 0.28);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.fd-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(219, 39, 119, 0.38);
+}
+
+.fd-btn-glass {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.91rem;
+  text-decoration: none;
+  backdrop-filter: blur(8px);
+  transition: background 0.22s ease;
+}
+
+.fd-btn-glass:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------------- 2. SECTION HEADERS ---------------- */
+.fd-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.fd-kicker {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fd-pink);
+  margin-bottom: 8px;
+}
+
+.fd-sec-head h2 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  line-height: 1.12;
+  color: var(--fd-navy);
+}
+
+.fd-sec-head h2 em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--fd-pink);
+}
+
+.fd-sec-head p {
+  margin: 0;
+  max-width: 48ch;
+  color: var(--fd-muted);
+  font-size: 0.98rem;
+}
+
+/* ---------------- 3. GENERATION PASSPORT ---------------- */
+.fd-gen-section {
+  padding: clamp(64px, 7vw, 96px) 0;
+  background: #ffffff;
+}
+
+.fd-gen-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.fd-gen-tab {
+  padding: 16px;
+  border-radius: 20px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.22s ease;
+}
+
+.fd-gen-tab strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--fd-navy);
+  margin-bottom: 3px;
+}
+
+.fd-gen-tab span {
+  font-size: 0.8rem;
+  color: var(--fd-muted);
+}
+
+.fd-gen-tab.is-active {
+  background: var(--fd-navy);
+  border-color: var(--fd-navy);
+  box-shadow: 0 14px 28px rgba(11, 29, 81, 0.16);
+}
+
+.fd-gen-tab.is-active strong {
+  color: var(--fd-gold);
+}
+
+.fd-gen-tab.is-active span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.fd-gen-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 28px;
+  align-items: center;
+  padding: clamp(22px, 3vw, 34px);
+  border-radius: 28px;
+  background: linear-gradient(135deg, #eff6ff 0%, #fdf2f8 100%);
+  border: 1.5px solid rgba(11, 29, 81, 0.08);
+}
+
+.fd-gen-media {
+  border-radius: 22px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10.5;
+  box-shadow: 0 18px 36px rgba(11, 29, 81, 0.12);
+}
+
+.fd-gen-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fd-gen-copy h3 {
+  margin: 0 0 10px;
+  font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+  color: var(--fd-navy);
+}
+
+.fd-gen-copy p {
+  margin: 0 0 18px;
+  font-size: 0.98rem;
+  color: var(--fd-muted);
+}
+
+.fd-gen-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.fd-gen-list li {
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--fd-navy);
+}
+
+/* ---------------- 4. CARNIVAL & FAMILY ZONES ---------------- */
+.fd-zones-section {
+  padding: clamp(64px, 7vw, 96px) 0;
+  background: #f8fafc;
+}
+
+.fd-zones-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.fd-zone-card {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  overflow: hidden;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 14px 32px rgba(11, 29, 81, 0.06);
+}
+
+.fd-zone-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+}
+
+.fd-zone-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fd-zone-tag {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--fd-pink);
+  margin-bottom: 6px;
+}
+
+.fd-zone-body h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--fd-navy);
+}
+
+.fd-zone-body p {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  color: var(--fd-muted);
+}
+
+.fd-zone-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.fd-zone-chips span {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: var(--fd-navy);
+  font-size: 0.77rem;
+  font-weight: 700;
+}
+
+/* ---------------- 5. INTERACTIVE FAMILY DAY PLANNER ---------------- */
+.fd-planner-section {
+  padding: clamp(64px, 7vw, 98px) 0;
+  background: var(--fd-navy);
+  color: #ffffff;
+}
+
+.fd-planner-section .fd-kicker {
+  color: var(--fd-gold);
+}
+
+.fd-planner-section .fd-sec-head h2 {
+  color: #ffffff;
+}
+
+.fd-planner-section .fd-sec-head h2 em {
+  color: var(--fd-gold);
+}
+
+.fd-planner-section .fd-sec-head p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.fd-planner-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
+  gap: 24px;
+}
+
+.fd-planner-box {
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.fd-planner-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--fd-gold);
+  margin-bottom: 10px;
+}
+
+.fd-toggle-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.fd-toggle-btn {
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fd-toggle-btn.is-active {
+  background: var(--fd-pink);
+  border-color: var(--fd-pink);
+}
+
+.fd-planner-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fd-planner-inputs label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.fd-planner-inputs select,
+.fd-planner-inputs input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(7, 19, 56, 0.78);
+  color: #ffffff;
+  font-family: inherit;
+}
+
+.fd-summary-box {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(7, 19, 56, 0.65);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  margin-bottom: 20px;
+}
+
+.fd-summary-box h3 {
+  margin: 0 0 10px;
+  color: var(--fd-gold);
+}
+
+.fd-summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 7px;
+  font-size: 0.9rem;
+}
+
+.fd-planner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fd-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  background: var(--fd-gold);
+  color: var(--fd-navy);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1024px) {
+  .fd-gen-panel,
+  .fd-zones-grid,
+  .fd-planner-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .fd-gen-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .fd-gen-tabs,
+  .fd-gen-list,
+  .fd-zone-card,
+  .fd-planner-inputs {
+    grid-template-columns: 1fr;
+  }
+}

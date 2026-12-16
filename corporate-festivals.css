@@ -1,0 +1,476 @@
+/* =========================================================
+   WILDVADI CORPORATE FESTIVAL CELEBRATIONS
+   ========================================================= */
+
+.festivals-page {
+  --cf-navy: #0b1d51;
+  --cf-pink: #db2777;
+  --cf-gold: #facc15;
+  --cf-muted: #475569;
+  background: #ffffff;
+  color: var(--cf-navy);
+}
+
+.festivals-page .site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  padding: 10px clamp(14px, 3vw, 42px);
+}
+
+.festivals-page .nav-container {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 7px 18px;
+  border: 1px solid rgba(11, 29, 81, 0.12);
+  box-shadow: 0 10px 28px rgba(11, 29, 81, 0.16);
+}
+
+.festivals-page .nav-links a,
+.festivals-page .nav-links .nav-dropdown-trigger {
+  color: #0b1d51;
+  font-weight: 700;
+}
+
+/* ---------------- 1. CORPORATE FESTIVALS ART BANNER ---------------- */
+.cf-art-banner {
+  padding-top: 0;
+  background: #ffffff;
+}
+
+.cf-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.cf-art-banner__image {
+  position: relative;
+  line-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.cf-art-banner__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cf-banner-strip {
+  background: var(--cf-navy);
+  color: #ffffff;
+  padding: 16px 0;
+  border-bottom: 3px solid var(--cf-gold);
+}
+
+.cf-banner-strip__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.cf-banner-strip__inner p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.cf-banner-strip__inner strong {
+  color: var(--cf-gold);
+}
+
+.cf-banner-strip__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cf-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #facc15 0%, #fde047 100%);
+  color: var(--cf-navy);
+  font-weight: 800;
+  font-size: 0.93rem;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(250, 204, 21, 0.28);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.cf-btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(250, 204, 21, 0.4);
+}
+
+.cf-btn-glass {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.91rem;
+  text-decoration: none;
+  backdrop-filter: blur(8px);
+  transition: background 0.22s ease;
+}
+
+.cf-btn-glass:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------------- 2. SECTION HEADERS ---------------- */
+.cf-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.cf-kicker {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cf-pink);
+  margin-bottom: 6px;
+}
+
+.cf-sec-head h2 {
+  margin: 0;
+  font-size: clamp(1.85rem, 3.1vw, 2.65rem);
+  line-height: 1.12;
+  color: var(--cf-navy);
+}
+
+.cf-sec-head h2 em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--cf-pink);
+}
+
+.cf-sec-head p {
+  margin: 0;
+  max-width: 48ch;
+  color: var(--cf-muted);
+  font-size: 0.96rem;
+}
+
+/* ---------------- 3. 6 FESTIVAL & CARNIVAL EXPERIENCES ---------------- */
+.cf-grid-section {
+  padding: clamp(58px, 6.5vw, 90px) 0;
+  background: #ffffff;
+}
+
+.cf-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cf-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 14px 32px rgba(11, 29, 81, 0.06);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.cf-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 44px rgba(11, 29, 81, 0.12);
+}
+
+.cf-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.cf-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cf-card-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(11, 29, 81, 0.9);
+  color: var(--cf-gold);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cf-card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cf-card-body h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: var(--cf-navy);
+}
+
+.cf-card-body p {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  color: var(--cf-muted);
+  line-height: 1.55;
+}
+
+.cf-card-chips {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cf-card-chips span {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #fdf2f8;
+  color: #9d174d;
+  font-size: 0.77rem;
+  font-weight: 700;
+}
+
+/* ---------------- 4. INTERACTIVE FESTIVAL PLANNER ---------------- */
+.cf-planner-section {
+  padding: clamp(60px, 6.5vw, 94px) 0;
+  background: linear-gradient(145deg, #0b1d51 0%, #24124d 58%, #4c0d3d 100%);
+  color: #ffffff;
+}
+
+.cf-planner-section .cf-kicker {
+  color: var(--cf-gold);
+}
+
+.cf-planner-section .cf-sec-head h2 {
+  color: #ffffff;
+}
+
+.cf-planner-section .cf-sec-head h2 em {
+  color: var(--cf-gold);
+}
+
+.cf-planner-section .cf-sec-head p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.cf-mode-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.cf-mode-tab {
+  padding: 11px 20px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cf-mode-tab.is-active {
+  background: var(--cf-gold);
+  border-color: var(--cf-gold);
+  color: var(--cf-navy);
+}
+
+.cf-mode-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.cf-mode-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cf-mode-card span {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(250, 204, 21, 0.22);
+  color: var(--cf-gold);
+  font-size: 0.72rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.cf-mode-card strong {
+  display: block;
+  font-size: 0.96rem;
+  margin-bottom: 5px;
+}
+
+.cf-mode-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cf-config-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(300px, 0.9fr);
+  gap: 24px;
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cf-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--cf-gold);
+  margin-bottom: 10px;
+}
+
+.cf-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.cf-toggle-chip {
+  padding: 9px 15px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cf-toggle-chip.is-active {
+  background: var(--cf-pink);
+  border-color: var(--cf-pink);
+}
+
+.cf-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cf-inputs label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.cf-inputs select,
+.cf-inputs input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(11, 29, 81, 0.82);
+  color: #ffffff;
+  font-family: inherit;
+}
+
+.cf-summary-panel {
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(11, 29, 81, 0.72);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.cf-summary-panel h3 {
+  margin: 0 0 10px;
+  color: var(--cf-gold);
+}
+
+.cf-summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 7px;
+  font-size: 0.88rem;
+}
+
+.cf-summary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1024px) {
+  .cf-config-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .cf-cards-grid,
+  .cf-mode-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .cf-cards-grid,
+  .cf-mode-strip,
+  .cf-inputs {
+    grid-template-columns: 1fr;
+  }
+}
