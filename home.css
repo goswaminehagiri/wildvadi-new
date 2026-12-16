@@ -6885,13 +6885,19 @@ body.home-page .section-highlight-glance h2,
 body.home-page .section-highlight-glance h3,
 body.home-page .section-highlight-glance p,
 body.home-page .section-highlight-glance strong,
-body.home-page .section-moments h2,
-body.home-page .section-moments p,
-body.home-page .section-testimonials h2,
-body.home-page .section-testimonials .section-sub,
 body.home-page .section-bottom-cta h2,
 body.home-page .section-bottom-cta p {
   color: #fff;
+}
+
+body.home-page .section-moments h2,
+body.home-page .section-testimonials h2 {
+  color: #0b1d51;
+}
+
+body.home-page .section-moments p,
+body.home-page .section-testimonials .section-sub {
+  color: #475569;
 }
 
 body.home-page .section-moments .eyebrow,
@@ -6907,10 +6913,17 @@ body.home-page .section-big-gallery-v2 {
 }
 
 body.home-page .section-celebrations-editorial {
-  background: #ffffff;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(250, 204, 21, 0.16), transparent 36%),
+    radial-gradient(circle at 88% 82%, rgba(219, 39, 119, 0.22), transparent 38%),
+    linear-gradient(145deg, #071338 0%, #0b1d51 55%, #162e73 100%);
+  color: #ffffff;
 }
 
-body.home-page .section-celebrations-editorial h2,
+body.home-page .section-celebrations-editorial h2 {
+  color: #ffffff;
+}
+
 body.home-page .section-big-gallery-v2 h2 {
   color: var(--wv-forest);
 }
@@ -6922,7 +6935,29 @@ body.home-page .section-big-gallery-v2 .eyebrow {
   color: #facc15;
 }
 
-body.home-page .section-celebrations-editorial>.container>p,
+body.home-page .section-celebrations-editorial .cel-ed-kicker {
+  background: rgba(250, 204, 21, 0.16);
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #facc15;
+}
+
+body.home-page .section-celebrations-editorial .cel-ed-sub,
+body.home-page .section-celebrations-editorial>.container>p {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+body.home-page .section-celebrations-editorial .cel-slider-dots button {
+  background: rgba(255, 255, 255, 0.34);
+}
+
+body.home-page .section-celebrations-editorial .cel-slider-dots button.is-active {
+  background: #facc15;
+}
+
+body.home-page .section-celebrations-editorial .cel-slider-counter {
+  color: rgba(255, 255, 255, 0.88);
+}
+
 body.home-page .section-big-gallery-v2>.container>p {
   color: var(--wv-muted);
 }
@@ -6948,4 +6983,79 @@ body.home-page .section-culinary .eyebrow,
 body.home-page .section-day-editorial .eyebrow,
 body.home-page .section-faqs-pro .eyebrow {
   color: #0b1d51;
+}
+
+/* ---------------- CONSISTENT HOMEPAGE SECTION SPACING ---------------- */
+body.home-page .home-highlight {
+  padding: clamp(40px, 4.5vw, 56px) 0 clamp(28px, 3vw, 40px);
+}
+
+body.home-page .section-adventures-blades {
+  padding: clamp(32px, 3.5vw, 44px) 0 clamp(36px, 4vw, 52px);
+}
+
+body.home-page .section-highlight-glance {
+  padding: 10px 0 clamp(36px, 4vw, 50px);
+}
+
+body.home-page .section-culinary {
+  padding: clamp(48px, 5.2vw, 68px) 0;
+}
+
+body.home-page .section-story-editorial {
+  padding: clamp(48px, 5.2vw, 68px) 0 clamp(30px, 3.4vw, 42px);
+}
+
+body.home-page .section-celebrations-editorial {
+  padding: clamp(52px, 5.5vw, 72px) 0;
+}
+
+body.home-page .home-birthday-spotlight {
+  padding: clamp(32px, 3.6vw, 46px) 0 clamp(48px, 5.2vw, 66px);
+}
+
+body.home-page .section-day-editorial {
+  padding: clamp(48px, 5.2vw, 68px) 0;
+}
+
+body.home-page .section-moments {
+  padding: clamp(56px, 6vw, 76px) 0;
+}
+
+body.home-page .section-big-gallery-v2 {
+  padding: clamp(48px, 5.2vw, 68px) 0 clamp(32px, 3.4vw, 44px);
+}
+
+body.home-page .section-testimonials {
+  padding: clamp(48px, 5.2vw, 66px) 0;
+}
+
+body.home-page .section-faqs-pro {
+  padding: clamp(48px, 5.2vw, 68px) 0;
+}
+
+body.home-page .section-bottom-cta {
+  padding: clamp(64px, 7vw, 90px) 0;
+}
+
+@media (max-width: 680px) {
+  body.home-page .home-highlight,
+  body.home-page .section-adventures-blades,
+  body.home-page .section-culinary,
+  body.home-page .section-story-editorial,
+  body.home-page .section-celebrations-editorial,
+  body.home-page .home-birthday-spotlight,
+  body.home-page .section-day-editorial,
+  body.home-page .section-big-gallery-v2,
+  body.home-page .section-testimonials,
+  body.home-page .section-faqs-pro {
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  body.home-page .section-moments,
+  body.home-page .section-bottom-cta {
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
 }
