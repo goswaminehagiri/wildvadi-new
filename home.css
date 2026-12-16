@@ -2987,14 +2987,45 @@ body.home-page .btn-book-nav:hover svg {
 .cta-inner {
   position: relative;
   z-index: 3;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: clamp(32px, 4.5vw, 52px) clamp(22px, 4vw, 48px);
+  border-radius: 32px;
+  background: rgba(7, 19, 56, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(250, 204, 21, 0.42);
+  box-shadow: 0 28px 64px rgba(4, 10, 32, 0.48);
+}
+
+.cta-kicker {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(250, 204, 21, 0.16);
+  border: 1px solid rgba(250, 204, 21, 0.48);
+  color: #facc15;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
 }
 
 .cta-inner h2 {
-  margin: 0 0 26px;
+  margin: 0 0 10px;
   font-family: 'Baloo 2', cursive;
-  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-size: clamp(2.1rem, 4vw, 3.25rem);
   font-weight: 800;
+  line-height: 1.06;
   color: #ffffff;
+}
+
+.cta-sub {
+  margin: 0 auto 24px;
+  max-width: 52ch;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .cta-wild-script {
@@ -3007,7 +3038,23 @@ body.home-page .btn-book-nav:hover svg {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 16px;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.cta-trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cta-trust-pills span {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .btn-forest-glass {
@@ -7022,6 +7069,14 @@ body.home-page .section-day-editorial p,
 body.home-page .section-faqs-pro h2,
 body.home-page .section-faqs-pro p {
   color: #111111;
+}
+
+body.home-page .section-day-editorial .day-stage-caption p {
+  color: rgba(255, 255, 255, 0.96);
+}
+
+body.home-page .section-day-editorial .day-chapter.is-lit .chapter-body p {
+  color: rgba(255, 255, 255, 0.88);
 }
 
 body.home-page .section-culinary .eyebrow,
