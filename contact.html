@@ -141,8 +141,11 @@
                 <textarea id="contactEnquiryMessage" name="message" rows="5" maxlength="1200" required></textarea>
               </label>
             </div>
-            <p class="contact-enquiry-note">Submitting opens your email app with the enquiry details. Review and send the message to complete your enquiry.</p>
-            <button class="inner-button inner-button--lime contact-enquiry-submit" type="submit">Continue in email <span aria-hidden="true">↗</span></button>
+            <p class="contact-enquiry-note">Choose to open your enquiry in your email app or send it directly on WhatsApp.</p>
+            <div class="contact-enquiry-actions" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <button class="inner-button inner-button--lime contact-enquiry-submit" type="submit">Continue in email <span aria-hidden="true">↗</span></button>
+              <button class="inner-button contact-enquiry-whatsapp" id="contactWhatsappBtn" type="button">Send on WhatsApp <span aria-hidden="true">↗</span></button>
+            </div>
             <p class="contact-enquiry-status" id="contactEnquiryStatus" role="status" aria-live="polite" hidden></p>
           </form>
         </div>

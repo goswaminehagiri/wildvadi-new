@@ -123,5 +123,36 @@
       statusEl.textContent = `Wonderful, ${hostName}! Our Family Celebrations host will reach out within 2 hours with cabana options and custom pricing.`;
       form.reset();
     });
+
+    const famWhatsappBtn = document.getElementById('famWhatsappBtn');
+    if (famWhatsappBtn) {
+      famWhatsappBtn.addEventListener('click', () => {
+        const hostName = form.hostName.value.trim();
+        const phone = form.phone.value.trim();
+        if (!hostName || !phone) {
+          statusEl.hidden = false;
+          statusEl.className = 'fam-form-status is-error';
+          statusEl.textContent = 'Please enter your Name and Phone / WhatsApp number.';
+          return;
+        }
+        const occasion = form.occasion?.value || '';
+        const guests = form.guests?.value || '';
+        const date = form.date?.value || 'Flexible';
+        const notes = form.notes?.value.trim() || '';
+        const msg = [
+          'Hi WildVadi Family Celebrations Desk,',
+          `Name: ${hostName}`,
+          `Phone: ${phone}`,
+          `Occasion: ${occasion}`,
+          `Guests: ${guests}`,
+          `Preferred Date: ${date}`,
+          notes ? `Notes: ${notes}` : ''
+        ].filter(Boolean).join('\n');
+        statusEl.hidden = false;
+        statusEl.className = 'fam-form-status is-success';
+        statusEl.textContent = 'Opening WhatsApp with your Family Celebration enquiry...';
+        window.open(`https://wa.me/919599595678?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+      });
+    }
   }
 })();

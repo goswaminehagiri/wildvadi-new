@@ -2330,6 +2330,48 @@ a {
   box-shadow: 0 18px 42px rgba(11, 29, 81, 0.08);
 }
 
+.footer-seo {
+  position: relative;
+  z-index: 1;
+  margin-top: 24px;
+  padding: 16px 20px;
+  border-top: 1px solid rgba(11, 29, 81, 0.12);
+  border-bottom: 1px solid rgba(11, 29, 81, 0.12);
+  text-align: center;
+}
+
+.footer-seo-title {
+  display: block;
+  margin-bottom: 7px;
+  color: #db2777;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.footer-seo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.76rem;
+  line-height: 2;
+}
+
+.footer-seo p span {
+  margin: 0 8px;
+  color: #cbd5e1;
+}
+
+.footer-seo a {
+  color: #334155;
+  text-decoration: none;
+}
+
+.footer-seo a:hover {
+  color: #db2777;
+  text-decoration: underline;
+}
+
 .footer-brand {
   padding: 18px;
   border: 1px solid rgba(236, 72, 153, 0.2);

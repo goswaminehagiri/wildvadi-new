@@ -93,4 +93,40 @@
     status.textContent = `Thank you, ${name}. Our business events desk will contact you with a tailored proposal.`;
     form.reset();
   });
+
+  const miceWhatsappBtn = document.getElementById('miceWhatsappBtn');
+  miceWhatsappBtn?.addEventListener('click', () => {
+    if (!form) return;
+    const data = new FormData(form);
+    const name = String(data.get('name') || '').trim();
+    const company = String(data.get('company') || '').trim();
+    const email = String(data.get('email') || '').trim();
+    const phone = String(data.get('phone') || '').trim();
+    const eventType = String(data.get('event') || '').trim();
+    const guests = String(data.get('guests') || '').trim();
+    const brief = String(data.get('brief') || '').trim();
+
+    if (!name || !email || !phone) {
+      status.hidden = false;
+      status.className = 'mice-form-status is-error';
+      status.textContent = 'Please add your name, work email and phone number.';
+      return;
+    }
+
+    const msg = [
+      'Hi WildVadi Business Events Desk,',
+      `Name: ${name}`,
+      company ? `Company: ${company}` : '',
+      `Email: ${email}`,
+      `Phone: ${phone}`,
+      `Format: ${eventType}`,
+      `Guests: ${guests}`,
+      brief ? `Brief: ${brief}` : ''
+    ].filter(Boolean).join('\n');
+
+    status.hidden = false;
+    status.className = 'mice-form-status is-success';
+    status.textContent = 'Opening WhatsApp with your MICE proposal brief...';
+    window.open(`https://wa.me/919599595678?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+  });
 })();

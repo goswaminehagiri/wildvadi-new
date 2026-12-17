@@ -457,12 +457,17 @@
               <textarea id="famNotes" name="notes" rows="3" placeholder="Tell us about theme colours, cake table, or elder seating needs..."></textarea>
             </div>
 
-            <button type="submit" class="btn-fam-primary">
-              <span>Request Celebration Quote</span>
-              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7" />
-              </svg>
-            </button>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <button type="submit" class="btn-fam-primary">
+                <span>Request Celebration Quote</span>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+              <button type="button" class="btn-fam-primary" id="famWhatsappBtn" style="background:#0b1d51;color:#facc15;">
+                <span>Send on WhatsApp ↗</span>
+              </button>
+            </div>
 
             <div class="fam-form-status" id="famFormStatus" hidden role="status"></div>
           </form>

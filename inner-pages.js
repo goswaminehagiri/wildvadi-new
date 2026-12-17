@@ -97,6 +97,36 @@
       contactEnquiryStatus.textContent = 'Your email app should open with the enquiry details. Review and send the message to complete your enquiry.';
       window.location.href = `mailto:info@wildvadi.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
+
+    const contactWhatsappBtn = document.getElementById('contactWhatsappBtn');
+    if (contactWhatsappBtn) {
+      contactWhatsappBtn.addEventListener('click', () => {
+        const formData = new FormData(contactEnquiryForm);
+        const name = String(formData.get('name') || '').trim();
+        const email = String(formData.get('email') || '').trim();
+        const phone = String(formData.get('phone') || '').trim();
+        const enquiryType = String(formData.get('enquiryType') || '').trim();
+        const message = String(formData.get('message') || '').trim();
+
+        if (!name || !email || !enquiryType || !message) {
+          contactEnquiryStatus.hidden = false;
+          contactEnquiryStatus.textContent = 'Please complete your name, email, enquiry topic and message before sending on WhatsApp.';
+          return;
+        }
+
+        const waText = [
+          `Hi WildVadi (${enquiryType} Enquiry),`,
+          `Name: ${name}`,
+          `Email: ${email}`,
+          `Phone: ${phone || 'Not provided'}`,
+          `Message: ${message}`,
+        ].join('\n');
+
+        contactEnquiryStatus.hidden = false;
+        contactEnquiryStatus.textContent = 'Opening WhatsApp with your enquiry details...';
+        window.open(`https://wa.me/919599595678?text=${encodeURIComponent(waText)}`, '_blank', 'noopener,noreferrer');
+      });
+    }
   }
 
   const offerFilters = document.querySelectorAll('[data-offer-filter]');

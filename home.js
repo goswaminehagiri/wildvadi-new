@@ -520,7 +520,7 @@
   const revNext = document.getElementById('revNext');
   const writeReviewBtn = document.getElementById('writeReviewBtn');
   const scoreBadgeLink = document.getElementById('scoreBadgeLink');
-  const scorePlatLogo = document.getElementById('scorePlatLogo');
+  const scorePlatName = document.getElementById('scorePlatName');
   const scorePlatNum = document.getElementById('scorePlatNum');
   const scorePlatCount = document.getElementById('scorePlatCount');
 
@@ -549,12 +549,7 @@
       const isTrip = platformForBox === 'tripadvisor';
       if (scoreBadgeLink) scoreBadgeLink.href = isTrip ? TRIPADVISOR_REVIEW_URL : GOOGLE_REVIEW_URL;
       if (writeReviewBtn) writeReviewBtn.href = isTrip ? TRIPADVISOR_REVIEW_URL : GOOGLE_REVIEW_URL;
-      if (scorePlatLogo) {
-        scorePlatLogo.src = isTrip
-          ? 'https://www.wildvadi.com/assets/images/google/tripads.png'
-          : 'https://www.wildvadi.com/assets/images/google/google-rating.png';
-        scorePlatLogo.alt = isTrip ? 'Tripadvisor' : 'Google';
-      }
+      if (scorePlatName) scorePlatName.textContent = isTrip ? 'Tripadvisor' : 'Google';
       if (scorePlatNum) scorePlatNum.textContent = isTrip ? '5.0' : '4.6';
       if (scorePlatCount) {
         scorePlatCount.textContent = isTrip ? 'Based on 3 TripAdvisor reviews' : 'Based on 63 Google reviews';
@@ -863,6 +858,22 @@
   const maxIndex = () => Math.max(0, slides.length - visibleCount());
 
   const update = (index) => {
+    if (slider.closest('.section-adventures-blades')) {
+      activeIndex = Math.min(Math.max(index, 0), slides.length - 1);
+      track.style.transform = 'none';
+      slides.forEach((slide, slideIndex) => {
+        const isActive = slideIndex === activeIndex;
+        slide.classList.toggle('is-active', isActive);
+        slide.setAttribute('aria-hidden', String(!isActive));
+      });
+      dots.forEach((dot, dotIndex) => {
+        const isActive = dotIndex === activeIndex;
+        dot.classList.toggle('is-active', isActive);
+        dot.setAttribute('aria-selected', String(isActive));
+      });
+      if (counter) counter.textContent = `${String(activeIndex + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+      return;
+    }
     activeIndex = Math.min(Math.max(index, 0), maxIndex());
     const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
     const step = slides[0].getBoundingClientRect().width + gap;
@@ -882,19 +893,42 @@
 
   const restart = () => {
     clearInterval(timer);
-    if (!reduceMotion) timer = setInterval(() => update(activeIndex >= maxIndex() ? 0 : activeIndex + 1), 6000);
+    if (!reduceMotion) timer = setInterval(() => {
+      const limit = heroMode() ? heroMax() : maxIndex();
+      update(activeIndex >= limit ? 0 : activeIndex + 1);
+    }, 6000);
   };
 
-  previous?.addEventListener('click', () => { update(activeIndex <= 0 ? maxIndex() : activeIndex - 1); restart(); });
-  next?.addEventListener('click', () => { update(activeIndex >= maxIndex() ? 0 : activeIndex + 1); restart(); });
+  const heroMode = () => Boolean(slider.closest('.section-adventures-blades'));
+  const heroMax = () => slides.length - 1;
+  previous?.addEventListener('click', () => {
+    const limit = heroMode() ? heroMax() : maxIndex();
+    update(activeIndex <= 0 ? limit : activeIndex - 1);
+    restart();
+  });
+  next?.addEventListener('click', () => {
+    const limit = heroMode() ? heroMax() : maxIndex();
+    update(activeIndex >= limit ? 0 : activeIndex + 1);
+    restart();
+  });
   dots.forEach((dot) => dot.addEventListener('click', () => {
     update(Number(dot.dataset.advDot) || 0);
     restart();
   }));
 
   viewport.addEventListener('keydown', (event) => {
-    if (event.key === 'ArrowLeft') { event.preventDefault(); update(activeIndex <= 0 ? maxIndex() : activeIndex - 1); restart(); }
-    if (event.key === 'ArrowRight') { event.preventDefault(); update(activeIndex >= maxIndex() ? 0 : activeIndex + 1); restart(); }
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      const limit = heroMode() ? heroMax() : maxIndex();
+      update(activeIndex <= 0 ? limit : activeIndex - 1);
+      restart();
+    }
+    if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      const limit = heroMode() ? heroMax() : maxIndex();
+      update(activeIndex >= limit ? 0 : activeIndex + 1);
+      restart();
+    }
   });
   viewport.addEventListener('touchstart', (event) => {
     touchStartX = event.changedTouches[0].clientX;
@@ -902,7 +936,8 @@
   viewport.addEventListener('touchend', (event) => {
     const distance = event.changedTouches[0].clientX - touchStartX;
     if (Math.abs(distance) > 45) {
-      const nextIndex = distance < 0 ? (activeIndex >= maxIndex() ? 0 : activeIndex + 1) : (activeIndex <= 0 ? maxIndex() : activeIndex - 1);
+      const limit = heroMode() ? heroMax() : maxIndex();
+      const nextIndex = distance < 0 ? (activeIndex >= limit ? 0 : activeIndex + 1) : (activeIndex <= 0 ? limit : activeIndex - 1);
       update(nextIndex);
       restart();
     }

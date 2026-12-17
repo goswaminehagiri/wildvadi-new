@@ -163,7 +163,10 @@
         <div class="mice-field"><label for="miceEvent">Event Format</label><select id="miceEvent" name="event"><option>Conference</option><option>Incentive Day</option><option>Exhibition</option><option>Leadership Offsite</option><option>Product Launch</option></select></div>
         <div class="mice-field"><label for="miceGuests">Expected Guests</label><select id="miceGuests" name="guests"><option>50–100</option><option>100–250</option><option>250–500</option><option>500–1,000</option><option>1,000+</option></select></div>
         <div class="mice-field mice-field--wide"><label for="miceBrief">Event Brief</label><textarea id="miceBrief" name="brief" rows="4" placeholder="Tell us about your goals, preferred date, setup or special requirements..."></textarea></div>
-        <button type="submit" class="mice-submit">Request a Tailored Proposal <span aria-hidden="true">→</span></button>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;grid-column:1/-1;">
+          <button type="submit" class="mice-submit">Request a Tailored Proposal <span aria-hidden="true">→</span></button>
+          <button type="button" class="mice-submit" id="miceWhatsappBtn" style="background:#0b1d51;color:#facc15;">Send on WhatsApp <span aria-hidden="true">↗</span></button>
+        </div>
         <p class="mice-form-status" id="miceFormStatus" role="status" hidden></p>
       </form>
     </section>

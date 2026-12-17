@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Read WildVadi park guides, team outing stories, and family day tips in Gurugram." />
+  <title>Story Detail | WildVadi Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Lora:ital,wght@0,600;1,600&family=Nunito:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="blogs.css" />
+</head>
+
+<body class="blog-journal-page">
+  <!-- ================= FLOATING HEADER ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="offers.html">Offers &amp; Packages</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Corporate Booking <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="team-building.html">Team building</a></li>
+            <li><a href="corporate-annual-day.html">Corporate Annual Day</a></li>
+            <li><a href="corporate-family-day.html">Corporate Family Day</a></li>
+            <li><a href="dealers-meet.html">Dealers &amp; Distributors Meet</a></li>
+            <li><a href="product-launch.html">Product Launch &amp; Brand Activation</a></li>
+            <li><a href="rewards-recognition.html">Rewards &amp; Recognition Events</a></li>
+            <li><a href="corporate-festivals.html">Corporate Festival Celebrations</a></li>
+          </ul>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Group Booking <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="school-college-events.html">School &amp; College Outings</a></li>
+            <li><a href="walk-in-visitors.html">Walk-in Visitors &amp; Attractions</a></li>
+            <li><a href="family-events.html">Family Celebrations</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="tickets.html" class="btn-book-nav">
+        <span>Book Tickets</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <div class="bd-progress-bar" id="bdProgressBar" aria-hidden="true"></div>
+
+  <main>
+    <!-- 1. PALE-BLUE EDITORIAL HEADER BAND -->
+    <section class="bd-ed-header">
+      <div class="container bd-ed-header-inner">
+        <span class="bd-ed-watermark" aria-hidden="true">W</span>
+        <div class="bd-ed-header-copy">
+          <div class="bd-ed-top-row">
+            <a href="blogs.html" class="bd-ed-back">&#8592; ALL STORIES</a>
+            <button type="button" class="bd-ed-share" id="bdShareBtn">SHARE &#8599;</button>
+          </div>
+          <span class="bd-ed-cat" id="bdCategory">VISITOR GUIDE</span>
+          <h1 id="bdTitle">Make a Day of Your Next Park Visit in Gurugram</h1>
+          <p class="bd-ed-byline">
+            <span id="bdAuthor">WILDVADI EDITORIAL TEAM</span>
+            <span aria-hidden="true">&bull;</span>
+            <time id="bdDate">SEPTEMBER 15, 2025</time>
+            <span aria-hidden="true">&bull;</span>
+            <span id="bdReadTime">6 MIN READ</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TWO-COLUMN EDITORIAL BODY + OVERLAPPING PORTRAIT SIDEBAR -->
+    <section class="bd-ed-body-section">
+      <div class="container bd-ed-grid">
+        <!-- Left: Editorial Prose + Structured Guide -->
+        <article class="bd-ed-main">
+          <p class="bd-ed-lead" id="bdExcerpt"></p>
+          <div class="bd-ed-intro-prose" id="bdIntroProse"></div>
+
+          <blockquote class="bd-ed-quote" id="bdQuoteBox">
+            <p id="bdQuoteText"></p>
+          </blockquote>
+
+          <div class="bd-ed-plan">
+            <h2 class="bd-ed-plan-title" id="bdPlanTitle">Park Day Guide</h2>
+            <div class="bd-ed-specs">
+              <div><span>ZONES</span><strong>12 Park Zones</strong></div>
+              <div><span>TIMING</span><strong>9 AM – 6 PM</strong></div>
+              <div><span>PRE-BOOK</span><strong>Save 50% Online</strong></div>
+            </div>
+
+            <div class="bd-ed-split">
+              <div class="bd-ed-takeaways">
+                <h3>Quick Takeaways</h3>
+                <ul id="bdHighlights"></ul>
+              </div>
+              <div class="bd-ed-steps" id="bdBody"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Right: Overlapping Portrait Photo + Editorial Sidebar -->
+        <aside class="bd-ed-sidebar">
+          <figure class="bd-ed-portrait">
+            <img id="bdImage" src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg" alt="WildVadi park story" />
+          </figure>
+
+          <div class="bd-ed-about">
+            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0031.jpg" alt="WildVadi Adventure Park Gurugram" loading="lazy" />
+            <h3>About WildVadi</h3>
+            <p>Spread across 15+ green acres in Sector 59, Gurugram, WildVadi brings together 50+ adventure activities, family play zones, and 40+ freshly prepared Culinary Safari dishes.</p>
+          </div>
+
+          <div class="bd-ed-more">
+            <h3>Looking for More?</h3>
+            <div class="bd-ed-cat-strips">
+              <a href="zone-detail.html?zone=catch-the-sky">
+                <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0080.jpg" alt="Sky Thrills" loading="lazy" />
+                <span>Sky Thrills</span>
+              </a>
+              <a href="family-events.html">
+                <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260208-WA0042.jpg" alt="Family Play" loading="lazy" />
+                <span>Family Play</span>
+              </a>
+              <a href="team-building.html">
+                <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg" alt="Team Battles" loading="lazy" />
+                <span>Team Battles</span>
+              </a>
+              <a href="culinary-safari.html">
+                <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0077.jpg" alt="Culinary Safari" loading="lazy" />
+                <span>Culinary Safari</span>
+              </a>
+              <a href="zone-detail.html?zone=splash-zone">
+                <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg" alt="Splash Zone" loading="lazy" />
+                <span>Splash Zone</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="bd-ed-promo">
+            <img src="assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261121-WA0028.jpg" alt="Plan your WildVadi visit" loading="lazy" />
+            <div class="bd-ed-promo-overlay">
+              <span>WildVadi Passes</span>
+              <a href="tickets.html">Book Tickets &#8594;</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="bd-related-section" aria-label="More WildVadi stories">
+      <div class="container">
+        <h2>More Stories &amp; Guides</h2>
+        <div class="bj-ed-grid" id="bdRelatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html#top">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+          <li><a href="culinary-safari.html">Food Menu</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="team-building.html">Team Building</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">School &amp; College Outings</a></li>
+          <li><a href="family-events.html">Family Celebrations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank"
+              rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank"
+              rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana -
+        122002.</p>
+    </div>
+  </footer>
+
+  <script src="blogs-data.js"></script>
+  <script>
+    (() => {
+      const posts = window.WILDVADI_BLOGS || [];
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('post');
+      const post = posts.find((p) => p.slug === slug) || posts[0];
+      if (!post) return;
+
+      document.title = `${post.title} | WildVadi Journal`;
+      document.getElementById('bdCategory').textContent = post.category.toUpperCase();
+      document.getElementById('bdDate').textContent = post.date.toUpperCase();
+      document.getElementById('bdReadTime').textContent = post.readTime.toUpperCase();
+      document.getElementById('bdAuthor').textContent = post.author.toUpperCase();
+      document.getElementById('bdTitle').textContent = post.title;
+      document.getElementById('bdExcerpt').textContent = post.excerpt;
+      document.getElementById('bdPlanTitle').textContent = post.title;
+
+      const img = document.getElementById('bdImage');
+      img.src = post.image;
+      img.alt = post.imageAlt;
+
+      const firstSec = post.sections[0];
+      const introProse = document.getElementById('bdIntroProse');
+      if (introProse && firstSec) {
+        introProse.innerHTML = firstSec.paragraphs
+          .map((p, idx) => `<p class="${idx === 0 ? 'bd-dropcap' : ''}">${p}</p>`)
+          .join('');
+      }
+
+      const quoteText = document.getElementById('bdQuoteText');
+      if (quoteText) {
+        quoteText.textContent = firstSec?.tip || post.highlights[0] || post.excerpt;
+      }
+
+      const remaining = post.sections.slice(1);
+      const stepsToRender = remaining.length ? remaining : post.sections;
+      document.getElementById('bdBody').innerHTML = stepsToRender
+        .map(
+          (sec, idx) => `
+          <div class="bd-ed-step">
+            <div class="bd-ed-step-head">
+              <span class="bd-ed-step-num">${idx + 1}</span>
+              <h4>${sec.heading}</h4>
+            </div>
+            ${sec.paragraphs.map((p) => `<p>${p}</p>`).join('')}
+            ${sec.image ? `<figure class="bd-ed-step-fig"><img src="${sec.image}" alt="${sec.imageAlt || sec.heading}" loading="lazy" /></figure>` : ''}
+          </div>`
+        )
+        .join('');
+
+      document.getElementById('bdHighlights').innerHTML = post.highlights
+        .map((item) => `<li>${item}</li>`)
+        .join('');
+
+      const shareBtn = document.getElementById('bdShareBtn');
+      if (shareBtn) {
+        shareBtn.addEventListener('click', async () => {
+          try {
+            if (navigator.share) {
+              await navigator.share({ title: post.title, url: window.location.href });
+            } else if (navigator.clipboard) {
+              await navigator.clipboard.writeText(window.location.href);
+              shareBtn.textContent = 'Link Copied ✓';
+              setTimeout(() => { shareBtn.textContent = 'Share Story ↗'; }, 2000);
+            }
+          } catch (_) { }
+        });
+      }
+
+      const progressBar = document.getElementById('bdProgressBar');
+      window.addEventListener('scroll', () => {
+        if (!progressBar) return;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        progressBar.style.width = `${pct}%`;
+      }, { passive: true });
+
+      const related = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
+      document.getElementById('bdRelatedGrid').innerHTML = related
+        .map(
+          (item) => `
+          <a class="bj-ed-card" href="blog-detail.html?post=${encodeURIComponent(item.slug)}">
+            <div class="bj-ed-card-media"><img src="${item.image}" alt="${item.imageAlt}" loading="lazy" /></div>
+            <div class="bj-ed-card-body">
+              <span class="bj-ed-card-cat">${item.category}</span>
+              <h3>${item.title}</h3>
+              <p>${item.excerpt}</p>
+              <div class="bj-ed-card-foot">
+                <span>${item.readTime.toUpperCase()}</span>
+                <span aria-hidden="true">&#8594;</span>
+              </div>
+            </div>
+          </a>`
+        )
+        .join('');
+    })();
+  </script>
+  <script src="inner-pages.js"></script>
+</body>
+
+</html>
