@@ -64,48 +64,433 @@
   </header>
   <main>
     <section class="tickets-hero" aria-label="Book WildVadi tickets">
-      <h1 class="tickets-hero-title">Book WildVadi tickets</h1>
-      <p class="tickets-hero-title">Choose your ticket quantities and visit date to estimate your day-out total.</p>
-      <div class="tickets-hero-poster-wrap">
-        <img class="tickets-hero-poster" src="assets/ticket.png"
-          alt="WildVadi activities including ziplining, sky cycling, sky roller, ATV rides, hot air balloon and jungle safari."
-          fetchpriority="high" />
-        <a class="tickets-hero-link tickets-hero-link--activities" href="index.html#attractions"
-          aria-label="Explore WildVadi activities"></a>
+      <div class="tickets-hero-backdrop" aria-hidden="true">
+        <span class="tickets-hero-shape tickets-hero-shape--sun"></span>
+        <span class="tickets-hero-shape tickets-hero-shape--ring"></span>
+        <span class="tickets-hero-shape tickets-hero-shape--stripe"></span>
+      </div>
+      <div class="tickets-hero-inner">
+        <div class="tickets-hero-copy">
+          <p class="tickets-hero-eyebrow">Your next adventure is waiting</p>
+          <h1>Pick a day.<br /><em>Make it wild.</em></h1>
+          <p class="tickets-hero-description">One pass. Big thrills. All-day memories.</p>
+          <p class="tickets-hero-subtitle">Choose your pass, pick your date and get ready for a day full of excitement at WildVadi.</p>
+          <ul class="tickets-hero-benefits" aria-label="Ticket benefits">
+            <li>Up to 50% pre-booking savings</li>
+            <li>All-day adventure experiences</li>
+            <li>Family-friendly attractions</li>
+          </ul>
+          <a class="tickets-hero-cta" href="#ticket-cart">Explore Tickets <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="tickets-hero-summary" aria-label="Ticket booking summary">
+          <p class="tickets-hero-summary-label">Planning your wild day</p>
+          <h2>Booking summary</h2>
+          <div class="tickets-hero-summary-pass">
+            <span>Pass</span>
+            <strong>Adventure Pass</strong>
+          </div>
+          <label for="heroVisitDate">Visit date</label>
+          <input id="heroVisitDate" type="date" />
+          <div class="tickets-hero-summary-row">
+            <span>Tickets</span>
+            <strong>Choose below</strong>
+          </div>
+          <a href="#ticket-cart">View passes <span aria-hidden="true">↓</span></a>
+        </aside>
       </div>
     </section>
 
-    <section class="inner-section ticket-cart-section" id="ticket-cart">
-      <div class="inner-content">
-        <div class="inner-section-head ticket-cart-heading">
-          <div><p class="inner-eyebrow">Plan your visit</p><h2>Choose your tickets.</h2></div>
-          <p>Pick your guests and visit date. Your estimated total updates as you go.</p>
-        </div>
-        <div class="ticket-facts-bar">
-          <div><span class="ticket-fact-icon" aria-hidden="true">◷</span><span>Park hours</span><strong>Mon–Sun · 9 AM–6 PM</strong></div>
-          <div><span class="ticket-fact-icon ticket-fact-icon--offer" aria-hidden="true">%</span><span>Pre-book online</span><strong>Save 50% on tickets</strong></div>
-          <div><span class="ticket-fact-icon ticket-fact-icon--people" aria-hidden="true">+</span><span>Ticket rates</span><strong>Per person · INR</strong></div>
-        </div>
-        <div class="ticket-cart-layout">
-          <div class="ticket-options" aria-label="Choose ticket quantities">
-            <div class="ticket-options-heading"><span>Ticket type</span><span>Price</span><span>Guests</span></div>
-            <article class="ticket-option" data-ticket-key="child" data-ticket-price="799"><div class="ticket-option-name"><span class="ticket-type-mark ticket-type-mark--child">K</span><div><h3>Kids</h3><p>Below 4 feet</p></div></div><div class="ticket-option-price"><strong>₹799</strong><span>per person</span></div><div class="ticket-quantity"><button type="button" data-quantity-step="-1" aria-label="Remove one kids ticket">−</button><input type="number" min="0" max="99" value="0" inputmode="numeric" data-ticket-quantity aria-label="Number of kids tickets" /><button type="button" data-quantity-step="1" aria-label="Add one kids ticket">+</button></div></article>
-            <article class="ticket-option" data-ticket-key="adult" data-ticket-price="1399"><div class="ticket-option-name"><span class="ticket-type-mark ticket-type-mark--adult">A</span><div><h3>Adults</h3><p>Standard entry</p></div></div><div class="ticket-option-price"><strong>₹1,399</strong><span>per person</span></div><div class="ticket-quantity"><button type="button" data-quantity-step="-1" aria-label="Remove one adult ticket">−</button><input type="number" min="0" max="99" value="0" inputmode="numeric" data-ticket-quantity aria-label="Number of adult tickets" /><button type="button" data-quantity-step="1" aria-label="Add one adult ticket">+</button></div></article>
-            <article class="ticket-option" data-ticket-key="senior" data-ticket-price="1199"><div class="ticket-option-name"><span class="ticket-type-mark ticket-type-mark--senior">S</span><div><h3>Senior citizens</h3><p>Above 60 years</p></div></div><div class="ticket-option-price"><strong>₹1,199</strong><span>per person</span></div><div class="ticket-quantity"><button type="button" data-quantity-step="-1" aria-label="Remove one senior ticket">−</button><input type="number" min="0" max="99" value="0" inputmode="numeric" data-ticket-quantity aria-label="Number of senior tickets" /><button type="button" data-quantity-step="1" aria-label="Add one senior ticket">+</button></div></article>
-            <p class="ticket-rate-note">Published ticket rates. Final availability and offer eligibility are confirmed at checkout.</p>
+    <section class="ticket-passes-section" aria-labelledby="ticket-passes-title">
+      <div class="ticket-passes-inner">
+        <div class="ticket-passes-heading">
+          <div>
+            <p class="inner-eyebrow">Find your adventure</p>
+            <h2 id="ticket-passes-title">Choose your ticket experience</h2>
           </div>
-          <aside class="ticket-cart-summary" aria-label="Your ticket cart">
-            <div class="ticket-cart-summary-top"><div><span>Your day out</span><h3>Booking summary</h3></div><span class="ticket-cart-bag" aria-hidden="true">✓</span></div>
-            <label for="visitDate">Visit date</label><input id="visitDate" type="date" required />
-            <div class="ticket-cart-hours"><span>Park hours</span><strong>9:00 AM – 6:00 PM</strong></div>
-            <div class="ticket-cart-lines"><div data-cart-line="child" hidden><span>Kids <b data-line-quantity></b></span><strong data-line-total></strong></div><div data-cart-line="adult" hidden><span>Adults <b data-line-quantity></b></span><strong data-line-total></strong></div><div data-cart-line="senior" hidden><span>Seniors <b data-line-quantity></b></span><strong data-line-total></strong></div></div>
-            <div class="ticket-cart-total-row"><span>Guests</span><strong id="cartGuestCount">0</strong></div>
-            <div class="ticket-cart-total-row ticket-cart-subtotal"><span>Ticket subtotal</span><strong id="cartSubtotal">₹0</strong></div>
-            <div class="ticket-cart-discount"><span>Pre-book offer estimate · 50%</span><strong id="cartDiscount">−₹0</strong></div>
-            <div class="ticket-cart-total-row ticket-cart-total"><span>Estimated total</span><strong id="cartTotal">₹0</strong></div>
-            <a class="inner-button ticket-checkout-button" id="ticketCheckout" href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer">Continue to checkout <span aria-hidden="true">↗</span></a>
-            <p class="ticket-cart-status" id="ticketCartStatus" role="status" aria-live="polite">Estimate includes the advertised pre-book offer. Confirm selections and final price on the official booking site.</p>
+          <p>Proposed passes for concept presentation. Final inclusions and prices should be confirmed with the actual WildVadi ticket packages.</p>
+        </div>
+        <div class="ticket-passes-grid">
+          <article class="ticket-pass-card ticket-pass-card--family">
+            <img src="assets/family-meadow.jpg" alt="Family enjoying an outdoor day together" />
+            <div class="ticket-pass-card-shade"></div>
+            <div class="ticket-pass-card-top">
+              <span class="ticket-pass-number">01</span>
+              <span class="ticket-pass-tag ticket-pass-tag--pink">Family favourite</span>
+            </div>
+            <div class="ticket-pass-card-content">
+              <p class="ticket-pass-kicker">Family favourite</p>
+              <h3>Family Adventure Pass</h3>
+              <p class="ticket-pass-price">₹ XXXX</p>
+              <p class="ticket-pass-description">For families looking for a complete day of fun.</p>
+              <ul>
+                <li>Family-friendly experiences</li>
+                <li>Park access as per selected package</li>
+                <li>Optional meal add-on</li>
+              </ul>
+              <a href="#ticket-cart">Choose Family Pass <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="ticket-pass-card ticket-pass-card--explorer">
+            <img src="assets/hero-zipline.jpg" alt="Adventurer enjoying a zipline experience" />
+            <div class="ticket-pass-card-shade"></div>
+            <div class="ticket-pass-card-top">
+              <span class="ticket-pass-number">02</span>
+              <span class="ticket-pass-tag ticket-pass-tag--yellow">Thrill seekers</span>
+            </div>
+            <div class="ticket-pass-card-content">
+              <p class="ticket-pass-kicker">Thrill seekers</p>
+              <h3>Adventure Explorer Pass</h3>
+              <p class="ticket-pass-price">₹ XXXX</p>
+              <p class="ticket-pass-description">For friends and adventure lovers.</p>
+              <ul>
+                <li>Adventure experiences</li>
+                <li>Outdoor activities</li>
+                <li>Optional food combo</li>
+              </ul>
+              <a href="#ticket-cart">Choose Explorer Pass <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="ticket-pass-card ticket-pass-card--kids">
+            <img src="assets/adv-action-play.jpg" alt="Children enjoying a colourful outdoor play area" />
+            <div class="ticket-pass-card-shade"></div>
+            <div class="ticket-pass-card-top">
+              <span class="ticket-pass-number">03</span>
+              <span class="ticket-pass-tag ticket-pass-tag--blue">Little explorers</span>
+            </div>
+            <div class="ticket-pass-card-content">
+              <p class="ticket-pass-kicker">Little adventurers</p>
+              <h3>Little Explorer Pass</h3>
+              <p class="ticket-pass-price">₹ XXXX</p>
+              <p class="ticket-pass-description">A fun-filled experience for little adventurers.</p>
+              <ul>
+                <li>Kids-friendly attractions</li>
+                <li>Creative play experiences</li>
+                <li>Family-friendly environment</li>
+              </ul>
+              <a href="#ticket-cart">Choose Kids Pass <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="ticket-pass-card ticket-pass-card--combo">
+            <img src="assets/cta-sunset-forest.jpg" alt="Sunset over a forest adventure landscape" />
+            <div class="ticket-pass-card-shade"></div>
+            <div class="ticket-pass-card-top">
+              <span class="ticket-pass-number">04</span>
+              <span class="ticket-pass-tag ticket-pass-tag--green">Best value concept</span>
+            </div>
+            <div class="ticket-pass-card-content">
+              <p class="ticket-pass-kicker">Best value concept</p>
+              <h3>WildVadi All-Day Pass + Meal</h3>
+              <p class="ticket-pass-price">₹ XXXX</p>
+              <p class="ticket-pass-description">Adventure and food together.</p>
+              <ul>
+                <li>Selected park experiences</li>
+                <li>Meal package</li>
+                <li>All-day outing experience</li>
+              </ul>
+              <a href="#ticket-cart">Choose Combo Pass <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wild-booking-section" id="ticket-cart" aria-labelledby="wild-booking-title">
+      <div class="wild-booking-inner">
+        <div class="wild-booking-heading">
+          <p class="inner-eyebrow">Interactive booking</p>
+          <h2 id="wild-booking-title">Book Your WildVadi Experience</h2>
+          <span id="bookingStepLabel">Step 1 of 4</span>
+        </div>
+
+        <ol class="wild-booking-steps" aria-label="Booking steps">
+          <li class="is-active" data-step-nav="1"><span>01</span><strong>Choose Date</strong></li>
+          <li data-step-nav="2"><span>02</span><strong>Select Pass</strong></li>
+          <li data-step-nav="3"><span>03</span><strong>Add Extras</strong></li>
+          <li data-step-nav="4"><span>04</span><strong>Checkout</strong></li>
+        </ol>
+
+        <aside class="ticket-corporate-highlight" aria-label="Corporate booking">
+          <div>
+            <span>Corporate bookings</span>
+            <strong>Planning an offsite, team day or celebration?</strong>
+            <p>Explore tailored passes, group support and event packages for teams of every size.</p>
+          </div>
+          <a href="corporate-events.html">Explore corporate booking <span aria-hidden="true">→</span></a>
+        </aside>
+
+        <div class="wild-booking-layout">
+          <div class="wild-booking-main">
+            <section class="wild-booking-panel is-active" data-booking-panel="1" aria-labelledby="date-step-title">
+              <p class="wild-booking-step-kicker">Step 01</p>
+              <h3 id="date-step-title">Select your visit date</h3>
+              <div class="ticket-date-layout">
+                <div class="ticket-calendar" aria-label="Custom visit date calendar">
+                  <div class="ticket-calendar__header">
+                    <button type="button" id="calendarPrev" aria-label="Previous month">‹</button>
+                    <strong id="calendarMonth"></strong>
+                    <button type="button" id="calendarNext" aria-label="Next month">›</button>
+                  </div>
+                  <div class="ticket-calendar__weekdays" aria-hidden="true">
+                    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                  </div>
+                  <div class="ticket-calendar__days" id="calendarDays"></div>
+                </div>
+                <div class="ticket-date-selection">
+                  <span>Your visit</span>
+                  <strong id="selectedDateLabel">Choose a date</strong>
+                  <small>Available park entry</small>
+                  <input id="visitDate" type="date" required hidden />
+                </div>
+              </div>
+              <h4>Who's joining the adventure?</h4>
+              <div class="wild-guest-grid">
+                <div class="wild-guest-control">
+                  <div><strong>Adults</strong><span>Age category as per park policy</span></div>
+                  <div class="wild-quantity">
+                    <button type="button" data-guest-step="adult:-1" aria-label="Remove one adult">−</button>
+                    <output id="adultQty">2</output>
+                    <button type="button" data-guest-step="adult:1" aria-label="Add one adult">+</button>
+                  </div>
+                </div>
+                <div class="wild-guest-control">
+                  <div><strong>Children</strong><span>Age category as per park policy</span></div>
+                  <div class="wild-quantity">
+                    <button type="button" data-guest-step="child:-1" aria-label="Remove one child">−</button>
+                    <output id="childQty">1</output>
+                    <button type="button" data-guest-step="child:1" aria-label="Add one child">+</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="wild-booking-panel" data-booking-panel="2" aria-labelledby="pass-step-title">
+              <p class="wild-booking-step-kicker">Step 02</p>
+              <h3 id="pass-step-title">Select a pass</h3>
+              <div class="wild-pass-options">
+                <label>
+                  <input type="radio" name="selectedPass" value="Family Adventure Pass" checked />
+                  <span>
+                    <i aria-hidden="true">★</i>
+                    <small class="ticket-pass-card-tag">Family favourite</small>
+                    <strong>Family Adventure Pass</strong>
+                    <em>Fun for every generation</em>
+                    <b>Explore pass →</b>
+                  </span>
+                </label>
+                <label>
+                  <input type="radio" name="selectedPass" value="Adventure Explorer Pass" />
+                  <span>
+                    <i aria-hidden="true">⚡</i>
+                    <small class="ticket-pass-card-tag">Thrill seekers</small>
+                    <strong>Adventure Explorer Pass</strong>
+                    <em>High-energy experiences</em>
+                    <b>Explore pass →</b>
+                  </span>
+                </label>
+                <label>
+                  <input type="radio" name="selectedPass" value="Little Explorer Pass" />
+                  <span>
+                    <i aria-hidden="true">✦</i>
+                    <small class="ticket-pass-card-tag">Little adventurers</small>
+                    <strong>Little Explorer Pass</strong>
+                    <em>Made for younger explorers</em>
+                    <b>Explore pass →</b>
+                  </span>
+                </label>
+                <label>
+                  <input type="radio" name="selectedPass" value="All-Day Pass + Meal" />
+                  <span>
+                    <i aria-hidden="true">◆</i>
+                    <small class="ticket-pass-card-tag">Best value</small>
+                    <strong>All-Day Pass + Meal</strong>
+                    <em>Adventure and dining together</em>
+                    <b>Explore pass →</b>
+                  </span>
+                </label>
+              </div>
+            </section>
+
+            <section class="wild-booking-panel" data-booking-panel="3" aria-labelledby="extras-step-title">
+              <p class="wild-booking-step-kicker">Step 03</p>
+              <h3 id="extras-step-title">Make your day even better</h3>
+              <label class="wild-meal-option">
+                <input id="mealAddOn" type="checkbox" />
+                <span><strong>Add meal package to my booking</strong><small>Concept add-on — confirm availability and price in the booking system</small></span>
+              </label>
+            </section>
+
+            <section class="wild-booking-panel" data-booking-panel="4" aria-labelledby="checkout-step-title">
+              <p class="wild-booking-step-kicker">Step 04</p>
+              <h3 id="checkout-step-title">Review your booking</h3>
+              <p class="wild-booking-disclaimer">Everything stays on this page. Confirm your selection below.</p>
+              <dl class="ticket-on-page-review">
+                <div><dt>Visit date</dt><dd id="reviewDate">Not selected</dd></div>
+                <div><dt>Visitors</dt><dd id="reviewVisitors">0</dd></div>
+                <div><dt>Selected pass</dt><dd id="reviewPass">Not selected</dd></div>
+                <div><dt>Meal add-on</dt><dd id="reviewMeal">Not selected</dd></div>
+              </dl>
+              <fieldset class="ticket-payment-options">
+                <legend>Choose payment option</legend>
+                <label>
+                  <input type="radio" name="paymentMethod" value="razorpay" checked />
+                  <span><strong>Razorpay</strong><small>UPI, cards, net banking and wallets</small></span>
+                </label>
+              </fieldset>
+              <button type="button" class="ticket-book-now" id="ticketBookNow">Book Now</button>
+            </section>
+
+            <div class="wild-booking-actions">
+              <button type="button" id="bookingBack" hidden>← Back</button>
+              <button type="button" id="bookingNext">Continue to Choose Pass →</button>
+            </div>
+            <p class="ticket-cart-status" id="ticketCartStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <aside class="ticket-booking-discovery" aria-label="Choose visitor type and offers">
+            <a class="ticket-corporate-rail" href="corporate-events.html">
+              <span>Corporate booking</span>
+              <strong>Build your team day</strong>
+              <small>Offsites • Annual days • Family days • Festivals</small>
+              <em>Explore options →</em>
+            </a>
+            <div class="ticket-booking-discovery__block">
+              <p class="ticket-booking-discovery__kicker">Who are you booking for?</p>
+              <div class="ticket-party-options">
+                <label><input type="radio" name="partyType" value="Solo" data-party-option="solo" /><span><strong>Solo</strong><small>1 adult</small></span></label>
+                <label><input type="radio" name="partyType" value="Couple" data-party-option="couple" /><span><strong>Couple</strong><small>2 adults</small></span></label>
+                <label><input type="radio" name="partyType" value="Family" data-party-option="family" checked /><span><strong>Family</strong><small>Adults + kids</small></span></label>
+                <label><input type="radio" name="partyType" value="Group" data-party-option="group" /><span><strong>Group</strong><small>10+ guests</small></span></label>
+              </div>
+            </div>
+
+            <div class="ticket-booking-discovery__block">
+              <p class="ticket-booking-discovery__kicker">Offers for you</p>
+              <a class="ticket-booking-offer" href="offers.html">
+                <span class="ticket-booking-offer__tag">Save up to 50%</span>
+                <strong>Pre-booking savings</strong>
+                <small>Plan ahead and unlock better rates.</small>
+              </a>
+              <a class="ticket-booking-offer ticket-booking-offer--yellow" href="offers.html">
+                <span class="ticket-booking-offer__tag">Popular</span>
+                <strong id="partyOfferTitle">Family day bundle</strong>
+                <small id="partyOfferText">Explore passes designed for families.</small>
+              </a>
+            </div>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticket-confidence-section" aria-labelledby="ticket-confidence-title">
+      <div class="ticket-confidence-inner">
+        <div class="ticket-confidence-heading">
+          <p class="inner-eyebrow">Plan with confidence</p>
+          <h2 id="ticket-confidence-title">Everything you need before the next step</h2>
+        </div>
+        <div class="ticket-confidence-grid">
+          <article><span>01</span><strong>Choose the right pass</strong><p>Match your visitor type and preferred activities.</p></article>
+          <article><span>02</span><strong>Check availability</strong><p>Confirm dates and official package inclusions before payment.</p></article>
+          <article><span>03</span><strong>Keep details handy</strong><p>Have guest counts and identity details ready for checkout.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="park-discovery-section" aria-labelledby="park-discovery-title">
+      <div class="park-discovery-inner">
+        <div class="park-discovery-heading">
+          <div><p class="inner-eyebrow">Explore your park experience</p><h2 id="park-discovery-title">Find your kind of wild</h2></div>
+          <p>Select a zone to see the experience and typical pass relevance.</p>
+        </div>
+        <div class="park-map-layout">
+          <div class="park-map" aria-label="Interactive illustrated park map">
+            <button class="park-zone park-zone--adventure is-active" type="button" data-zone="adventure"><span>01</span><strong>Adventure Zone</strong></button>
+            <button class="park-zone park-zone--family" type="button" data-zone="family"><span>02</span><strong>Family Zone</strong></button>
+            <button class="park-zone park-zone--kids" type="button" data-zone="kids"><span>03</span><strong>Kids' Zone</strong></button>
+            <button class="park-zone park-zone--dining" type="button" data-zone="dining"><span>04</span><strong>Culinary Safari</strong></button>
+            <button class="park-zone park-zone--group" type="button" data-zone="group"><span>05</span><strong>Group Pavilion</strong></button>
+          </div>
+          <aside class="park-zone-detail" aria-live="polite">
+            <span id="parkZoneNumber">Zone 01</span>
+            <h3 id="parkZoneName">Adventure Zone</h3>
+            <p id="parkZoneDescription">Outdoor thrills and high-energy experiences for guests seeking an added rush.</p>
+            <div><strong>Pass relevance</strong><p id="parkZonePass">Explorer and All-Day concepts</p></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="pass-inclusions-section" aria-labelledby="pass-inclusions-title">
+      <div class="pass-inclusions-inner">
+        <div class="pass-inclusions-heading">
+          <p class="inner-eyebrow">What's included in your pass?</p>
+          <h2 id="pass-inclusions-title">Compare at a glance</h2>
+        </div>
+        <div class="pass-comparison-wrap">
+          <table class="pass-comparison">
+            <thead><tr><th>Experience</th><th>Family</th><th>Explorer</th><th>Little Explorer</th><th>All-Day + Meal</th></tr></thead>
+            <tbody>
+              <tr><td><span aria-hidden="true">🎢</span> Adventure activities</td><td>Selected</td><td>✓</td><td>—</td><td>Selected</td></tr>
+              <tr><td><span aria-hidden="true">🧒</span> Kids-friendly play</td><td>✓</td><td>Selected</td><td>✓</td><td>✓</td></tr>
+              <tr><td><span aria-hidden="true">🍴</span> Meals</td><td>Optional</td><td>Optional</td><td>Optional</td><td>Included concept</td></tr>
+              <tr><td><span aria-hidden="true">👨‍👩‍👧</span> Age suitability</td><td>Families</td><td>Teens / adults</td><td>Children</td><td>All ages*</td></tr>
+              <tr><td><span aria-hidden="true">＋</span> Premium upgrades</td><td>Excluded</td><td>Extra</td><td>Extra</td><td>Extra</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pass-comparison-note">Concept comparison only. Confirm activities, age categories, meals and exclusions with the actual ticket package.</p>
+      </div>
+    </section>
+
+    <section class="ticket-upgrades-section" aria-labelledby="ticket-upgrades-title">
+      <div class="ticket-upgrades-inner">
+        <div class="ticket-upgrades-heading">
+          <div><p class="inner-eyebrow">Make the day yours</p><h2 id="ticket-upgrades-title">Optional add-on experiences</h2></div>
+          <p>Bring more flavour, thrills and celebrations to your WildVadi visit.</p>
+        </div>
+        <div class="ticket-upgrades-grid">
+          <article><span class="ticket-upgrade-icon" aria-hidden="true">🍽</span><p>Food &amp; Feast</p><h3>Breakfast, lunch and meal combos.</h3><a href="culinary-safari.html">Explore dining →</a></article>
+          <article><span class="ticket-upgrade-icon" aria-hidden="true">⚡</span><p>Adventure Upgrades</p><h3>Additional thrill experiences.</h3><a href="index.html#attractions">Explore adventures →</a></article>
+          <article><span class="ticket-upgrade-icon" aria-hidden="true">🎉</span><p>Birthday Extras</p><h3>Special celebration packages.</h3><a href="family-events.html">Plan a celebration →</a></article>
+          <article><span class="ticket-upgrade-icon" aria-hidden="true">👥</span><p>Group Experiences</p><h3>Special packages for larger groups.</h3><a href="walk-in-visitors.html">Explore group options →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticket-group-section" aria-labelledby="ticket-group-title">
+      <div class="ticket-group-inner">
+        <div class="ticket-group-copy">
+          <p class="inner-eyebrow">Bring your crew. Save more.</p>
+          <h2 id="ticket-group-title">Big plans deserve bigger adventures.</h2>
+          <p>Explore family bundles, school outings and larger-group arrangements tailored to your visit.</p>
+          <a href="contact.html">Request group rates <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="ticket-group-offers">
+          <article><span>01</span><strong>Family bundles</strong><p>Make a shared day out easier for the whole family.</p></article>
+          <article><span>02</span><strong>School outings</strong><p>Coordinated packages for educational and activity groups.</p></article>
+          <article><span>03</span><strong>Large groups</strong><p>Special arrangements for celebrations and organisations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="before-visit-section" aria-labelledby="before-visit-title">
+      <div class="before-visit-inner">
+        <div class="before-visit-heading">
+          <p class="inner-eyebrow">Before you visit</p>
+          <h2 id="before-visit-title">Plan a smooth WildVadi day</h2>
+        </div>
+        <div class="before-visit-layout">
+          <div class="before-visit-facts">
+            <div><span>◷</span><p><strong>Opening hours</strong>9:00 AM – 6:00 PM</p></div>
+            <div><span>⌖</span><p><strong>Location</strong>Golf Course Ext. Road, Sector 59, Gurugram</p></div>
+          </div>
+          <div class="before-visit-accordion">
+            <details open><summary>Entry rules</summary><p>Carry valid booking confirmation and identification as applicable. Follow ticket and park policy for age, height and guest categories.</p></details>
+            <details><summary>Safety guidelines</summary><p>Follow staff instructions, activity restrictions and posted height, health or equipment requirements.</p></details>
+            <details><summary>Cancellation &amp; rescheduling</summary><p>Cancellation and rescheduling terms are subject to the current official booking policy. Confirm terms before purchase.</p></details>
+          </div>
         </div>
       </div>
     </section>

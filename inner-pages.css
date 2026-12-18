@@ -865,7 +865,191 @@ body.inner-page.page-tickets .site-header.is-scrolled {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: var(--wv-forest-deep);
+  min-height: 390px;
+  background: #14352d;
+}
+
+.tickets-hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: #14352d;
+}
+
+.tickets-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(6, 31, 28, 0.96) 0%, rgba(6, 31, 28, 0.82) 42%, rgba(6, 31, 28, 0.28) 68%, rgba(6, 31, 28, 0.48) 100%);
+}
+
+.tickets-hero-inner {
+  width: min(1180px, calc(100% - 48px));
+  min-height: 390px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: center;
+  gap: 48px;
+  padding: 34px 0;
+  color: #ffffff;
+}
+
+.tickets-hero-copy {
+  max-width: 670px;
+}
+
+.tickets-hero-eyebrow {
+  margin: 0 0 8px;
+  color: #f6d365;
+  font-family: "Nunito", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tickets-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(2.35rem, 4vw, 4rem);
+  line-height: 0.95;
+}
+
+.tickets-hero-description {
+  margin: 8px 0 2px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+.tickets-hero-subtitle {
+  max-width: 590px;
+  margin: 2px 0 12px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.tickets-hero-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.tickets-hero-benefits li {
+  position: relative;
+  padding-left: 14px;
+}
+
+.tickets-hero-benefits li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #f6d365;
+}
+
+.tickets-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: #facc15;
+  color: #0b1d51;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.tickets-hero-cta:hover {
+  background: #ffffff;
+}
+
+.tickets-hero-summary {
+  width: 300px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #17352f;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(10px);
+}
+
+.tickets-hero-summary-label {
+  margin: 0 0 2px;
+  color: #60716d;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tickets-hero-summary h2 {
+  margin: 0 0 16px;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.55rem;
+  line-height: 1;
+}
+
+.tickets-hero-summary-pass,
+.tickets-hero-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid #dde5e2;
+  font-size: 0.82rem;
+}
+
+.tickets-hero-summary-pass strong,
+.tickets-hero-summary-row strong {
+  text-align: right;
+}
+
+.tickets-hero-summary label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #60716d;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.tickets-hero-summary input {
+  width: 100%;
+  height: 38px;
+  border: 1px solid #cad6d2;
+  border-radius: 8px;
+  padding: 0 10px;
+  background: #ffffff;
+  color: #17352f;
+  font: inherit;
+}
+
+.tickets-hero-summary > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  margin-top: 10px;
+  border-radius: 9px;
+  background: #17352f;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 900;
+  text-decoration: none;
 }
 
 .tickets-hero-title {
@@ -4063,15 +4247,13 @@ body.inner-page.page-tickets .site-header.is-scrolled {
     flex-direction: column;
   }
 
-  .tickets-hero-link {
-    top: 57%;
-    height: 22%;
-    min-height: 44px;
+  .tickets-hero-inner {
+    width: min(1180px, calc(100% - 32px));
   }
 
-  .tickets-hero-link--activities {
-    left: 4%;
-    width: 25%;
+  .tickets-hero-inner {
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 24px;
   }
 
   .tickets-offer-card {
@@ -8655,6 +8837,1221 @@ body.inner-page.page-tickets .site-header.is-scrolled {
   color: #ffffff;
 }
 
+@media (max-width: 760px) {
+  .tickets-hero {
+    min-height: 0;
+  }
+
+  .tickets-hero-inner {
+    width: min(1180px, calc(100% - 32px));
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 42px 0 32px;
+  }
+
+  .tickets-hero::after {
+    background: linear-gradient(90deg, rgba(6, 31, 28, 0.94), rgba(6, 31, 28, 0.62));
+  }
+
+  .tickets-hero-copy {
+    max-width: 620px;
+  }
+
+  .tickets-hero-summary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .tickets-hero-inner {
+    width: calc(100% - 28px);
+  }
+
+  .tickets-hero h1 {
+    font-size: 2.55rem;
+  }
+
+  .tickets-hero-benefits {
+    display: grid;
+    gap: 6px;
+  }
+
+  .tickets-hero-description {
+    font-size: 1rem;
+  }
+}
+
+.ticket-passes-section {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(250, 204, 21, 0.14), transparent 24%),
+    #f4f7f5;
+  padding: 86px 0 96px;
+}
+
+.ticket-passes-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.ticket-passes-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.ticket-passes-heading h2 {
+  margin: 4px 0 0;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.5rem);
+  line-height: 0.95;
+}
+
+.ticket-passes-heading > p {
+  max-width: 430px;
+  margin: 0 0 2px;
+  color: #64716e;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.ticket-passes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.ticket-pass-card {
+  position: relative;
+  isolation: isolate;
+  min-height: 590px;
+  overflow: hidden;
+  border-radius: 26px 26px 18px 18px;
+  background: #17352f;
+  color: #ffffff;
+  box-shadow: 0 24px 55px rgba(23, 53, 47, 0.18);
+}
+
+.ticket-pass-card::before,
+.ticket-pass-card::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f4f7f5;
+  top: 84%;
+}
+
+.ticket-pass-card::before {
+  left: -9px;
+}
+
+.ticket-pass-card::after {
+  right: -9px;
+}
+
+.ticket-pass-card > img {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.ticket-pass-card:hover > img {
+  transform: scale(1.035);
+}
+
+.ticket-pass-card-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(180deg, rgba(7, 25, 22, 0.08) 20%, rgba(7, 25, 22, 0.88) 68%, rgba(7, 25, 22, 0.98) 100%);
+}
+
+.ticket-pass-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 22px;
+}
+
+.ticket-pass-number {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  background: rgba(7, 25, 22, 0.48);
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  backdrop-filter: blur(8px);
+}
+
+.ticket-pass-tag {
+  border-radius: 999px;
+  padding: 8px 13px;
+  color: #17352f;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.ticket-pass-tag--pink {
+  background: #ffb4d2;
+}
+
+.ticket-pass-tag--yellow {
+  background: #f6d365;
+}
+
+.ticket-pass-tag--blue {
+  background: #87d9ef;
+}
+
+.ticket-pass-tag--green {
+  background: #80d09a;
+}
+
+.ticket-pass-card-content {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 28px 30px 30px;
+}
+
+.ticket-pass-kicker {
+  margin: 0 0 3px;
+  color: #f6d365;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ticket-pass-card h3 {
+  max-width: 440px;
+  margin: 0;
+  color: #ffffff;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.55rem);
+  line-height: 0.95;
+}
+
+.ticket-pass-price {
+  margin: 10px 0 3px;
+  color: #f6d365;
+  font-family: "Fredoka", sans-serif;
+  font-size: 2.15rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ticket-pass-description {
+  margin: 5px 0 12px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+}
+
+.ticket-pass-card ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 18px;
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.78rem;
+}
+
+.ticket-pass-card li {
+  position: relative;
+  padding-left: 14px;
+}
+
+.ticket-pass-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #f6d365;
+  font-weight: 900;
+}
+
+.ticket-pass-card-content > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-width: 210px;
+  min-height: 44px;
+  border-radius: 999px;
+  padding: 0 18px;
+  background: #ffffff;
+  color: #17352f;
+  font-size: 0.84rem;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.ticket-pass-card-content > a:hover {
+  background: #f6d365;
+}
+
+@media (max-width: 900px) {
+  .ticket-passes-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ticket-passes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ticket-passes-section {
+    padding: 68px 0;
+  }
+
+  .ticket-passes-inner {
+    width: calc(100% - 28px);
+  }
+
+  .ticket-pass-card {
+    min-height: 560px;
+  }
+
+  .ticket-pass-card-top {
+    padding: 16px;
+  }
+
+  .ticket-pass-card-content {
+    padding: 24px 20px 22px;
+  }
+
+  .ticket-pass-card ul {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-pass-card-content > a {
+    width: 100%;
+  }
+}
+
+.wild-booking-section {
+  padding: 90px 0 100px;
+  background:
+    linear-gradient(135deg, rgba(246, 211, 101, 0.13), transparent 32%),
+    #17352f;
+  color: #ffffff;
+}
+
+.wild-booking-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.wild-booking-heading {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  margin-bottom: 26px;
+}
+
+.wild-booking-heading .inner-eyebrow {
+  grid-column: 1 / -1;
+  color: #f6d365;
+}
+
+.wild-booking-heading h2 {
+  max-width: 760px;
+  margin: 3px 0 0;
+  color: #ffffff;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(2.35rem, 5vw, 4.3rem);
+  line-height: 0.9;
+}
+
+.wild-booking-heading > span {
+  color: #f6d365;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.wild-booking-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 0 18px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  list-style: none;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+
+.wild-booking-steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 74px;
+  padding: 12px 18px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.58);
+  cursor: pointer;
+}
+
+.wild-booking-steps li:last-child {
+  border-right: 0;
+}
+
+.wild-booking-steps li span {
+  color: #f6d365;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.15rem;
+}
+
+.wild-booking-steps li strong {
+  font-size: 0.83rem;
+}
+
+.wild-booking-steps li.is-active {
+  background: #facc15;
+  color: #0b1d51;
+}
+
+.wild-booking-steps li.is-active span {
+  color: #17352f;
+}
+
+.wild-booking-steps li.is-complete {
+  color: #ffffff;
+}
+
+.wild-booking-layout {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.ticket-booking-discovery,
+.wild-booking-main {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 22px;
+  background: #ffffff;
+  color: #17352f;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.22);
+}
+
+.wild-booking-main {
+  min-height: 470px;
+  padding: 34px;
+}
+
+.ticket-booking-discovery {
+  display: grid;
+  gap: 22px;
+  padding: 24px;
+  background: #f8fbfa;
+}
+
+.ticket-booking-discovery__block {
+  display: grid;
+  gap: 10px;
+}
+
+.ticket-booking-discovery__kicker {
+  margin: 0 0 2px;
+  color: #60716d;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ticket-party-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ticket-party-options label {
+  cursor: pointer;
+}
+
+.ticket-party-options input {
+  position: absolute;
+  opacity: 0;
+}
+
+.ticket-party-options span {
+  display: grid;
+  min-height: 66px;
+  align-content: center;
+  padding: 10px;
+  border: 1px solid #dce6e3;
+  border-radius: 12px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.ticket-party-options strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.ticket-party-options small {
+  margin-top: 4px;
+  color: #75827f;
+  font-size: 0.66rem;
+}
+
+.ticket-party-options input:checked + span {
+  border-color: #17352f;
+  background: #eff5f2;
+  box-shadow: inset 0 0 0 2px #f6d365;
+}
+
+.ticket-booking-offer {
+  display: grid;
+  gap: 3px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #0b1d51;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.ticket-booking-offer--yellow {
+  background: #facc15;
+  color: #0b1d51;
+}
+
+.ticket-booking-offer__tag {
+  width: fit-content;
+  margin-bottom: 3px;
+  color: #facc15;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ticket-booking-offer--yellow .ticket-booking-offer__tag {
+  color: #db2777;
+}
+
+.ticket-booking-offer strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.ticket-booking-offer small {
+  line-height: 1.35;
+  opacity: 0.78;
+}
+
+.ticket-confidence-section {
+  padding: 48px 0;
+  background: #fffaf0;
+  color: #17352f;
+}
+
+.ticket-confidence-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.ticket-confidence-heading {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 22px;
+}
+
+.ticket-confidence-heading h2 {
+  margin: 0;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1;
+}
+
+.ticket-confidence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ticket-confidence-grid article {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 4px 12px;
+  padding: 18px;
+  border: 1px solid #e3ded1;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.ticket-confidence-grid article span {
+  grid-row: 1 / 3;
+  color: #e68a00;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 900;
+}
+
+.ticket-confidence-grid article strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.05rem;
+}
+
+.ticket-confidence-grid article p {
+  margin: 0;
+  color: #60716d;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.wild-booking-panel {
+  display: none;
+}
+
+.wild-booking-panel.is-active {
+  display: block;
+}
+
+.wild-booking-step-kicker {
+  margin: 0 0 5px;
+  color: #e68a00;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.wild-booking-panel h3 {
+  margin: 0 0 24px;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 2.15rem;
+  line-height: 1;
+}
+
+.wild-date-field {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  align-items: center;
+  max-width: 520px;
+  margin-bottom: 26px;
+  padding: 14px 16px;
+  border: 1px solid #d9e2df;
+  border-radius: 12px;
+  color: #60716d;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.wild-date-field input {
+  height: 38px;
+  border: 0;
+  color: #17352f;
+  font: 800 0.9rem "Nunito", sans-serif;
+}
+
+.wild-booking-panel h4 {
+  margin: 0 0 12px;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.15rem;
+}
+
+.wild-guest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.wild-guest-control {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 86px;
+  padding: 14px;
+  border: 1px solid #dfe7e4;
+  border-radius: 14px;
+}
+
+.wild-guest-control > div:first-child {
+  display: grid;
+  gap: 3px;
+}
+
+.wild-guest-control strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.05rem;
+}
+
+.wild-guest-control span {
+  max-width: 150px;
+  color: #75827f;
+  font-size: 0.67rem;
+  line-height: 1.25;
+}
+
+.wild-quantity {
+  display: grid;
+  grid-template-columns: 32px 32px 32px;
+  align-items: center;
+  border: 1px solid #d4dfdc;
+  border-radius: 999px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.wild-quantity button {
+  height: 32px;
+  border: 0;
+  background: #17352f;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.wild-quantity output {
+  font-size: 0.85rem;
+  font-weight: 900;
+}
+
+.wild-pass-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.wild-pass-options label {
+  cursor: pointer;
+}
+
+.wild-pass-options input {
+  position: absolute;
+  opacity: 0;
+}
+
+.wild-pass-options label > span {
+  display: grid;
+  gap: 4px;
+  min-height: 90px;
+  padding: 15px;
+  border: 2px solid #dfe7e4;
+  border-radius: 14px;
+}
+
+.wild-pass-options input:checked + span {
+  border-color: #17352f;
+  background: #eff5f2;
+  box-shadow: inset 0 0 0 2px #f6d365;
+}
+
+.wild-pass-options small {
+  color: #75827f;
+}
+
+.wild-meal-option {
+  display: flex;
+  gap: 14px;
+  max-width: 620px;
+  padding: 18px;
+  border: 2px solid #dfe7e4;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.wild-meal-option input {
+  width: 20px;
+  height: 20px;
+  accent-color: #17352f;
+}
+
+.wild-meal-option span {
+  display: grid;
+  gap: 5px;
+}
+
+.wild-meal-option small {
+  color: #75827f;
+  line-height: 1.35;
+}
+
+.wild-booking-disclaimer {
+  max-width: 620px;
+  color: #60716d;
+  line-height: 1.55;
+}
+
+.wild-checkout-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #17352f;
+  color: #ffffff;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.wild-booking-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e7e5;
+}
+
+.wild-booking-actions button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 18px;
+  background: #17352f;
+  color: #ffffff;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.wild-booking-actions button:first-child {
+  border: 1px solid #cbd6d3;
+  background: #ffffff;
+  color: #17352f;
+}
+
+.wild-booking-actions button:last-child {
+  margin-left: auto;
+  background: #f6d365;
+  color: #17352f;
+}
+
+.wild-booking-summary {
+  align-self: start;
+  position: sticky;
+  top: 96px;
+  padding: 24px;
+  background: #f6d365;
+  color: #17352f;
+}
+
+.wild-booking-summary > p {
+  margin: 0 0 2px;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.wild-booking-summary h3 {
+  margin: 0 0 18px;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.55rem;
+  line-height: 1;
+}
+
+.wild-booking-summary dl {
+  margin: 0;
+}
+
+.wild-booking-summary dl div {
+  display: grid;
+  gap: 3px;
+  padding: 11px 0;
+  border-top: 1px solid rgba(23, 53, 47, 0.18);
+}
+
+.wild-booking-summary dt {
+  color: rgba(23, 53, 47, 0.68);
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.wild-booking-summary dd {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 900;
+}
+
+.ticket-cart-status {
+  min-height: 18px;
+  margin: 12px 0 0;
+  color: #a33a32;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 900px) {
+  .wild-booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .wild-booking-steps li {
+    justify-content: center;
+  }
+
+  .wild-booking-steps li strong {
+    display: none;
+  }
+
+  .ticket-confidence-heading {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .ticket-confidence-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .wild-booking-section {
+    padding: 68px 0;
+  }
+
+  .wild-booking-inner {
+    width: calc(100% - 28px);
+  }
+
+  .wild-booking-heading {
+    grid-template-columns: 1fr;
+  }
+
+  .wild-booking-heading > span {
+    margin-top: 12px;
+  }
+
+  .wild-booking-steps li {
+    min-height: 58px;
+    padding: 8px;
+  }
+
+  .wild-booking-main {
+    min-height: 0;
+    padding: 24px 18px;
+  }
+
+  .wild-date-field {
+    grid-template-columns: 1fr;
+  }
+
+  .wild-guest-grid,
+  .wild-pass-options {
+    grid-template-columns: 1fr;
+  }
+
+  .wild-guest-control {
+    align-items: flex-start;
+  }
+
+  .wild-booking-actions {
+    flex-direction: column;
+  }
+
+  .wild-booking-actions button,
+  .wild-booking-actions button:last-child {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .ticket-confidence-inner {
+    width: calc(100% - 28px);
+  }
+
+  .ticket-party-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ticket-upgrades-section,
+.park-discovery-section,
+.ticket-group-section,
+.before-visit-section {
+  padding: 88px 0;
+}
+
+.ticket-upgrades-section {
+  background: #fff;
+}
+
+.ticket-upgrades-inner,
+.park-discovery-inner,
+.pass-inclusions-inner,
+.ticket-group-inner,
+.before-visit-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.ticket-upgrades-heading,
+.park-discovery-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+
+.ticket-upgrades-heading h2,
+.park-discovery-heading h2,
+.pass-inclusions-heading h2,
+.ticket-group-copy h2,
+.before-visit-heading h2 {
+  margin: 4px 0 0;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.5rem);
+  line-height: .95;
+}
+
+.ticket-upgrades-heading > p,
+.park-discovery-heading > p {
+  max-width: 380px;
+  color: #64716e;
+}
+
+.ticket-upgrades-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.ticket-upgrades-grid article {
+  min-height: 260px;
+  padding: 24px;
+  border: 2px solid #17352f;
+  border-radius: 18px 18px 18px 60px;
+  background: #f7faf8;
+}
+
+.ticket-upgrade-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f6d365;
+  font-size: 1.55rem;
+}
+
+.ticket-upgrades-grid article:nth-child(2) .ticket-upgrade-icon { background: #f97316; }
+.ticket-upgrades-grid article:nth-child(3) .ticket-upgrade-icon { background: #ffb4d2; }
+
+.ticket-upgrades-grid article > p {
+  margin: 18px 0 5px;
+  color: #e46d13;
+  font-size: .72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.ticket-upgrades-grid h3 {
+  min-height: 70px;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.35rem;
+  line-height: 1.05;
+}
+
+.ticket-upgrades-grid a {
+  color: #17352f;
+  font-size: .8rem;
+  font-weight: 900;
+}
+
+.park-discovery-section {
+  background: #17352f;
+  color: #fff;
+}
+
+.park-discovery-heading h2 { color: #fff; }
+.park-discovery-heading .inner-eyebrow { color: #f6d365; }
+.park-discovery-heading > p { color: rgba(255,255,255,.72); }
+
+.park-map-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+}
+
+.park-map {
+  position: relative;
+  min-height: 480px;
+  border: 2px dashed rgba(255,255,255,.28);
+  border-radius: 55% 45% 48% 52%;
+  background:
+    radial-gradient(circle at 20% 25%, #f6d365 0 3%, transparent 3.5%),
+    radial-gradient(circle at 78% 70%, #f97316 0 4%, transparent 4.5%),
+    linear-gradient(145deg, rgba(246,211,101,.16), transparent 50%);
+  transform: rotate(-1deg);
+}
+
+.park-zone {
+  position: absolute;
+  display: grid;
+  gap: 2px;
+  min-width: 130px;
+  border: 2px solid rgba(255,255,255,.7);
+  border-radius: 999px;
+  padding: 12px 16px;
+  background: #17352f;
+  color: #fff;
+  cursor: pointer;
+  transform: rotate(1deg);
+}
+
+.park-zone span { color: #f6d365; font-size: .65rem; }
+.park-zone strong { font-size: .75rem; }
+.park-zone.is-active { background: #f6d365; color: #17352f; }
+.park-zone.is-active span { color: #17352f; }
+.park-zone--adventure { left: 8%; top: 18%; }
+.park-zone--family { right: 12%; top: 14%; }
+.park-zone--kids { left: 18%; bottom: 15%; }
+.park-zone--dining { right: 8%; bottom: 18%; }
+.park-zone--group { left: 43%; top: 48%; }
+
+.park-zone-detail {
+  align-self: center;
+  padding: 26px;
+  border: 2px solid #f6d365;
+  border-radius: 18px 18px 18px 55px;
+  background: #fff;
+  color: #17352f;
+}
+
+.park-zone-detail > span { color: #e46d13; font-size: .7rem; font-weight: 900; }
+.park-zone-detail h3 { margin: 4px 0 12px; font-family: "Baloo 2"; font-size: 2rem; line-height: 1; }
+.park-zone-detail > p { color: #64716e; }
+.park-zone-detail div { margin-top: 18px; padding-top: 14px; border-top: 1px dashed #cad6d2; }
+.park-zone-detail div p { margin: 4px 0 0; }
+
+.pass-inclusions-section {
+  padding: 88px 0;
+  background: #fff8e6;
+}
+
+.pass-inclusions-heading { margin-bottom: 28px; }
+.pass-inclusions-heading .inner-eyebrow { color: #e46d13; }
+
+.pass-comparison-wrap {
+  overflow-x: auto;
+  border: 2px solid #17352f;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 12px 12px 0 #f6d365;
+}
+
+.pass-comparison {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  color: #17352f;
+}
+
+.pass-comparison th,
+.pass-comparison td {
+  padding: 18px;
+  border-bottom: 1px dashed #cad6d2;
+  text-align: center;
+}
+
+.pass-comparison th:first-child,
+.pass-comparison td:first-child { text-align: left; }
+.pass-comparison th { background: #17352f; color: #fff; }
+.pass-comparison th:first-child { border-radius: 15px 0 0 0; }
+.pass-comparison td:first-child { font-weight: 800; }
+.pass-comparison tr:last-child td { border-bottom: 0; }
+.pass-comparison-note { margin: 22px 0 0; color: #64716e; font-size: .78rem; }
+
+.ticket-group-section {
+  background: #f97316;
+  color: #17352f;
+}
+
+.ticket-group-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 46px;
+  align-items: center;
+}
+
+.ticket-group-copy h2 { color: #17352f; }
+.ticket-group-copy > p:not(.inner-eyebrow) { max-width: 480px; }
+.ticket-group-copy a { display: inline-flex; padding: 13px 18px; border-radius: 999px; background: #17352f; color: #fff; font-weight: 900; text-decoration: none; }
+.ticket-group-offers { display: grid; gap: 10px; }
+.ticket-group-offers article {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  padding: 16px;
+  border: 2px solid #17352f;
+  border-radius: 14px;
+  background: #fff;
+}
+.ticket-group-offers article span { grid-row: 1 / 3; color: #e46d13; font-weight: 900; }
+.ticket-group-offers article p { margin: 3px 0 0; color: #64716e; }
+
+.before-visit-section { background: #fff; }
+.before-visit-heading { margin-bottom: 28px; }
+.before-visit-layout { display: grid; grid-template-columns: 330px 1fr; gap: 30px; }
+.before-visit-facts { display: grid; gap: 12px; align-content: start; }
+.before-visit-facts div { display: flex; gap: 14px; padding: 18px; border: 2px solid #17352f; border-radius: 14px; }
+.before-visit-facts div > span { color: #f97316; font-size: 1.4rem; }
+.before-visit-facts p { display: grid; margin: 0; color: #64716e; }
+.before-visit-facts strong { color: #17352f; }
+.before-visit-accordion details { border-top: 1px solid #cad6d2; }
+.before-visit-accordion details:last-child { border-bottom: 1px solid #cad6d2; }
+.before-visit-accordion summary { padding: 18px 0; color: #17352f; font-family: "Baloo 2"; font-size: 1.15rem; font-weight: 800; cursor: pointer; }
+.before-visit-accordion details p { margin: 0 0 18px; color: #64716e; }
+
+@media (max-width: 900px) {
+  .ticket-upgrades-grid { grid-template-columns: repeat(2, 1fr); }
+  .park-map-layout,
+  .ticket-group-inner,
+  .before-visit-layout { grid-template-columns: 1fr; }
+  .park-zone-detail { max-width: none; }
+  .wild-booking-summary { position: static; }
+}
+
+@media (max-width: 600px) {
+  .ticket-upgrades-inner,
+  .park-discovery-inner,
+  .pass-inclusions-inner,
+  .ticket-group-inner,
+  .before-visit-inner { width: calc(100% - 28px); }
+  .ticket-upgrades-heading,
+  .park-discovery-heading { display: grid; }
+  .ticket-upgrades-grid { grid-template-columns: 1fr; }
+  .park-map { min-height: 520px; }
+  .park-zone { min-width: 118px; }
+  .park-zone--group { left: 32%; }
+  .ticket-group-inner { gap: 24px; }
+}
+
 .page-walkin .visitor-dining-copy > p:last-child,
 .page-walkin .visitor-dining-photo figcaption {
   color: rgba(255, 255, 255, 0.84);
@@ -11811,4 +13208,992 @@ body.inner-page.page-offers .nav-links a[aria-current="page"] {
 
 body.inner-page.page-offers .site-header:not(.is-scrolled) .nav-toggle span {
   background: #0b1d51;
+}
+
+/* Compact ticket page: keep the booking flow prominent and secondary
+   discovery content out of the primary purchase journey. */
+body.page-tickets .ticket-passes-section,
+body.page-tickets .park-discovery-section,
+body.page-tickets .pass-inclusions-section,
+body.page-tickets .ticket-upgrades-section,
+body.page-tickets .ticket-group-section,
+body.page-tickets .before-visit-section {
+  display: none;
+}
+
+body.page-tickets .tickets-hero,
+body.page-tickets .tickets-hero-inner {
+  min-height: 190px;
+}
+
+body.page-tickets .tickets-hero-inner {
+  grid-template-columns: 1fr;
+  min-height: 190px;
+  padding: 22px 0;
+}
+
+body.page-tickets .tickets-hero-description {
+  margin-bottom: 0;
+}
+
+body.page-tickets .tickets-hero-summary {
+  display: none;
+}
+
+body.page-tickets .tickets-hero-subtitle,
+body.page-tickets .tickets-hero-benefits,
+body.page-tickets .tickets-hero-cta {
+  display: none;
+}
+
+body.page-tickets .wild-booking-section {
+  padding: 42px 0 54px;
+}
+
+body.page-tickets .ticket-confidence-section {
+  padding: 34px 0;
+}
+
+body.page-tickets .wild-booking-layout {
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 22px;
+  align-items: start;
+}
+
+body.page-tickets .wild-booking-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-height: 520px;
+}
+
+body.page-tickets .ticket-booking-discovery {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: 96px;
+}
+
+body.page-tickets .ticket-party-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+  body.page-tickets .tickets-hero,
+  body.page-tickets .tickets-hero-inner {
+    min-height: 170px;
+  }
+
+  body.page-tickets .tickets-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  body.page-tickets .wild-booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  body.page-tickets .wild-booking-main,
+  body.page-tickets .ticket-booking-discovery {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  body.page-tickets .ticket-booking-discovery {
+    position: static;
+  }
+
+  body.page-tickets .wild-booking-main {
+    order: 1;
+  }
+
+  body.page-tickets .ticket-booking-discovery {
+    order: 2;
+  }
+}
+
+/* Ticket page: playful editorial treatment inspired by the rest of WildVadi */
+body.page-tickets .tickets-hero {
+  min-height: 210px;
+  background: #0b1d51;
+}
+
+body.page-tickets .tickets-hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 28%, rgba(250, 204, 21, 0.98) 0 42px, transparent 43px),
+    linear-gradient(115deg, transparent 0 67%, rgba(219, 39, 119, 0.92) 67% 82%, transparent 82%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.045) 0 2px, transparent 2px 18px),
+    #0b1d51;
+}
+
+body.page-tickets .tickets-hero-backdrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.16) 1.4px, transparent 1.5px) 0 0 / 22px 22px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 42%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 42%, #000 100%);
+  opacity: 0.7;
+}
+
+body.page-tickets .tickets-hero-backdrop::after {
+  content: "WILD";
+  position: absolute;
+  right: 3%;
+  bottom: -20px;
+  color: rgba(255, 255, 255, 0.07);
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(5.5rem, 12vw, 10rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.08em;
+  transform: rotate(-5deg);
+}
+
+body.page-tickets .tickets-hero-shape {
+  position: absolute;
+  display: block;
+}
+
+body.page-tickets .tickets-hero-shape--ring {
+  width: 145px;
+  height: 145px;
+  right: 18%;
+  top: -72px;
+  border: 22px solid rgba(219, 39, 119, 0.52);
+  border-radius: 50%;
+  transform: rotate(18deg);
+}
+
+body.page-tickets .tickets-hero-shape--stripe {
+  width: 250px;
+  height: 38px;
+  right: -42px;
+  bottom: 20px;
+  border: 8px solid rgba(255, 255, 255, 0.18);
+  border-inline-width: 0;
+  transform: rotate(-12deg);
+}
+
+body.page-tickets .tickets-hero::after {
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(11, 29, 81, 0.98) 0%, rgba(11, 29, 81, 0.78) 58%, rgba(11, 29, 81, 0.12) 100%);
+}
+
+body.page-tickets .tickets-hero-inner {
+  min-height: 210px;
+  align-items: center;
+  justify-items: center;
+  padding: 87px 0 30px;
+  position: relative;
+  z-index: 2;
+}
+
+body.page-tickets .tickets-hero-copy {
+  position: relative;
+  max-width: 760px;
+  padding: 8px 0;
+  text-align: center;
+}
+
+body.page-tickets .tickets-hero-copy::before {
+  content: "";
+  display: block;
+  width: 46px;
+  height: 3px;
+  margin: 0 auto 8px;
+  border-radius: 999px;
+  background: #facc15;
+}
+
+body.page-tickets .tickets-hero-copy::after {
+  content: "EXPLORE • PLAY • REPEAT";
+  position: absolute;
+  right: -82px;
+  bottom: -8px;
+  color: rgba(250, 204, 21, 0.82);
+  font-size: 0.58rem;
+  font-weight: 900;
+  letter-spacing: 0.22em;
+  transform: rotate(-4deg);
+}
+
+body.page-tickets .tickets-hero-eyebrow {
+  display: inline-flex;
+  margin: 0 0 5px;
+  padding: 5px 10px;
+  border: 1px solid rgba(250, 204, 21, 0.58);
+  border-radius: 999px;
+  background: rgba(250, 204, 21, 0.14);
+  color: #facc15;
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+body.page-tickets .tickets-hero h1 {
+  margin-inline: auto;
+  max-width: 760px;
+  font-size: clamp(3.15rem, 5.8vw, 4.4rem);
+  text-shadow: 0 5px 24px rgba(0, 0, 0, 0.22);
+}
+
+body.page-tickets .tickets-hero h1 em {
+  color: #facc15;
+  font-family: "Caveat", cursive;
+  font-size: 1.08em;
+  font-style: normal;
+  font-weight: 700;
+  text-shadow: 3px 3px 0 rgba(219, 39, 119, 0.82);
+}
+
+body.page-tickets .tickets-hero-description {
+  margin-inline: auto;
+  color: #ffffff;
+  font-size: 1.02rem;
+}
+
+body.page-tickets .wild-booking-section {
+  position: relative;
+  overflow: hidden;
+  padding: 64px 0 72px;
+  background:
+    radial-gradient(circle at 8% 18%, rgba(250, 204, 21, 0.22) 0 2px, transparent 3px) 0 0 / 26px 26px,
+    linear-gradient(135deg, #eef5ff 0%, #ffffff 48%, #fff7fb 100%);
+}
+
+body.page-tickets .wild-booking-section::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  right: -190px;
+  top: 40px;
+  border: 48px solid rgba(219, 39, 119, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+body.page-tickets .wild-booking-heading {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 28px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(11, 29, 81, 0.12);
+}
+
+body.page-tickets .wild-booking-heading .inner-eyebrow {
+  grid-column: 1 / -1;
+  margin: 0 0 8px;
+  font-size: 0.7rem;
+}
+
+body.page-tickets .wild-booking-heading h2 {
+  max-width: 720px;
+  font-size: clamp(2.5rem, 4.2vw, 3.85rem);
+  letter-spacing: -0.035em;
+  color: #0b1d51;
+}
+
+body.page-tickets .wild-booking-heading > span {
+  flex: 0 0 auto;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(219, 39, 119, 0.18);
+  border-radius: 999px;
+  background: #ffffff;
+  color: #db2777;
+  box-shadow: 0 8px 20px rgba(11, 29, 81, 0.07);
+}
+
+body.page-tickets .ticket-corporate-highlight {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px;
+  margin: 0 0 18px;
+  padding: 18px 20px;
+  border: 1px solid rgba(250, 204, 21, 0.48);
+  border-radius: 18px;
+  background:
+    linear-gradient(110deg, rgba(250, 204, 21, 0.98) 0 8px, transparent 8px),
+    #0b1d51;
+  color: #ffffff;
+  box-shadow: 0 16px 38px rgba(11, 29, 81, 0.18);
+}
+
+body.page-tickets .ticket-corporate-highlight div {
+  display: grid;
+  gap: 2px;
+  padding-left: 14px;
+}
+
+body.page-tickets .ticket-corporate-highlight div > span {
+  color: #facc15;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+body.page-tickets .ticket-corporate-highlight strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.05;
+}
+
+body.page-tickets .ticket-corporate-highlight p {
+  margin: 2px 0 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.78rem;
+}
+
+body.page-tickets .ticket-corporate-highlight a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #db2777;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+body.page-tickets .ticket-corporate-rail {
+  display: grid;
+  gap: 3px;
+  margin-bottom: 4px;
+  padding: 16px;
+  border: 1px solid rgba(250, 204, 21, 0.55);
+  border-radius: 16px;
+  background: #0b1d51;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 12px 28px rgba(11, 29, 81, 0.18);
+}
+
+body.page-tickets .ticket-corporate-rail span {
+  color: #facc15;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+body.page-tickets .ticket-corporate-rail strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+body.page-tickets .ticket-corporate-rail small {
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.35;
+}
+
+body.page-tickets .ticket-corporate-rail em {
+  margin-top: 5px;
+  color: #facc15;
+  font-size: 0.72rem;
+  font-style: normal;
+  font-weight: 900;
+}
+
+body.page-tickets .wild-booking-steps {
+  border: 0;
+  border-radius: 18px;
+  background: #ffffff;
+  color: #0b1d51;
+  box-shadow: 0 14px 34px rgba(11, 29, 81, 0.12);
+}
+
+body.page-tickets .wild-booking-steps li {
+  position: relative;
+  min-height: 70px;
+  border-right-color: rgba(11, 29, 81, 0.09);
+  color: rgba(11, 29, 81, 0.52);
+}
+
+body.page-tickets .wild-booking-steps li span {
+  color: #db2777;
+}
+
+body.page-tickets .wild-booking-steps li.is-active {
+  background: #0b1d51;
+  color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(11, 29, 81, 0.22);
+}
+
+body.page-tickets .wild-booking-steps li.is-active span {
+  color: #facc15;
+}
+
+body.page-tickets .wild-booking-steps li.is-active strong {
+  color: #ffffff;
+}
+
+body.page-tickets .wild-booking-layout {
+  grid-template-columns: minmax(0, 1fr) 354px;
+  gap: 24px;
+}
+
+body.page-tickets .wild-booking-main {
+  position: relative;
+  min-height: 530px;
+  overflow: hidden;
+  border: 1px solid rgba(11, 29, 81, 0.1);
+  border-radius: 24px;
+  padding: 42px;
+  background:
+    linear-gradient(180deg, rgba(219, 234, 254, 0.32), transparent 150px),
+    #ffffff;
+  box-shadow: 0 24px 60px rgba(11, 29, 81, 0.16);
+}
+
+body.page-tickets .wild-booking-panel {
+  animation: ticketPanelIn 220ms ease both;
+}
+
+@keyframes ticketPanelIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body.page-tickets .wild-booking-panel h3 {
+  margin-bottom: 28px;
+  font-size: clamp(2.05rem, 3vw, 2.55rem);
+  letter-spacing: -0.03em;
+}
+
+body.page-tickets .wild-booking-step-kicker {
+  display: inline-flex;
+  margin-bottom: 10px;
+  color: #db2777;
+}
+
+body.page-tickets .ticket-on-page-review {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 0;
+}
+
+body.page-tickets .ticket-on-page-review div {
+  display: grid;
+  gap: 5px;
+  padding: 16px;
+  border: 1px solid rgba(11, 29, 81, 0.12);
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(11, 29, 81, 0.06);
+}
+
+body.page-tickets .ticket-on-page-review dt {
+  color: #60716d;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+body.page-tickets .ticket-on-page-review dd {
+  margin: 0;
+  color: #0b1d51;
+  font-weight: 900;
+}
+
+body.page-tickets .ticket-payment-options {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+body.page-tickets .ticket-payment-options legend {
+  margin-bottom: 8px;
+  color: #0b1d51;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+body.page-tickets .ticket-payment-options label {
+  cursor: pointer;
+}
+
+body.page-tickets .ticket-payment-options input {
+  position: absolute;
+  opacity: 0;
+}
+
+body.page-tickets .ticket-payment-options label span {
+  display: grid;
+  gap: 3px;
+  padding: 14px 16px;
+  border: 2px solid #db2777;
+  border-radius: 14px;
+  background: #fff7fb;
+  box-shadow: inset 0 0 0 2px #facc15;
+}
+
+body.page-tickets .ticket-payment-options small {
+  color: #60716d;
+}
+
+body.page-tickets .ticket-book-now {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #db2777;
+  color: #ffffff;
+  font-family: "Nunito", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(219, 39, 119, 0.24);
+}
+
+@media (max-width: 600px) {
+  body.page-tickets .ticket-on-page-review {
+    grid-template-columns: 1fr;
+  }
+}
+
+body.page-tickets .wild-date-field,
+body.page-tickets .wild-guest-control,
+body.page-tickets .wild-pass-options label > span,
+body.page-tickets .wild-meal-option {
+  border-radius: 16px;
+}
+
+body.page-tickets .wild-date-field {
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(23, 53, 47, 0.07);
+}
+
+body.page-tickets .ticket-date-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(170px, 0.55fr);
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 18px;
+  border: 1px solid rgba(11, 29, 81, 0.1);
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  box-shadow: 0 16px 36px rgba(11, 29, 81, 0.1);
+}
+
+body.page-tickets .ticket-calendar {
+  min-width: 0;
+  padding: 14px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(11, 29, 81, 0.08);
+}
+
+body.page-tickets .ticket-calendar__header {
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  align-items: center;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+body.page-tickets .ticket-calendar__header strong {
+  color: #0b1d51;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.08rem;
+}
+
+body.page-tickets .ticket-calendar__header button {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #0b1d51;
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+body.page-tickets .ticket-calendar__weekdays,
+body.page-tickets .ticket-calendar__days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  text-align: center;
+}
+
+body.page-tickets .ticket-calendar__weekdays {
+  margin-bottom: 5px;
+  color: #7a879e;
+  font-size: 0.58rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+body.page-tickets .ticket-calendar__days button,
+body.page-tickets .ticket-calendar__empty {
+  aspect-ratio: 1;
+  min-width: 0;
+  border-radius: 50%;
+}
+
+body.page-tickets .ticket-calendar__days button {
+  border: 0;
+  background: transparent;
+  color: #0b1d51;
+  font-size: 0.72rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+body.page-tickets .ticket-calendar__days button:hover:not(:disabled) {
+  background: #fff7fb;
+  outline: 1px solid #db2777;
+}
+
+body.page-tickets .ticket-calendar__days button.is-selected {
+  background: #db2777;
+  color: #ffffff;
+  box-shadow: 0 5px 14px rgba(219, 39, 119, 0.3);
+}
+
+body.page-tickets .ticket-calendar__days button:disabled {
+  color: #c7ced8;
+  cursor: not-allowed;
+}
+
+body.page-tickets .ticket-date-selection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100%;
+  padding: 18px;
+  border-radius: 16px;
+  background: #0b1d51;
+  color: #ffffff;
+}
+
+body.page-tickets .ticket-date-selection > span {
+  color: #facc15;
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+body.page-tickets .ticket-date-selection strong {
+  margin: 5px 0;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.35rem;
+  line-height: 1.05;
+}
+
+body.page-tickets .ticket-date-selection small {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+body.page-tickets .wild-guest-control {
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(23, 53, 47, 0.06);
+}
+
+body.page-tickets .wild-pass-options label > span {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+body.page-tickets .wild-pass-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+body.page-tickets .wild-pass-options label > span {
+  position: relative;
+  min-height: 188px;
+  align-content: start;
+  overflow: hidden;
+  padding: 18px;
+  border: 1px solid rgba(11, 29, 81, 0.14);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(250, 204, 21, 0.18), transparent 46px),
+    #ffffff;
+  box-shadow: 0 10px 26px rgba(11, 29, 81, 0.08);
+}
+
+body.page-tickets .wild-pass-options label > span::after {
+  content: "";
+  position: absolute;
+  width: 74px;
+  height: 74px;
+  right: -38px;
+  bottom: -38px;
+  border: 13px solid rgba(219, 39, 119, 0.09);
+  border-radius: 50%;
+}
+
+body.page-tickets .wild-pass-options label i {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 10px;
+  place-items: center;
+  border-radius: 12px;
+  background: #dbeafe;
+  color: #0b1d51;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 900;
+}
+
+body.page-tickets .wild-pass-options .ticket-pass-card-tag {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: #fff7fb;
+  color: #db2777;
+  font-size: 0.58rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body.page-tickets .wild-pass-options label strong {
+  color: #0b1d51;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.18rem;
+  line-height: 1.05;
+}
+
+body.page-tickets .wild-pass-options label em {
+  color: #60716d;
+  font-size: 0.72rem;
+  font-style: normal;
+}
+
+body.page-tickets .wild-pass-options label b {
+  align-self: end;
+  margin-top: 12px;
+  color: #db2777;
+  font-size: 0.72rem;
+}
+
+body.page-tickets .wild-pass-options label:hover > span {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px rgba(11, 29, 81, 0.14);
+}
+
+body.page-tickets .wild-pass-options input:checked + span {
+  background: #fff7fb;
+  border-color: #db2777;
+  box-shadow: inset 0 0 0 2px #facc15, 0 12px 28px rgba(11, 29, 81, 0.11);
+}
+
+body.page-tickets .wild-pass-options input:checked + span i {
+  background: #0b1d51;
+  color: #facc15;
+}
+
+body.page-tickets .wild-pass-options input:checked + span::before {
+  content: "Selected";
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #0b1d51;
+  color: #ffffff;
+  font-size: 0.58rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body.page-tickets .wild-pass-options input:checked + span b {
+  visibility: hidden;
+}
+
+body.page-tickets .wild-booking-actions {
+  position: relative;
+  z-index: 1;
+}
+
+body.page-tickets .wild-booking-actions button:last-child {
+  min-height: 48px;
+  padding-inline: 24px;
+  background: #db2777;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(219, 39, 119, 0.24);
+}
+
+body.page-tickets .ticket-booking-discovery {
+  overflow: hidden;
+  border: 0;
+  border-radius: 28px;
+  padding: 26px;
+  background: #ffffff;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.28);
+}
+
+body.page-tickets .ticket-booking-discovery::before {
+  content: "YOUR ADVENTURE";
+  display: block;
+  margin: -26px -26px 20px;
+  padding: 13px 26px;
+  background: #f6d365;
+  color: #17352f;
+  font-family: "Baloo 2", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+body.page-tickets .ticket-party-options span {
+  position: relative;
+  min-height: 72px;
+  border-radius: 14px;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+body.page-tickets .ticket-party-options label:hover span {
+  transform: rotate(-1deg) translateY(-2px);
+}
+
+body.page-tickets .ticket-party-options input:checked + span {
+  background: #0b1d51;
+  color: #ffffff;
+  border-color: #0b1d51;
+  box-shadow: 0 9px 22px rgba(11, 29, 81, 0.22);
+}
+
+body.page-tickets .ticket-party-options input:checked + span small {
+  color: #facc15;
+}
+
+body.page-tickets .ticket-booking-offer {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  transition: transform 180ms ease;
+}
+
+body.page-tickets .ticket-booking-offer:hover {
+  transform: translateY(-3px);
+}
+
+body.page-tickets .ticket-booking-offer::after {
+  content: "→";
+  position: absolute;
+  right: 16px;
+  bottom: 10px;
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
+body.page-tickets .ticket-confidence-section {
+  background:
+    radial-gradient(circle at 92% 20%, rgba(250, 204, 21, 0.28), transparent 22%),
+    #ffffff;
+}
+
+body.page-tickets .ticket-confidence-grid article {
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 12px 34px rgba(23, 53, 47, 0.08);
+}
+
+@media (max-width: 900px) {
+  body.page-tickets .tickets-hero,
+  body.page-tickets .tickets-hero-inner {
+    min-height: 190px;
+  }
+
+  body.page-tickets .tickets-hero-copy::after {
+    display: none;
+  }
+
+  body.page-tickets .wild-booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  body.page-tickets .ticket-corporate-highlight {
+    grid-template-columns: 1fr;
+  }
+
+  body.page-tickets .ticket-corporate-highlight a {
+    justify-self: start;
+  }
+
+  body.page-tickets .wild-booking-main,
+  body.page-tickets .ticket-booking-discovery {
+    grid-column: 1;
+  }
+
+  body.page-tickets .wild-booking-main {
+    order: 1;
+  }
+
+  body.page-tickets .ticket-booking-discovery {
+    order: 2;
+  }
+
+  body.page-tickets .wild-booking-steps {
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  body.page-tickets .tickets-hero {
+    min-height: 165px;
+  }
+
+  body.page-tickets .tickets-hero-inner {
+    min-height: 165px;
+    padding: 28px 0 24px;
+  }
+
+  body.page-tickets .tickets-hero h1 {
+    font-size: 2.65rem;
+  }
+
+  body.page-tickets .wild-pass-options {
+    grid-template-columns: 1fr;
+  }
+
+  body.page-tickets .wild-booking-section {
+    padding: 38px 0 48px;
+  }
+
+  body.page-tickets .wild-booking-main {
+    padding: 26px 18px;
+  }
+
+  body.page-tickets .ticket-booking-discovery {
+    padding: 22px 18px;
+  }
+
+  body.page-tickets .ticket-date-layout {
+    grid-template-columns: 1fr;
+  }
+
+  body.page-tickets .ticket-booking-discovery::before {
+    margin: -22px -18px 18px;
+  }
 }
